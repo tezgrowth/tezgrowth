@@ -13,9 +13,9 @@ window.TEZGROWTH_PRICING = {
     platforms: 'Instagram, Facebook & YouTube',
     deliverables: [
       'Full account management across Instagram, Facebook & YouTube',
-      '8 edited Reels / Shorts per month (using client-provided or planned clips)',
+      '4 edited Reels / Shorts per month (using client-provided or planned clips)',
       '8 custom-designed Graphic Posts / Carousels',
-      '12 engaging Stories per month',
+      '8 engaging Stories per month',
       'SEO-friendly captions, hashtag research & scheduled publishing',
       'Basic monthly content & social media strategy',
       'Monthly performance & reach summary report'
@@ -45,7 +45,7 @@ window.TEZGROWTH_PRICING = {
     platforms: 'IG, FB, YouTube + Meta Ads + Web',
     deliverables: [
       'Complete management of Instagram, Facebook & YouTube',
-      '12 high-retention Reels / Shorts per month',
+      '8 high-retention Reels / Shorts per month',
       '12 branded Graphic Designs & promotional posts',
       '4 dedicated Advertising Creatives built for Meta Ads conversion',
       '1–2 physical shooting visits per month (subject to location)',
@@ -80,7 +80,7 @@ window.TEZGROWTH_PRICING = {
     platforms: 'All Socials + Advanced Ads + Funnels',
     deliverables: [
       'Full-stack management across Instagram, Facebook & YouTube',
-      '20 high-impact Reels / Shorts per month',
+      '15 high-impact Reels / Shorts per month',
       '16 custom Graphic Designs & campaign visuals',
       '8 dedicated Advertising Creatives for A/B creative testing',
       '3–4 physical shooting visits per month',
@@ -115,7 +115,7 @@ window.TEZGROWTH_PRICING = {
     cadence: 'Monthly Plan • Scheduled Publishing',
     platforms: 'Instagram Only',
     deliverables: [
-      '8 edited Reels per month (using client-provided footage)',
+      '4 edited Reels per month (using client-provided footage)',
       '8 custom photo posts / graphic designs',
       '12 interactive Stories per month',
       'Hook-driven captions & niche hashtag research',
@@ -167,7 +167,7 @@ window.TEZGROWTH_PRICING = {
     cadence: 'Monthly Plan • Channel SEO',
     platforms: 'YouTube Only',
     deliverables: [
-      '8 YouTube Shorts edited & optimized per month',
+      '4 YouTube Shorts edited & optimized per month',
       'Upload & full SEO optimization of 2 long-form videos',
       '2 custom high-CTR YouTube thumbnails',
       'Title, description, tags & end-screen setup',
