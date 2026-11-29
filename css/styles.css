@@ -549,7 +549,10 @@ textarea {
 }
 
 .brand-wordmark-accent {
-  color: var(--text-primary);
+  background: linear-gradient(135deg, #1E5600 0%, #529B09 55%, #153D00 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
 .brand-mark {
