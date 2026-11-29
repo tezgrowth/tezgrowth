@@ -833,7 +833,8 @@ textarea {
   margin-bottom: 14px;
 }
 
-.hero-title .accent {
+.hero-title .accent,
+.page-hero h1 .accent {
   display: inline-block;
   color: var(--text-primary);
   background-image: linear-gradient(120deg, rgba(201, 242, 107, 0.45) 0%, #C9F26B 45%, #E3FA9F 60%, rgba(201, 242, 107, 0.45) 100%);
@@ -2167,6 +2168,8 @@ dialog.modal::backdrop {
 
 /* Page Header Banner (Inner Pages) */
 .page-hero {
+  position: relative;
+  overflow: hidden;
   background-color: var(--bg-alt);
   background-image:
     radial-gradient(circle at 85% 20%, rgba(201, 242, 107, 0.36) 0%, transparent 44%),
@@ -2174,6 +2177,11 @@ dialog.modal::backdrop {
   background-size: 100% 100%, 24px 24px;
   border-bottom: 1px solid var(--border-light);
   padding-block: 44px 50px;
+}
+
+.page-hero > .container {
+  position: relative;
+  z-index: 2;
 }
 
 .page-hero h1 {

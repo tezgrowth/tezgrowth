@@ -895,38 +895,40 @@
   }
 
   function initHeroTypewriter() {
-    const el = document.querySelector('.hero-title .accent');
-    if (!el) return;
+    const els = document.querySelectorAll('.hero-title .accent, .page-hero h1 .accent');
+    if (!els.length) return;
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
-    const fullText = (el.dataset.typeText || el.textContent || 'Customers.').trim();
-    el.dataset.typeText = fullText;
-    let index = fullText.length;
-    let deleting = true;
+    els.forEach((el) => {
+      const fullText = (el.dataset.typeText || el.textContent || 'Customers.').trim();
+      el.dataset.typeText = fullText;
+      let index = fullText.length;
+      let deleting = true;
 
-    const tick = () => {
-      if (deleting) {
-        index = Math.max(0, index - 1);
-        el.textContent = fullText.slice(0, index) || '\u00A0';
-        if (index === 0) {
-          deleting = false;
-          setTimeout(tick, 320);
-          return;
+      const tick = () => {
+        if (deleting) {
+          index = Math.max(0, index - 1);
+          el.textContent = fullText.slice(0, index) || '\u00A0';
+          if (index === 0) {
+            deleting = false;
+            setTimeout(tick, 320);
+            return;
+          }
+          setTimeout(tick, 55);
+        } else {
+          index = Math.min(fullText.length, index + 1);
+          el.textContent = fullText.slice(0, index);
+          if (index === fullText.length) {
+            deleting = true;
+            setTimeout(tick, 2000);
+            return;
+          }
+          setTimeout(tick, 95);
         }
-        setTimeout(tick, 65);
-      } else {
-        index = Math.min(fullText.length, index + 1);
-        el.textContent = fullText.slice(0, index);
-        if (index === fullText.length) {
-          deleting = true;
-          setTimeout(tick, 1800);
-          return;
-        }
-        setTimeout(tick, 110);
-      }
-    };
+      };
 
-    setTimeout(tick, 1400);
+      setTimeout(tick, 1400);
+    });
   }
 
   function initStatCounters() {
