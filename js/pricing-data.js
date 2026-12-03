@@ -1,104 +1,115 @@
 window.TEZGROWTH_PRICING = {
   'social-starter': {
     id: 'social-starter',
-    category: 'Monthly Retainer',
+    category: 'Monthly Social + Ads Package',
     badge: 'Starter Growth',
     accent: 'blue',
     title: 'SOCIAL STARTER',
     price: '₹9,999',
     period: '/month',
-    tagline: 'Consistent multi-platform presence for growing local & digital brands.',
-    bestFor: 'Startups, local businesses, clinics, salons, and creators building steady monthly visibility.',
-    cadence: 'Monthly Retainer • Monthly Reporting',
-    platforms: 'Instagram, Facebook & YouTube',
+    tagline: 'Facebook & Instagram management with Meta Ads and monthly creatives.',
+    bestFor: 'Startups, local businesses, clinics, salons, and brands building steady monthly visibility and leads.',
+    cadence: 'Monthly Retainer • Performance Reporting',
+    platforms: 'Facebook & Instagram + Meta Ads',
     deliverables: [
-      'Full account management across Instagram, Facebook & YouTube',
-      '4 edited Reels / Shorts per month (using client-provided or planned clips)',
-      '8 custom-designed Graphic Posts / Carousels',
-      '8 engaging Stories per month',
-      'SEO-friendly captions, hashtag research & scheduled publishing',
-      'Basic monthly content & social media strategy',
-      'Monthly performance & reach summary report'
+      'Facebook & Instagram Management',
+      '4 Reels per month',
+      '8 Graphic Posts per month',
+      '8 Stories per month (1 story per graphic post)',
+      '1 Meta Ads Campaign per month',
+      '2 Free Ad Creatives',
+      'Ad Copywriting & Audience Targeting',
+      'Meta Ads Management',
+      'Basic Tracking and Optimisation',
+      'Performance Reporting'
     ],
     workflow: [
-      'Monthly content calendar & hook planning',
-      'Dedicated editor & designer turnaround within 48–72 hrs per batch',
-      'Approval workflow via WhatsApp before publishing'
+      'Share raw business/product footage via WhatsApp or Google Drive',
+      'Monthly content calendar, reel editing, graphic design & ad setup',
+      'Approval workflow before publishing & regular performance reporting'
     ],
     notes: [
-      'Ad spend is not included (add Meta Ads Management separately if needed).',
-      'Monthly deliverables are fixed and unused deliverables do not roll over.'
+      'Only Facebook & Instagram management is included (YouTube is not included).',
+      'No physical shooting visits. Clients must provide required raw business/product footage.',
+      'Advertising budget is separate and paid directly to Meta.',
+      'Monthly deliverables are fixed and unused deliverables do not automatically roll over.'
     ],
     ctaService: 'SOCIAL STARTER (₹9,999/mo)'
   },
   'business-growth': {
     id: 'business-growth',
-    category: 'Monthly Retainer',
+    category: 'Monthly Social + Ads Package',
     badge: 'MOST POPULAR',
     accent: 'orange',
     title: 'BUSINESS GROWTH',
     price: '₹17,999',
     period: '/month',
-    tagline: 'Content production + physical shoots + Meta Ads + website care under one roof.',
+    tagline: 'High-volume Reels, graphics, stories & 3 Meta Ads campaigns for scaling businesses.',
     bestFor: 'D2C brands, coaching institutes, real estate, gyms, restaurants & service businesses ready to scale leads.',
-    cadence: 'Monthly Retainer • Weekly Reports',
-    platforms: 'IG, FB, YouTube + Meta Ads + Web',
+    cadence: 'Monthly Retainer • Campaign Optimisation',
+    platforms: 'Facebook & Instagram + 3 Meta Ads Campaigns',
     deliverables: [
-      'Complete management of Instagram, Facebook & YouTube',
-      '8 high-retention Reels / Shorts per month',
-      '12 branded Graphic Designs & promotional posts',
-      '4 dedicated Advertising Creatives built for Meta Ads conversion',
-      '1–2 physical shooting visits per month (subject to location)',
-      'Full Meta Ads campaign setup, audience testing & management',
-      'Marketing & content growth strategy tailored to your niche',
-      'Management & updates for your existing TezGrowth-developed website',
-      'Weekly performance reports & optimization calls'
+      'Facebook & Instagram Management',
+      '8 Reels per month',
+      '12 Graphic Designs per month',
+      '12 Stories per month (1 story per graphic design)',
+      '3 Meta Ads Campaigns per month',
+      '6 Ad Creatives (2 per campaign)',
+      'Audience Research and Targeting',
+      'Retargeting & Creative Testing',
+      'Campaign Optimisation',
+      'Performance Reporting'
     ],
     workflow: [
-      'Kickoff strategy & shoot scripting in Week 1',
-      'On-site shoot + batch editing & ad creative testing',
-      'Weekly ROI, CPL & engagement tracking via WhatsApp/Call'
+      'Client provides raw business/product footage via WhatsApp or Drive',
+      'Batch reel editing, graphic design & 3-campaign Meta Ads launch',
+      'Ongoing retargeting, creative testing & performance reporting'
     ],
     notes: [
-      'Ad budget is separate and paid directly to Meta.',
-      'Physical shooting visits are subject to agreed city/location & visit limits.',
-      'New website build is separate; existing TezGrowth-built site management is included.'
+      'Only Facebook & Instagram management is included (YouTube is not included).',
+      'No physical shooting visits. Client provides raw business/product footage.',
+      'Advertising budget is separate and paid directly to Meta.',
+      'Monthly deliverables are fixed and unused deliverables do not automatically roll over.'
     ],
     ctaService: 'BUSINESS GROWTH (₹17,999/mo)'
   },
   'complete-growth': {
     id: 'complete-growth',
-    category: 'Monthly Retainer',
+    category: 'Monthly Social + Ads Package',
     badge: 'Full Scale',
     accent: 'green',
     title: 'COMPLETE GROWTH',
     price: '₹29,999',
     period: '/month',
-    tagline: 'Maximum creative volume, frequent shoots, advanced ad scaling & funnel optimization.',
+    tagline: 'Maximum monthly content, 5 Meta Ads campaigns & Basic Business Website included.',
     bestFor: 'Established brands, multi-location businesses & high-ticket services targeting aggressive growth.',
-    cadence: 'Priority Retainer • Weekly Optimization',
-    platforms: 'All Socials + Advanced Ads + Funnels',
+    cadence: 'Priority Retainer • Regular Optimisation',
+    platforms: 'Facebook & Instagram + 5 Meta Ads + Website',
     deliverables: [
-      'Full-stack management across Instagram, Facebook & YouTube',
-      '15 high-impact Reels / Shorts per month',
-      '16 custom Graphic Designs & campaign visuals',
-      '8 dedicated Advertising Creatives for A/B creative testing',
-      '3–4 physical shooting visits per month',
-      'Advanced Meta Ads scaling, retargeting & funnel architecture',
-      'Website management for TezGrowth-built sites',
-      'Landing page conversion optimization (CRO)',
-      'End-to-end lead generation strategy & CRM/WhatsApp flow alignment',
-      'Weekly reporting, creative refresh & priority support'
+      'Facebook & Instagram Management',
+      '15 Reels per month',
+      '20 Graphic Designs per month',
+      '20 Stories per month (1 story per graphic design)',
+      '5 Meta Ads Campaigns per month',
+      '10 Ad Creatives (2 per campaign)',
+      'Advanced Meta Ads Management & Advanced Audience Targeting',
+      'Retargeting, Creative Testing & Regular Campaign Optimisation',
+      'Performance Reporting',
+      'Basic Business Website Development (₹9,999 plan) included at no additional development charge',
+      'Website includes 1 year of domain/hosting & 2 months of free website management'
     ],
     workflow: [
-      'Dedicated growth strategist & priority editing queue',
-      'Weekly shoot & creative sprint cycles',
-      'Continuous ad creative rotation to prevent ad fatigue'
+      'Client provides raw business/product footage via WhatsApp or Drive',
+      'High-volume content sprint + 5-campaign Meta Ads & Basic Business Website build',
+      'Continuous ad creative testing, retargeting & performance reporting'
     ],
     notes: [
-      'Ad budget is separate and paid directly to Meta.',
-      'Model charges & specialized studio/prop expenses are separate if required.',
-      'Monthly deliverables are fixed and unused deliverables do not roll over.'
+      'Only Facebook & Instagram management is included (YouTube is not included).',
+      'No physical shooting visits. Client provides raw business/product footage.',
+      'The included website is the ₹9,999 Basic Business Website, not the ₹30,000 Advanced Business Website.',
+      'Domain and hosting renewals are payable after the included first-year period.',
+      'Advertising budget is separate and paid directly to Meta.',
+      'Monthly deliverables are fixed and unused deliverables do not automatically roll over.'
     ],
     ctaService: 'COMPLETE GROWTH (₹29,999/mo)'
   },
@@ -117,7 +128,7 @@ window.TEZGROWTH_PRICING = {
     deliverables: [
       '4 edited Reels per month (using client-provided footage)',
       '8 custom photo posts / graphic designs',
-      '12 interactive Stories per month',
+      '8 interactive Stories per month',
       'Hook-driven captions & niche hashtag research',
       'Content scheduling & Instagram bio/profile optimization'
     ],
@@ -125,7 +136,7 @@ window.TEZGROWTH_PRICING = {
       'Share raw clips via Google Drive / WhatsApp',
       'We edit, design, write captions & schedule consistently'
     ],
-    notes: ['Raw footage provided by client. Physical shoot visits not included in single-platform plan.'],
+    notes: ['Raw footage provided by client. Physical shoot visits not included.'],
     ctaService: 'Instagram Management (₹3,499/mo)'
   },
   'facebook-management': {
@@ -143,7 +154,7 @@ window.TEZGROWTH_PRICING = {
     deliverables: [
       '8 branded graphic posts per month',
       '4 promotional Reels per month (client footage)',
-      '12 Facebook Stories per month',
+      '8 Facebook Stories per month',
       'Captions, CTA formatting & scheduled publishing',
       'Facebook Page info, CTA button & cover optimization'
     ],
@@ -221,56 +232,66 @@ window.TEZGROWTH_PRICING = {
       'Unified monthly publishing calendar'
     ],
     workflow: ['Record once, distribute across all 3 platforms with native formatting.'],
-    notes: ['Best value social-only bundle before adding Meta Ads or physical shoots.'],
+    notes: ['Best value social-only bundle before adding Meta Ads.'],
     ctaService: 'IG + FB + YouTube Bundle (₹7,999/mo)'
   },
-  'reel-editing': {
-    id: 'reel-editing',
-    category: 'Single Video & Design',
-    badge: 'Single Service',
+  'ugc-ad-video': {
+    id: 'ugc-ad-video',
+    category: 'Single Video & Creative',
+    badge: '3 Days Delivery',
     accent: 'blue',
-    title: 'Reel / Shorts Editing',
-    price: 'Starting ₹499',
+    title: 'UGC Style Ad Video',
+    price: '₹1,000',
     period: '/video',
-    tagline: 'Crisp, retention-focused vertical edits with captions & sound design.',
-    bestFor: 'Creators & businesses needing fast, engaging edits for Reels or Shorts.',
-    cadence: 'Per Video • 24–48 hr Turnaround',
-    platforms: '9:16 Vertical (Reels / Shorts / TikTok)',
+    tagline: 'UGC-style advertising video featuring a model with natural, relatable presentation.',
+    bestFor: 'D2C products, local businesses & brands running Facebook and Instagram advertisements.',
+    cadence: 'Per Video • 3 Days Delivery',
+    platforms: 'Facebook & Instagram Ads',
     deliverables: [
-      'Hook-first pacing & clean jump cuts',
-      'Dynamic animated subtitles / captions',
-      'Trending audio / SFX & background music sync',
-      'Color correction & export in 1080p/4K ready for upload'
+      'UGC-style advertising video featuring a model',
+      'Natural, engaging and relatable presentation',
+      'Professional editing, script and voice-over included',
+      'Suitable for Facebook and Instagram advertisements'
     ],
-    workflow: ['Send raw clip + brief via WhatsApp/Drive → Receive edited cut → 1–2 quick revisions included.'],
-    notes: ['Final price depends on video length & motion-graphics complexity.'],
-    ctaService: 'Reel / Shorts Editing (Starting ₹499)'
+    workflow: [
+      'Share product/business details & raw clips if needed',
+      'Scriptwriting, voice-over & UGC-style ad production',
+      'Final edited ad video delivered in 3 days'
+    ],
+    notes: ['Additional video creatives or custom variations are charged separately.'],
+    ctaService: 'UGC Style Ad Video (₹1,000/video)'
   },
-  'ad-video-editing': {
-    id: 'ad-video-editing',
-    category: 'Single Video & Design',
-    badge: 'Performance Edit',
+  'model-based-ad': {
+    id: 'model-based-ad',
+    category: 'Single Video & Creative',
+    badge: '2 Days Delivery',
     accent: 'orange',
-    title: 'Professional Ad Video Editing',
-    price: 'Starting ₹999',
+    title: 'Professional Model-Based Ad',
+    price: '₹2,999',
     period: '/video',
-    tagline: 'Conversion-engineered video ads built for Meta & YouTube Ads.',
-    bestFor: 'Brands running paid ads that need thumb-stopping 3-second hooks & clear CTAs.',
-    cadence: 'Per Ad Video • 48 hr Turnaround',
-    platforms: 'Meta Ads / YouTube Ads',
+    tagline: 'Complete ad video production featuring a professional female actor/model.',
+    bestFor: 'Brands wanting high-trust, studio-polished ad commercials with minimal client effort.',
+    cadence: 'Per Video • 2 Days Delivery',
+    platforms: 'Facebook, Instagram & Digital Ads',
     deliverables: [
-      'Scroll-stopping 3-second visual & text hook',
-      'Problem-agitate-solution ad pacing',
-      'Motion callouts, offer badges & CTA end-card',
-      'Aspect ratio formatting (9:16 & 1:1 / 4:5 on request)'
+      'Professional female actor/model',
+      'Professional advertising presentation',
+      'Scriptwriting included',
+      'Voice-over included',
+      'Professional video editing',
+      'Complete ad video production'
     ],
-    workflow: ['Share product clips, offer details & target audience → We craft the ad edit.'],
-    notes: ['Bulk ad-creative packs available at discounted rates.'],
-    ctaService: 'Professional Ad Video Editing (Starting ₹999)'
+    workflow: [
+      'Client only needs to provide their business/product footage and required information',
+      'We handle scripting, model presentation, voice-over & editing',
+      'Complete ad video delivered in 2 days'
+    ],
+    notes: ['Client provides business/product footage and required product/offer details.'],
+    ctaService: 'Professional Model-Based Ad (₹2,999/video)'
   },
   'ai-ad-video': {
     id: 'ai-ad-video',
-    category: 'Single Video & Design',
+    category: 'Single Video & Creative',
     badge: 'AI Studio',
     accent: 'green',
     title: 'AI Advertisement Video',
@@ -279,7 +300,7 @@ window.TEZGROWTH_PRICING = {
     tagline: 'Next-gen AI visuals, voiceover & cinematic scenes without expensive shoots.',
     bestFor: 'Brands wanting futuristic product commercials, explainers & eye-catching ad creatives.',
     cadence: 'Per AI Ad • 2–3 Days Turnaround',
-    platforms: 'Instagram, Facebook, YouTube & Website',
+    platforms: 'Instagram, Facebook & Digital Ads',
     deliverables: [
       'Concept & ad scriptwriting',
       'AI-generated cinematic scenes / product visuals',
@@ -290,187 +311,203 @@ window.TEZGROWTH_PRICING = {
     notes: ['Great alternative to physical shoots for fast campaign launches.'],
     ctaService: 'AI Advertisement Video (Starting ₹1,499)'
   },
-  'ugc-ad-video': {
-    id: 'ugc-ad-video',
-    category: 'Single Video & Design',
-    badge: 'High Trust',
-    accent: 'blue',
-    title: 'UGC Style Ad Video',
-    price: 'Starting ₹2,499',
-    period: '/video',
-    tagline: 'Authentic creator-style testimonial & product demo videos that convert.',
-    bestFor: 'D2C products, skincare, apps, and local services wanting organic-feeling ads.',
-    cadence: 'Per UGC Video • 3–5 Days Turnaround',
-    platforms: 'Meta Ads & Reels',
-    deliverables: [
-      'UGC script & native hook writing',
-      'Creator-style camera delivery / demonstration',
-      'Native-style captions, B-roll & sound design',
-      'Ready-to-run ad creative with clear CTA'
-    ],
-    workflow: ['Script approval → Creator shoot → Retention edit & delivery.'],
-    notes: ['Product shipping or creator requirements may apply depending on niche.'],
-    ctaService: 'UGC Style Ad Video (Starting ₹2,499)'
-  },
-  'model-based-ad': {
-    id: 'model-based-ad',
-    category: 'Single Video & Design',
-    badge: 'Premium Production',
-    accent: 'orange',
-    title: 'Professional Model-Based Ad',
-    price: 'Starting ₹4,999',
-    period: '/project',
-    tagline: 'High-production commercial shoot featuring professional on-camera talent.',
-    bestFor: 'Hero brand campaigns, fashion, jewellery, real estate & flagship product launches.',
-    cadence: 'Custom Production',
-    platforms: 'All Digital & Ad Platforms',
-    deliverables: [
-      'Campaign concept, storyboard & script',
-      'Professional shoot coordination & direction',
-      'High-end editing, color grading & motion graphics',
-      'Master ad cut + social cutdowns'
-    ],
-    workflow: ['Custom scoping call → Talent & shoot scheduling → Production & final delivery.'],
-    notes: ['Model fees, studio rental & travel expenses are billed separately as per requirement.'],
-    ctaService: 'Professional Model-Based Ad (Starting ₹4,999)'
-  },
   'poster-design': {
     id: 'poster-design',
-    category: 'Single Video & Design',
-    badge: 'Quick Turnaround',
+    category: 'Single Video & Creative',
+    badge: 'Within 24 Hours',
     accent: 'green',
-    title: 'Promotional Poster / Graphic',
-    price: 'Starting ₹299',
+    title: 'Promotional Poster / Graphic Design',
+    price: '₹399',
     period: '/design',
-    tagline: 'Clean, high-contrast posters, offer banners & social creatives.',
-    bestFor: 'Festive offers, sale announcements, event flyers & ad statics.',
-    cadence: 'Per Design • Same / Next Day',
-    platforms: 'Instagram, WhatsApp, Print & Ads',
+    tagline: 'Premium promotional poster design crafted in your brand colours.',
+    bestFor: 'Instagram, Facebook, festive offers, sale announcements & advertising campaigns.',
+    cadence: 'Per Design • Within 24 Hours',
+    platforms: 'Instagram, Facebook & Ad Campaigns',
     deliverables: [
-      'Custom brand-matched graphic design',
-      'High-resolution PNG/JPG export',
-      'Optimized typography & offer hierarchy',
-      '1–2 quick text/color tweaks included'
+      'Premium promotional poster design',
+      'Designed using the client’s brand colours',
+      'Custom typography and professional layout',
+      'Suitable for Instagram, Facebook and advertising campaigns'
     ],
-    workflow: ['Share offer text, logo & product photo → Get crisp creative within 24 hrs.'],
-    notes: ['Monthly graphic packs available at lower per-design cost.'],
-    ctaService: 'Promotional Poster / Graphic Design (Starting ₹299)'
+    workflow: ['Share offer text, logo & brand colours → Receive crisp design within 24 hours.'],
+    notes: ['Additional custom sizes or bulk ad creatives can be quoted separately.'],
+    ctaService: 'Promotional Poster / Graphic Design (₹399/design)'
   },
-  'meta-ads-management': {
-    id: 'meta-ads-management',
-    category: 'Ads & Websites',
-    badge: 'Lead & Sales Engine',
-    accent: 'orange',
-    title: 'Meta Ads Management',
-    price: 'Starting ₹3,999',
+  'starter-meta-ads': {
+    id: 'starter-meta-ads',
+    category: 'Meta Ads Management',
+    badge: 'Starter Ads',
+    accent: 'blue',
+    title: 'Starter Meta Ads',
+    price: '₹4,999',
     period: '/month',
-    tagline: 'Data-driven Facebook & Instagram ad campaigns built for leads & ROI.',
-    bestFor: 'Businesses ready to generate daily leads, WhatsApp enquiries, or website sales.',
-    cadence: 'Monthly Management • Weekly Optimization',
+    tagline: 'Focused Facebook & Instagram ad campaign management with 2 custom creatives.',
+    bestFor: 'Businesses starting paid Meta Ads to generate consistent enquiries and leads.',
+    cadence: 'Monthly Management • Report Every 15 Days',
     platforms: 'Facebook & Instagram Ads Manager',
     deliverables: [
-      'Campaign strategy & funnel mapping',
-      'Deep audience, location & interest research',
-      'Pixel / Conversion API & WhatsApp lead setup guidance',
-      'A/B creative & copy testing',
-      'Weekly CPL / ROAS optimization & performance reporting'
+      '1 Ad Campaign',
+      'Facebook & Instagram Ads Management',
+      'Audience Research & Targeting',
+      '2 Custom Ad Creatives',
+      'Meta Pixel Setup',
+      'Basic Event & Conversion Tracking',
+      'Website / Landing Page Check',
+      'Ad Copywriting',
+      'Regular Campaign Optimisation',
+      'Performance Report Every 15 Days'
     ],
-    workflow: ['Audit ad account → Launch test campaigns → Scale winning ad sets weekly.'],
+    workflow: ['Audit ad account & landing page → Launch campaign + 2 creatives → Optimise & report every 15 days.'],
     notes: [
-      'Ad spend budget is separate and paid directly to Meta.',
-      'Pricing scales with ad spend & campaign complexity.'
+      'Advertising budget is separate and paid directly to Meta by the client.',
+      'Additional technical work such as complex GTM or Conversion API integrations may be quoted separately.'
     ],
-    ctaService: 'Meta Ads Management (Starting ₹3,999/mo)'
+    ctaService: 'Starter Meta Ads (₹4,999/mo)'
+  },
+  'advanced-meta-ads': {
+    id: 'advanced-meta-ads',
+    category: 'Meta Ads Management',
+    badge: 'Growth Ads',
+    accent: 'orange',
+    title: 'Advanced Meta Ads',
+    price: '₹8,999',
+    period: '/month',
+    tagline: 'Multi-campaign Meta Ads scaling with retargeting, creative testing & 6 custom creatives.',
+    bestFor: 'Growing brands running multiple offers, retargeting funnels & aggressive lead/sales campaigns.',
+    cadence: 'Monthly Management • Report Every 15 Days',
+    platforms: 'Facebook & Instagram Ads Manager',
+    deliverables: [
+      '3 Ad Campaigns',
+      'Facebook & Instagram Ads Management',
+      'Advanced Audience Targeting',
+      '6 Custom Ad Creatives (2 per campaign)',
+      'Meta Pixel Setup',
+      'Advanced Event & Conversion Tracking',
+      'Website / Landing Page Check',
+      'Retargeting Campaigns',
+      'Creative Testing',
+      'Ad Copywriting',
+      'Regular Campaign Optimisation',
+      'Performance Report Every 15 Days'
+    ],
+    workflow: ['Account & funnel audit → Launch 3 campaigns + 6 creatives → Retargeting, testing & 15-day reporting.'],
+    notes: [
+      'Advertising budget is separate and paid directly to Meta by the client.',
+      'Additional technical work such as complex GTM or Conversion API integrations may be quoted separately.'
+    ],
+    ctaService: 'Advanced Meta Ads (₹8,999/mo)'
   },
   'landing-page': {
     id: 'landing-page',
-    category: 'Ads & Websites',
-    badge: 'High Conversion',
+    category: 'Website Development',
+    badge: '3 Days Delivery',
     accent: 'blue',
     title: 'Landing Page',
-    price: 'Starting ₹3,999',
+    price: 'Starting ₹4,999',
     period: 'one-time',
-    tagline: 'Fast, mobile-first single-page site engineered to convert ad clicks into leads.',
-    bestFor: 'Meta Ads campaigns, webinars, product launches & lead-gen offers.',
-    cadence: 'One-Time Build • 3–5 Days Delivery',
-    platforms: 'Mobile-First Responsive Web',
+    tagline: 'Fully functional custom landing page built for enquiries and ad traffic.',
+    bestFor: 'Meta Ads campaigns, product launches & lead-generation offers.',
+    cadence: 'One-Time Build • 3 Days Delivery',
+    platforms: 'Mobile-Friendly Responsive Web',
     deliverables: [
-      'Conversion-focused hero, benefits, social proof & CTA layout',
-      'Mobile-optimized fast loading (< 2s) UI',
-      'Lead capture form + instant WhatsApp CTA integration',
-      'Meta Pixel & Google Analytics ready hooks',
-      'Basic on-page SEO & clean deployment'
+      'Fully functional custom landing page',
+      'Custom design based on customer requirements',
+      'Mobile-friendly responsive layout',
+      'Contact and enquiry functionality',
+      'Basic website structure (no advanced animations)',
+      'First-year domain/hosting term as agreed in the package'
     ],
-    workflow: ['Share offer & brand assets → Design & build → Review & go live.'],
-    notes: ['Domain & hosting charges are separate if not already owned.'],
-    ctaService: 'Landing Page (Starting ₹3,999)'
+    workflow: ['Share offer & brand requirements → Custom build → Review & launch in 3 days.'],
+    notes: [
+      'Includes a one-year domain/hosting service term (not a permanent lifetime domain or hosting subscription).',
+      'Domain and hosting renewal charges apply after the first year.'
+    ],
+    ctaService: 'Landing Page (Starting ₹4,999)'
   },
   'basic-website': {
     id: 'basic-website',
-    category: 'Ads & Websites',
-    badge: 'Most Chosen Web',
+    category: 'Website Development',
+    badge: '7 Days Delivery',
     accent: 'green',
     title: 'Basic Business Website',
     price: 'Starting ₹9,999',
     period: 'one-time',
-    tagline: 'Complete multi-section business website to establish authority & capture leads.',
+    tagline: 'Professional animated business website with a simple photos & reels admin panel.',
     bestFor: 'Local businesses, agencies, clinics, consultants & growing startups.',
-    cadence: 'One-Time Build • 7–10 Days Delivery',
+    cadence: 'One-Time Build • 7 Days Delivery',
     platforms: 'Mobile + Desktop Responsive Web',
     deliverables: [
-      'Multi-section / multi-page responsive business website',
-      'Custom modern UI matched to your brand identity',
-      'Working enquiry form + WhatsApp direct chat integration',
-      'On-page SEO structure, sitemap & fast performance',
-      'Deployment support & post-launch handover'
+      'Professional animated business website',
+      'Fully custom design based on customer requirements',
+      'Responsive and mobile-friendly layout',
+      'Professional animations and transitions',
+      'Custom colours, images and sections',
+      'Basic admin panel included (update website photos and reels)',
+      'One month of free website management'
     ],
-    workflow: ['Discovery & wireframe → Design & development → Mobile QA & launch.'],
-    notes: ['Domain & hosting separate. Ongoing updates available via Website Management (₹1,999/mo).'],
+    workflow: ['Requirement gathering → Custom animated build & admin setup → Mobile QA & launch in 7 days.'],
+    notes: [
+      'The included admin panel is simple and designed specifically for updating website photos and reels — not full website editing.',
+      'Includes 1 month of free website management; paid management applies thereafter if opted.'
+    ],
     ctaService: 'Basic Business Website (Starting ₹9,999)'
   },
   'advanced-website': {
     id: 'advanced-website',
-    category: 'Ads & Websites',
-    badge: 'Custom Agency Grade',
+    category: 'Website Development',
+    badge: 'Custom Full-Stack',
     accent: 'orange',
     title: 'Advanced Business Website',
-    price: 'Starting ₹20,000',
+    price: 'Starting ₹30,000',
     period: 'one-time',
-    tagline: 'Custom-animated, interactive brand website with advanced sections & CMS readiness.',
-    bestFor: 'Brands wanting a standout, animated, conversion-rich digital flagship.',
-    cadence: 'One-Time Build • 2–3 Weeks Delivery',
-    platforms: 'Full-Stack Responsive Web',
+    tagline: 'Fully custom, high-performance website with Node.js backend, auth & e-commerce.',
+    bestFor: 'Businesses needing custom dashboards, user authentication, e-commerce & 3D/animated UI.',
+    cadence: 'Timeline: Based on scope & complexity',
+    platforms: 'Full-Stack Responsive Web + Node.js',
     deliverables: [
-      'Custom multi-page architecture & bespoke UI/UX',
-      'Modern scroll animations, interactive modals & dynamic filtering',
-      'Lead/CRM/Supabase or CMS integration readiness',
-      'Technical SEO, Core Web Vitals optimization & analytics setup',
-      'Priority revisions & launch support'
+      'Fully custom UI/UX design with modern 3D elements and animations where suitable',
+      'Advanced responsive design & custom admin dashboard',
+      'User registration and login (Google, Email/Gmail & Mobile number authentication)',
+      'Payment gateway integration and configuration assistance',
+      'E-commerce functionality with product and order management',
+      'Database integration & custom backend development (Node.js & modern technologies)',
+      'Advanced security, performance optimisation & custom functionality',
+      'Two months of free website management'
     ],
-    workflow: ['UI/UX architecture → Interactive build → Cross-device testing → Launch.'],
-    notes: ['Final quote depends on custom integrations, e-commerce, or page count.'],
-    ctaService: 'Advanced Business Website (Starting ₹20,000)'
+    workflow: ['Scope & architecture planning → Custom UI/UX & Node.js backend build → QA & launch.'],
+    notes: [
+      'Delivery timeline depends on project scope and technical complexity.',
+      'Payment gateway approval depends on the payment provider and the client’s documentation.',
+      'Includes 2 months of free website management; advanced management starts at ₹10,000/month thereafter.'
+    ],
+    ctaService: 'Advanced Business Website (Starting ₹30,000)'
   },
   'website-management': {
     id: 'website-management',
-    category: 'Ads & Websites',
-    badge: 'Care Plan',
+    category: 'Website Management',
+    badge: 'Ongoing Care',
     accent: 'blue',
     title: 'Website Management',
-    price: '₹1,999',
+    price: 'From ₹1,999',
     period: '/month',
-    tagline: 'Keep your TezGrowth website fresh, fast, secure & updated every month.',
-    bestFor: 'Clients with an active TezGrowth-built website needing regular offer/content updates.',
-    cadence: 'Monthly Care • Ongoing Support',
-    platforms: 'TezGrowth-Built Sites Only',
+    tagline: 'Keep your website secure, updated, backed up and running smoothly.',
+    bestFor: 'Businesses with a TezGrowth-built website needing ongoing security, backups & content updates.',
+    cadence: 'Recurring Care Plan • Intro Free Period Included',
+    platforms: 'Basic: ₹1,999/mo • Advanced: From ₹10,000/mo',
     deliverables: [
-      'Monthly content, banner, pricing & offer updates',
-      'Contact details & WhatsApp link updates',
-      'Uptime monitoring & performance checks',
-      'Security checks & regular backups'
+      'Website security monitoring & uptime monitoring',
+      'Regular backups & database/website health checks',
+      'Software and plugin updates where applicable',
+      'Bug fixes, troubleshooting & performance monitoring',
+      'Content, image and banner updates',
+      'Technical maintenance'
     ],
-    workflow: ['Send update request on WhatsApp → Updated within 24–48 hrs.'],
-    notes: ['Applies strictly to websites designed & developed by TezGrowth. Domain, hosting & major redesigns separate.'],
-    ctaService: 'Website Management (₹1,999/mo)'
+    workflow: ['Send update or support request → Handled under active maintenance plan.'],
+    notes: [
+      'Introductory free periods: Basic Business Website includes 1 month free; Advanced Business Website includes 2 months free.',
+      'After the free period, website management is a paid recurring service (Advanced website management for the ₹30,000 website starts at ₹10,000/month).',
+      'Routine website management does not include unlimited development, new features, or full redesigns; additional development work is quoted separately.'
+    ],
+    ctaService: 'Website Management'
   }
 };

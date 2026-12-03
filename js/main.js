@@ -994,6 +994,51 @@
     });
   }
 
+  function initCustomMetaAdsEnquiry() {
+    const boxes = document.querySelectorAll('.custom-meta-ads-box');
+    if (!boxes.length) return;
+
+    const email = (cfg && cfg.email) || 'hello@tezgrowth.com';
+
+    boxes.forEach((box) => {
+      const campaignsInput = box.querySelector('[data-custom-ads-campaigns]');
+      const budgetInput = box.querySelector('[data-custom-ads-budget]');
+      const creativesInput = box.querySelector('[data-custom-ads-creatives]');
+      const notesInput = box.querySelector('[data-custom-ads-notes]');
+      const waBtn = box.querySelector('[data-custom-ads-wa]');
+      const emailBtn = box.querySelector('[data-custom-ads-email]');
+
+      function syncLinks() {
+        const campaigns = (campaignsInput && campaignsInput.value.trim()) || 'Not specified';
+        const budget = (budgetInput && budgetInput.value.trim()) || 'Not specified';
+        const creatives = (creativesInput && creativesInput.value.trim()) || 'Not specified';
+        const notes = (notesInput && notesInput.value.trim()) || 'None';
+
+        const summary = [
+          'Hi TezGrowth, I would like a Custom Meta Ads Package quotation:',
+          `• Number of campaigns: ${campaigns}`,
+          `• Monthly advertising budget: ${budget}`,
+          `• Number of creatives: ${creatives}`,
+          `• Additional requirements: ${notes}`
+        ].join('\n');
+
+        if (waBtn) {
+          waBtn.setAttribute('href', buildWhatsAppUrl(summary));
+        }
+        if (emailBtn) {
+          const subject = encodeURIComponent('Custom Meta Ads Package Enquiry');
+          const body = encodeURIComponent(summary);
+          emailBtn.setAttribute('href', `mailto:${email}?subject=${subject}&body=${body}`);
+        }
+      }
+
+      [campaignsInput, budgetInput, creativesInput, notesInput].forEach((input) => {
+        if (input) input.addEventListener('input', syncLinks);
+      });
+      syncLinks();
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     initMaintenanceLock();
     initBgVideos();
@@ -1006,6 +1051,7 @@
     initPricingTabs();
     initHomeServiceTabs();
     initPricingModal();
+    initCustomMetaAdsEnquiry();
     initReveal();
     initHeroTypewriter();
     initStatCounters();
