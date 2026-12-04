@@ -165,32 +165,6 @@ window.TEZGROWTH_PRICING = {
     notes: ['Ad spend for boosted posts or Meta Ads is separate.'],
     ctaService: 'Facebook Management (₹2,499/mo)'
   },
-  'youtube-management': {
-    id: 'youtube-management',
-    category: 'Single Social Plan',
-    badge: 'Single Platform',
-    accent: 'orange',
-    title: 'YouTube Management',
-    price: '₹3,499',
-    period: '/month',
-    tagline: 'Shorts growth + long-form SEO & high-CTR thumbnails.',
-    bestFor: 'Creators, educators, coaches & brands building authority on YouTube.',
-    cadence: 'Monthly Plan • Channel SEO',
-    platforms: 'YouTube Only',
-    deliverables: [
-      '4 YouTube Shorts edited & optimized per month',
-      'Upload & full SEO optimization of 2 long-form videos',
-      '2 custom high-CTR YouTube thumbnails',
-      'Title, description, tags & end-screen setup',
-      'Channel layout & playlist optimization'
-    ],
-    workflow: [
-      'Built on creator-tested retention & packaging insights (800K+ sub experience)',
-      'Thumbnails & SEO metadata delivered before publish'
-    ],
-    notes: ['Long-form video editing is priced separately if full editing is needed.'],
-    ctaService: 'YouTube Management (₹3,499/mo)'
-  },
   'ig-fb-bundle': {
     id: 'ig-fb-bundle',
     category: 'Social Bundle',
@@ -212,28 +186,6 @@ window.TEZGROWTH_PRICING = {
     workflow: ['Single point of contact & unified monthly content calendar.'],
     notes: ['Saves ₹999/mo compared to buying Instagram + Facebook separately.'],
     ctaService: 'Instagram + Facebook Bundle (₹4,999/mo)'
-  },
-  'ig-fb-yt-bundle': {
-    id: 'ig-fb-yt-bundle',
-    category: 'Social Bundle',
-    badge: '3-Platform Bundle',
-    accent: 'orange',
-    title: 'IG + FB + YouTube Bundle',
-    price: '₹7,999',
-    period: '/month',
-    tagline: 'All three major video & social platforms managed together.',
-    bestFor: 'Brands maximizing organic short-form reach across Reels, FB & Shorts.',
-    cadence: 'Monthly Bundle • 3 Platforms',
-    platforms: 'Instagram, Facebook & YouTube',
-    deliverables: [
-      'Full Instagram, Facebook & YouTube management deliverables together',
-      'Reels & YouTube Shorts repurposing & optimization',
-      'Graphic posts, stories, thumbnails & YouTube SEO',
-      'Unified monthly publishing calendar'
-    ],
-    workflow: ['Record once, distribute across all 3 platforms with native formatting.'],
-    notes: ['Best value social-only bundle before adding Meta Ads.'],
-    ctaService: 'IG + FB + YouTube Bundle (₹7,999/mo)'
   },
   'ugc-ad-video': {
     id: 'ugc-ad-video',
