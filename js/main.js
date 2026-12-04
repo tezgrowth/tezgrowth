@@ -820,13 +820,13 @@
         <div class="maintenance-card">
           <div class="maintenance-badge">Site Under Maintenance</div>
           <img src="assets/tezgrowth-logo.png" alt="TezGrowth" width="52" height="52" style="margin: 0 auto 14px;" />
-          <h1 style="font-size: 1.65rem; font-weight: 800; color: #fff; margin-bottom: 10px;">We'll Be Right Back</h1>
+          <h1 style="font-size: 1.65rem; font-weight: 800; color: var(--text-primary); margin-bottom: 10px;">We'll Be Right Back</h1>
           <p style="color: var(--text-secondary); margin-bottom: 22px;">${escapeHtml(msg)}</p>
           <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
             <a href="${buildWhatsAppUrl()}" target="_blank" rel="noopener noreferrer" class="btn btn--gradient">Chat on WhatsApp</a>
             <a href="tel:+${(cfg.whatsappNumber || '918630027341').replace(/\D/g, '')}" class="btn btn--outline">Call Support</a>
           </div>
-          <div style="margin-top: 22px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.08);">
+          <div style="margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--border-light);">
             <button type="button" id="maint-admin-toggle" class="maint-admin-link">Admin Preview Login</button>
             <form id="maint-admin-form" class="form-grid" hidden style="margin-top: 12px; text-align: left;">
               <input class="form-control" type="email" id="maint-email" placeholder="Admin email" required autocomplete="email" />
