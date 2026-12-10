@@ -1,474 +1,343 @@
 window.TEZGROWTH_PRICING = {
+  'meta-ads-setup': {
+    id: 'meta-ads-setup',
+    category: 'Meta Ads – One-Time Setup',
+    badge: '7 Days Support',
+    accent: 'blue',
+    title: 'Meta Ads Setup',
+    price: '₹999',
+    period: 'one-time',
+    tagline: 'Complete one-time Meta Ads account, pixel & campaign setup with 2 FREE AI image creatives.',
+    bestFor: 'Businesses wanting a clean, professionally configured Meta Ads setup without ongoing monthly management.',
+    cadence: 'One-Time Setup • 7 Days Post-Setup Support',
+    platforms: 'Facebook & Instagram Ads Manager',
+    deliverables: [
+      'Facebook and Instagram business account connection',
+      'Meta Business Manager and Ad Account setup/configuration',
+      'Pixel and tracking setup wherever technically supported',
+      'Website or portfolio link integration',
+      'Audience targeting and campaign structure setup',
+      '2 FREE AI image ad creatives',
+      '7 days of post-setup support'
+    ],
+    workflow: [
+      'Share business details, website/portfolio link & Meta Business access',
+      'We configure Business Manager, Ad Account, pixel/tracking, targeting & 2 FREE AI image creatives',
+      '7 days of post-setup support included'
+    ],
+    notes: [
+      'This is a one-time setup service.',
+      'Daily campaign monitoring and ongoing optimisation are NOT included.',
+      'Optional Campaign Management is separate: 1–2 campaigns ₹1,500/mo, 3–4 campaigns ₹3,000/mo, 5–6 campaigns ₹4,500/mo (₹1,500/mo per additional 2 campaigns).',
+      'Ad budget is separate and paid directly to Meta.',
+      'Actual tracking implementation depends on website and platform compatibility.'
+    ],
+    ctaService: 'Meta Ads Setup (₹999 one-time)'
+  },
+  'meta-campaign-management': {
+    id: 'meta-campaign-management',
+    category: 'Meta Ads – Optional Campaign Management',
+    badge: 'Optional Monthly Care',
+    accent: 'orange',
+    title: 'Optional Campaign Management',
+    price: 'From ₹1,500',
+    period: '/month',
+    tagline: 'Ongoing campaign monitoring and optimisation, separate from the ₹999 one-time setup.',
+    bestFor: 'Businesses that want ongoing Meta Ads campaign management after setup.',
+    cadence: 'Monthly Management • Separate from ₹999 Setup',
+    platforms: 'Facebook & Instagram Ads Manager',
+    deliverables: [
+      '1–2 campaigns: ₹1,500/month',
+      '3–4 campaigns: ₹3,000/month',
+      '5–6 campaigns: ₹4,500/month',
+      'Every additional two campaigns cost ₹1,500/month',
+      'Ongoing campaign monitoring and optimisation'
+    ],
+    workflow: [
+      'Choose the number of active campaigns you want managed',
+      'Ongoing monitoring, optimisation & performance tracking'
+    ],
+    notes: [
+      'Campaign management is optional and separate from the ₹999 one-time setup.',
+      'Ad budget is separate and paid directly to Meta.'
+    ],
+    ctaService: 'Optional Campaign Management (1–2 campaigns: ₹1,500/mo)'
+  },
   'social-starter': {
     id: 'social-starter',
-    category: 'Social + Ads Package',
-    badge: 'Starter Growth',
+    category: 'Social Media Management',
+    badge: 'Shared Posts',
     accent: 'blue',
-    title: 'SOCIAL STARTER',
-    price: '₹9,999',
-    period: '/month',
-    tagline: '10 high-quality photo posts, 10 stories, 1 Meta Ads campaign & 4 AI image creatives.',
-    bestFor: 'Startups, local businesses, clinics, salons, and brands building steady monthly visibility and leads.',
-    cadence: 'Monthly Retainer • Bought separately: ₹10,596',
-    platforms: 'Facebook & Instagram + 1 Meta Ads Campaign',
-    deliverables: [
-      '10 high-quality photo posts',
-      '10 stories',
-      '1 Meta Ads campaign',
-      '4 AI image creatives',
-      'Ad copy, targeting, tracking, report',
-      'Ad budget up to ₹30,000/month'
-    ],
-    workflow: [
-      'Share business/product details & offer via WhatsApp or Google Drive',
-      'Monthly photo posts, stories, AI ad creatives & Meta Ads campaign setup',
-      'Approval before publishing & performance reporting'
-    ],
-    notes: [
-      'Bought separately: ₹10,596.',
-      'No reels included.',
-      'Ad budget is paid directly to Meta.',
-      'Unused deliverables do not roll over.',
-      'Above the ad budget limit, 10% of extra ad spend applies.'
-    ],
-    ctaService: 'SOCIAL STARTER (₹9,999/mo)'
-  },
-  'business-growth': {
-    id: 'business-growth',
-    category: 'Social + Ads Package',
-    badge: 'MOST POPULAR',
-    accent: 'orange',
-    title: 'BUSINESS GROWTH',
-    price: '₹17,999',
-    period: '/month',
-    tagline: '20 photo posts, 20 stories, 3 Meta Ads campaigns & 6 AI image creatives.',
-    bestFor: 'D2C brands, coaching institutes, real estate, gyms, restaurants & service businesses ready to scale leads.',
-    cadence: 'Monthly Retainer • Bought separately: ₹18,997',
-    platforms: 'Facebook & Instagram + 3 Meta Ads Campaigns',
-    deliverables: [
-      '20 photo posts',
-      '20 stories',
-      '3 Meta Ads campaigns',
-      '6 AI image creatives',
-      'Retargeting, creative testing, report',
-      'Ad budget up to ₹1,00,000/month'
-    ],
-    workflow: [
-      'Share business/product photos & offer details via WhatsApp or Drive',
-      'Design 20 photo posts, 20 stories, 6 AI image creatives & 3 Meta Ads campaigns',
-      'Ongoing retargeting, creative testing & performance reporting'
-    ],
-    notes: [
-      'Bought separately: ₹18,997.',
-      'No reels included.',
-      'Ad budget is paid directly to Meta.',
-      'Unused deliverables do not roll over.',
-      'Above the ad budget limit, 10% of extra ad spend applies.'
-    ],
-    ctaService: 'BUSINESS GROWTH (₹17,999/mo)'
-  },
-  'complete-growth': {
-    id: 'complete-growth',
-    category: 'Social + Ads Package',
-    badge: 'Full Scale',
-    accent: 'green',
-    title: 'COMPLETE GROWTH',
-    price: '₹24,999',
-    period: '/month',
-    tagline: '30 photo posts, 30 stories, 5 Meta Ads campaigns & 10 AI image creatives.',
-    bestFor: 'Established brands, multi-location businesses & high-ticket services targeting aggressive growth.',
-    cadence: 'Priority Retainer • Bought separately: ₹28,192',
-    platforms: 'Facebook & Instagram + 5 Meta Ads Campaigns',
-    deliverables: [
-      '30 photo posts',
-      '30 stories',
-      '5 Meta Ads campaigns',
-      '10 AI image creatives',
-      'Advanced retargeting and testing, report',
-      'Ad budget up to ₹1,00,000/month'
-    ],
-    workflow: [
-      'Share business/product photos & offer details via WhatsApp or Drive',
-      'High-volume photo posts, stories, 10 AI ad creatives & 5 Meta Ads campaigns',
-      'Continuous ad creative testing, advanced retargeting & reporting'
-    ],
-    notes: [
-      'Bought separately: ₹28,192.',
-      'No reels included.',
-      'Ad budget is paid directly to Meta.',
-      'Unused deliverables do not roll over.',
-      'Above the ad budget limit, 10% of extra ad spend applies.'
-    ],
-    ctaService: 'COMPLETE GROWTH (₹24,999/mo)'
-  },
-  'instagram-management': {
-    id: 'instagram-management',
-    category: 'Single Social Plan',
-    badge: 'Single Platform',
-    accent: 'blue',
-    title: 'Instagram Management',
-    price: '₹3,499',
-    period: '/month',
-    tagline: '10 high-quality photo posts + 10 stories, captions & scheduling.',
-    bestFor: 'Businesses and personal brands focusing primarily on Instagram grid presence.',
-    cadence: 'Monthly Plan • Scheduled Publishing',
-    platforms: 'Instagram Only',
-    deliverables: [
-      '10 high-quality photo posts',
-      '10 stories',
-      'Captions & niche hashtags',
-      'Content scheduling & profile optimization',
-      'No reels included'
-    ],
-    workflow: [
-      'Share business details & product photos via Google Drive / WhatsApp',
-      'We design posts & stories, write captions & schedule consistently'
-    ],
-    notes: [
-      'No reels included.',
-      'Ad budget is paid directly to Meta.',
-      'Unused deliverables do not roll over.',
-      'Above the ad budget limit, 10% of extra ad spend applies.'
-    ],
-    ctaService: 'Instagram Management (₹3,499/mo)'
-  },
-  'facebook-management': {
-    id: 'facebook-management',
-    category: 'Single Social Plan',
-    badge: 'Single Platform',
-    accent: 'blue',
-    title: 'Facebook Management',
-    price: '₹2,499',
-    period: '/month',
-    tagline: '10 high-quality photo posts + 10 stories, captions & scheduling.',
-    bestFor: 'Local businesses, service providers & regional audiences active on Facebook.',
-    cadence: 'Monthly Plan • Scheduled Publishing',
-    platforms: 'Facebook Page Only',
-    deliverables: [
-      '10 high-quality photo posts',
-      '10 stories',
-      'Captions & scheduling',
-      'Facebook Page info & CTA optimization',
-      'No reels included'
-    ],
-    workflow: [
-      'Monthly batch planning & approval',
-      'Consistent posting schedule for page credibility'
-    ],
-    notes: [
-      'No reels included.',
-      'Ad budget is paid directly to Meta.',
-      'Unused deliverables do not roll over.',
-      'Above the ad budget limit, 10% of extra ad spend applies.'
-    ],
-    ctaService: 'Facebook Management (₹2,499/mo)'
-  },
-  'ig-fb-bundle': {
-    id: 'ig-fb-bundle',
-    category: 'Social Bundle',
-    badge: '2-Platform Bundle',
-    accent: 'green',
-    title: 'Instagram + Facebook Bundle',
+    title: 'Social Starter',
     price: '₹4,999',
     period: '/month',
-    tagline: '10 high-quality photo posts + 10 stories across Instagram & Facebook.',
-    bestFor: 'Businesses wanting synchronized photo posts & stories across Instagram and Facebook.',
-    cadence: 'Monthly Bundle • Synced Calendar',
+    tagline: '10 unique post designs distributed across Instagram & Facebook with stories, captions & scheduling.',
+    bestFor: 'Small businesses wanting a consistent Instagram and Facebook presence using shared post designs.',
+    cadence: 'Monthly Plan • Shared Designs Across 2 Platforms',
     platforms: 'Instagram & Facebook',
     deliverables: [
-      '10 high-quality photo posts',
-      '10 stories',
-      'Captions & cross-platform scheduling',
-      'Profile & page optimization',
-      'No reels included'
-    ],
-    workflow: ['Single point of contact & unified monthly content calendar.'],
-    notes: [
-      'No reels included.',
-      'Ad budget is paid directly to Meta.',
-      'Unused deliverables do not roll over.',
-      'Above the ad budget limit, 10% of extra ad spend applies.'
-    ],
-    ctaService: 'Instagram + Facebook Bundle (₹4,999/mo)'
-  },
-  'ai-image-creative': {
-    id: 'ai-image-creative',
-    category: 'Single Video & Creative',
-    badge: '4 to 5 Hours',
-    accent: 'green',
-    title: 'AI Image Creative',
-    price: '₹299',
-    period: '/creative',
-    tagline: 'High-converting AI ad image creative built for Meta Ads & social offers.',
-    bestFor: 'Meta Ads campaigns, product highlights, festive offers & quick creative testing.',
-    cadence: 'Per Creative • 4 to 5 Hours',
-    platforms: 'Instagram, Facebook & Meta Ads',
-    deliverables: [
-      '1 custom AI image creative',
-      'Ad-ready headline & offer layout',
-      'Brand colours & logo integration',
-      'Delivered in 4 to 5 hours'
-    ],
-    workflow: ['Share offer text & product photo → Receive ad-ready creative in 4 to 5 hours.'],
-    notes: ['Ask for a combo discount when ordering multiple creatives together.'],
-    ctaService: 'AI Image Creative (₹299/creative)'
-  },
-  'ugc-ad-video': {
-    id: 'ugc-ad-video',
-    category: 'Single Video & Creative',
-    badge: '3 Days Delivery',
-    accent: 'blue',
-    title: 'UGC Style Ad Video',
-    price: '₹1,999',
-    period: '/video',
-    tagline: 'UGC-style advertising video featuring a model with natural, relatable presentation.',
-    bestFor: 'D2C products, local businesses & brands running Facebook and Instagram advertisements.',
-    cadence: 'Per Video • 3 Days Delivery',
-    platforms: 'Facebook & Instagram Ads',
-    deliverables: [
-      'UGC-style advertising video featuring a model',
-      'Natural, engaging and relatable presentation',
-      'Professional editing, script and voice-over included',
-      'Suitable for Facebook and Instagram advertisements'
+      '10 Instagram posts',
+      '10 Instagram stories',
+      'Publish the same 10 posts on Facebook',
+      'Publish the same 10 stories on Facebook',
+      'Total: 10 unique post designs, distributed across 2 platforms',
+      'Captions and post scheduling'
     ],
     workflow: [
-      'Share product/business details & raw clips if needed',
-      'Scriptwriting, voice-over & UGC-style ad production',
-      'Final edited ad video delivered in 3 days'
+      'Share business details, photos & monthly offers',
+      'Content planning, 10 unique post designs, 10 stories & captions',
+      'Scheduled publishing on both Instagram and Facebook'
     ],
-    notes: ['Additional video creatives or custom variations are charged separately.'],
-    ctaService: 'UGC Style Ad Video (₹1,999/video)'
+    notes: [
+      'Uses 10 shared post designs published across both Instagram and Facebook.',
+      'Ad spend is not included.'
+    ],
+    ctaService: 'Social Starter (₹4,999/mo)'
   },
-  'model-based-ad': {
-    id: 'model-based-ad',
-    category: 'Single Video & Creative',
-    badge: '2 Days Delivery',
+  'social-growth': {
+    id: 'social-growth',
+    category: 'Social Media Management',
+    badge: 'Platform-Specific',
+    accent: 'green',
+    title: 'Social Growth',
+    price: '₹7,999',
+    period: '/month',
+    tagline: '20 total post designs: 10 unique Instagram designs + 10 separate Facebook-specific designs.',
+    bestFor: 'Growing brands wanting distinct, platform-specific creatives for Instagram and Facebook.',
+    cadence: 'Monthly Plan • Separate Platform-Specific Designs',
+    platforms: 'Instagram & Facebook',
+    deliverables: [
+      '10 unique Instagram post designs',
+      '10 additional Facebook-specific post designs',
+      '20 total post designs',
+      '10 Instagram stories',
+      '10 Facebook stories',
+      'Captions, scheduling and content planning'
+    ],
+    workflow: [
+      'Monthly content planning for Instagram and Facebook audiences',
+      'Design 10 Instagram-specific + 10 Facebook-specific posts and stories',
+      'Captions, approval & scheduled publishing'
+    ],
+    notes: [
+      'Includes separate platform-specific designs (not shared duplicates).',
+      'Ad spend is not included.'
+    ],
+    ctaService: 'Social Growth (₹7,999/mo)'
+  },
+  'social-premium': {
+    id: 'social-premium',
+    category: 'Social Media Management',
+    badge: 'High Volume',
     accent: 'orange',
-    title: 'Professional Model-Based Ad',
-    price: '₹2,999',
-    period: '/video',
-    tagline: 'Complete ad video production featuring a professional female actor/model.',
-    bestFor: 'Brands wanting high-trust, studio-polished ad commercials with minimal client effort.',
-    cadence: 'Per Video • 2 Days Delivery',
-    platforms: 'Facebook, Instagram & Digital Ads',
+    title: 'Social Premium',
+    price: '₹11,999',
+    period: '/month',
+    tagline: '40 total post designs: 20 unique Instagram designs + 20 separate Facebook-specific designs.',
+    bestFor: 'Active brands needing high-frequency, platform-specific content on both Instagram and Facebook.',
+    cadence: 'Monthly Plan • Separate Platform-Specific Designs',
+    platforms: 'Instagram & Facebook',
     deliverables: [
-      'Professional female actor/model',
-      'Professional advertising presentation',
-      'Scriptwriting included',
-      'Voice-over included',
-      'Professional video editing',
-      'Complete ad video production'
+      '20 unique Instagram post designs',
+      '20 additional Facebook-specific post designs',
+      '40 total post designs',
+      '20 Instagram stories',
+      '20 Facebook stories',
+      'Captions, scheduling and content planning'
     ],
     workflow: [
-      'Client only needs to provide their business/product footage and required information',
-      'We handle scripting, model presentation, voice-over & editing',
-      'Complete ad video delivered in 2 days'
+      'Monthly content planning across Instagram and Facebook',
+      'Design 20 Instagram-specific + 20 Facebook-specific posts and stories',
+      'Captions, approval & scheduled publishing'
     ],
     notes: [
-      'Model charges extra only if applicable (told before starting).',
-      'Taking 5+ model videos together? Get a special bulk discount.'
+      'Includes 40 separate platform-specific post designs.',
+      'Ad spend is not included.'
     ],
-    ctaService: 'Professional Model-Based Ad (₹2,999/video)'
+    ctaService: 'Social Premium (₹11,999/mo)'
   },
-  'ai-ad-video': {
-    id: 'ai-ad-video',
-    category: 'Single Video & Creative',
-    badge: '1 Day Delivery',
-    accent: 'green',
-    title: 'AI Advertisement Video',
-    price: '₹1,499',
-    period: '/video',
-    tagline: 'Next-gen AI visuals, voiceover & cinematic scenes without expensive shoots.',
-    bestFor: 'Brands wanting futuristic product commercials, explainers & eye-catching ad creatives.',
-    cadence: 'Per AI Ad • 1 Day Delivery',
-    platforms: 'Instagram, Facebook & Digital Ads',
+  'growth-starter': {
+    id: 'growth-starter',
+    category: 'Complete Growth – Social Media + Meta Ads',
+    badge: '2 Free Creatives Included',
+    accent: 'blue',
+    title: 'Growth Starter',
+    price: '₹9,999',
+    period: '/month',
+    tagline: 'Social media management + Meta Ads management + 2 FREE ad creatives (1 AI video + 1 AI image).',
+    bestFor: 'Startups and local businesses combining consistent social media with managed Meta Ads.',
+    cadence: 'Monthly Package • Monthly Performance Reporting',
+    platforms: 'Instagram & Facebook + Meta Ads',
     deliverables: [
-      'Concept & ad scriptwriting',
-      'AI-generated cinematic scenes / product visuals',
-      'Studio-quality AI voiceover (Hindi / English / Hinglish)',
-      'Professional editing, SFX, captions & brand logo integration'
+      '10 Instagram posts',
+      '10 Facebook posts (same shared designs)',
+      '10 Instagram stories',
+      '10 Facebook stories',
+      '1 Meta Ads campaign',
+      '2 ad creatives FREE: 1 AI advertisement video FREE + 1 AI image advertisement creative FREE',
+      'Social media management (content planning, captions & scheduling)',
+      'Meta Ads management (monitoring, optimisation & monthly report)'
     ],
-    workflow: ['Approve script & style → AI generation + post-production → Final HD delivery in 1 day.'],
-    notes: ['Great alternative to physical shoots for fast campaign launches.'],
-    ctaService: 'AI Advertisement Video (₹1,499/video)'
+    workflow: [
+      'Share business details, photos, offer & ad account access',
+      'Choose your preferred creative direction for the 2 FREE ad creatives',
+      'Monthly social publishing, Meta Ads management & monthly performance report'
+    ],
+    notes: [
+      'Ad budget is separate and paid directly to Meta.',
+      'Additional campaigns cost ₹1,500 per 2 campaigns per month.',
+      '2 FREE ad creatives (1 AI video + 1 AI image creative) are included in this package.'
+    ],
+    ctaService: 'Growth Starter (₹9,999/mo)'
+  },
+  'growth-business': {
+    id: 'growth-business',
+    category: 'Complete Growth – Social Media + Meta Ads',
+    badge: 'MOST POPULAR',
+    accent: 'orange',
+    title: 'Growth Business',
+    price: '₹13,999',
+    period: '/month',
+    tagline: '20 shared posts & stories + Meta Ads management + 2 FREE ad creatives (1 AI video + 1 AI image).',
+    bestFor: 'Growing businesses scaling brand visibility and lead generation on Instagram and Facebook.',
+    cadence: 'Monthly Package • Monthly Performance Reporting',
+    platforms: 'Instagram & Facebook + Meta Ads',
+    deliverables: [
+      '20 Instagram posts',
+      '20 Facebook posts (same shared designs)',
+      '20 Instagram stories',
+      '20 Facebook stories',
+      '1 Meta Ads campaign',
+      '2 ad creatives FREE: 1 AI advertisement video FREE + 1 AI image advertisement creative FREE',
+      'Social media management (content planning, captions & scheduling)',
+      'Meta Ads management (monitoring, optimisation & monthly report)'
+    ],
+    workflow: [
+      'Share business details, photos, offer & ad account access',
+      'Choose your preferred creative direction for the 2 FREE ad creatives',
+      '20 posts & stories published monthly + Meta Ads monitoring, optimisation & monthly report'
+    ],
+    notes: [
+      'Ad budget is separate and paid directly to Meta.',
+      'Additional campaigns cost ₹1,500 per 2 campaigns per month.',
+      '2 FREE ad creatives (1 AI video + 1 AI image creative) are included in this package.'
+    ],
+    ctaService: 'Growth Business (₹13,999/mo)'
+  },
+  'growth-premium': {
+    id: 'growth-premium',
+    category: 'Complete Growth – Social Media + Meta Ads',
+    badge: 'High Volume + Free Creatives',
+    accent: 'green',
+    title: 'Growth Premium',
+    price: '₹17,999',
+    period: '/month',
+    tagline: '30 shared posts & stories + Meta Ads management + 2 FREE ad creatives (1 AI video + 1 AI image).',
+    bestFor: 'Established businesses wanting daily social presence plus managed Meta Ads and monthly reporting.',
+    cadence: 'Monthly Package • Monthly Performance Reporting',
+    platforms: 'Instagram & Facebook + Meta Ads',
+    deliverables: [
+      '30 Instagram posts',
+      '30 Facebook posts (same shared designs)',
+      '30 Instagram stories',
+      '30 Facebook stories',
+      '1 Meta Ads campaign',
+      '2 ad creatives FREE: 1 AI advertisement video FREE + 1 AI image advertisement creative FREE',
+      'Social media management (content planning, captions & scheduling)',
+      'Meta Ads management (monitoring, optimisation & monthly report)'
+    ],
+    workflow: [
+      'Share business details, photos, offer & ad account access',
+      'Choose your preferred creative direction for the 2 FREE ad creatives',
+      '30 posts & stories published monthly + Meta Ads monitoring, optimisation & monthly report'
+    ],
+    notes: [
+      'Ad budget is separate and paid directly to Meta.',
+      'Additional campaigns cost ₹1,500 per 2 campaigns per month.',
+      '2 FREE ad creatives (1 AI video + 1 AI image creative) are included in this package.'
+    ],
+    ctaService: 'Growth Premium (₹17,999/mo)'
   },
   'poster-design': {
     id: 'poster-design',
-    category: 'Single Video & Creative',
-    badge: 'Within 24 Hours',
+    category: 'Creative Production',
+    badge: 'Delivery: Within 24 Hours',
     accent: 'green',
-    title: 'Promotional Poster / Graphic Design',
+    title: 'Ad Poster Design',
     price: '₹399',
-    period: '/design',
-    tagline: 'Premium promotional poster design crafted in your brand colours.',
-    bestFor: 'Instagram, Facebook, festive offers, sale announcements & advertising campaigns.',
-    cadence: 'Per Design • Within 24 Hours',
-    platforms: 'Instagram, Facebook & Ad Campaigns',
+    period: '/poster',
+    tagline: 'High-impact promotional ad poster design delivered within 24 hours.',
+    bestFor: 'Instagram, Facebook, festive offers, sale announcements & Meta Ads creatives.',
+    cadence: 'Creative Delivery: Within 24 Hours',
+    platforms: 'Instagram, Facebook & Meta Ads',
     deliverables: [
-      'Premium promotional poster design',
-      'Designed using the client’s brand colours',
-      'Custom typography and professional layout',
-      'Suitable for Instagram, Facebook and advertising campaigns'
+      'Custom promotional ad poster design',
+      'Designed using your brand colours and logo',
+      'Clear offer hierarchy & ad-ready layout',
+      'Delivered within 24 hours'
     ],
-    workflow: ['Share offer text, logo & brand colours → Receive crisp design within 24 hours.'],
-    notes: ['Additional custom sizes or bulk ad creatives can be quoted separately.'],
-    ctaService: 'Promotional Poster / Graphic Design (₹399/design)'
-  },
-  'meta-starter-setup': {
-    id: 'meta-starter-setup',
-    category: 'Meta Ads Setup (One-Time)',
-    badge: 'Ads Live in 24h',
-    accent: 'blue',
-    title: 'Starter Setup',
-    price: '₹999',
-    period: 'one-time',
-    tagline: '1 campaign setup, targeting, pixel/WhatsApp tracking, ad copy & 2 AI image creatives FREE.',
-    bestFor: 'Businesses wanting a clean, ready-to-run Meta Ads campaign without monthly management.',
-    cadence: 'One-Time Setup • Ads Live Within 24 Hours',
-    platforms: 'Facebook & Instagram Ads Manager',
-    deliverables: [
-      '1 campaign setup',
-      'Targeting, pixel/WhatsApp tracking, ad copy',
-      '2 AI image creatives FREE (worth ₹598)',
-      'Ads live within 24 hours',
-      '7 days doubt support',
-      'Management NOT included'
-    ],
-    workflow: [
-      'Share business details, offer & ad account access',
-      'We create 2 AI image creatives, set up targeting, tracking & ad copy',
-      'Ads go live within 24 hours and are handed over to you'
-    ],
+    workflow: ['Share offer text, logo, references & payment → Poster delivered within 24 hours.'],
     notes: [
-      'Management is NOT included in one-time setup plans.',
-      'Ad budget is yours and paid directly to Meta.',
-      'Take Starter Meta Ads (₹4,999/mo) or Advanced Meta Ads (₹8,999/mo) within 7 days of setup and ₹999 is adjusted in your first month.'
+      'Delivery time starts after receiving all required content, references, payment and instructions.',
+      'Creative delivery timeline does not mean an ad will automatically go live within 24 hours; ad launch depends on account approval, payment, review and Meta\'s approval process.'
     ],
-    ctaService: 'Starter Setup (₹999 one-time)'
+    ctaService: 'Ad Poster Design (₹399)'
   },
-  'meta-setup-ai-video': {
-    id: 'meta-setup-ai-video',
-    category: 'Meta Ads Setup (One-Time)',
-    badge: 'Video Ready in 1 Day',
+  'ai-ad-video': {
+    id: 'ai-ad-video',
+    category: 'Creative Production',
+    badge: 'Delivery: Within 24 Hours',
     accent: 'green',
-    title: 'Setup + AI Video',
-    price: '₹2,299',
-    period: 'one-time',
-    tagline: 'Everything in Starter Setup + 1 AI video ad.',
-    bestFor: 'Brands wanting scroll-stopping AI video ads launched quickly without shoot costs.',
-    cadence: 'One-Time Setup • Video Ready in 1 Day',
-    platforms: 'Facebook & Instagram Ads Manager',
+    title: 'AI Advertisement Video',
+    price: '₹1,500',
+    period: '/video',
+    tagline: 'AI-generated advertisement video with script, voiceover & editing delivered within 24 hours.',
+    bestFor: 'Brands wanting fast, eye-catching product or service video ads without physical shoot costs.',
+    cadence: 'Creative Delivery: Within 24 Hours',
+    platforms: 'Instagram, Facebook & Digital Ads',
     deliverables: [
-      'Everything in Starter Setup (1 campaign, targeting, pixel/WhatsApp tracking, ad copy, 2 FREE AI image creatives, 7 days doubt support)',
-      '1 AI video ad',
-      'Video ready in 1 day',
-      'Management NOT included'
+      'Concept & ad scriptwriting',
+      'AI-generated scenes / product visuals',
+      'AI voiceover (Hindi / English / Hinglish)',
+      'Professional editing, captions & brand logo integration',
+      'Delivered within 24 hours'
+    ],
+    workflow: ['Share product details, references & payment → AI video delivered within 24 hours.'],
+    notes: [
+      'Delivery time starts after receiving all required content, references, payment and instructions.',
+      'Creative delivery timeline does not mean an ad will automatically go live within 24 hours; ad launch depends on account approval, payment, review and Meta\'s approval process.'
+    ],
+    ctaService: 'AI Advertisement Video (₹1,500)'
+  },
+  'model-based-ad': {
+    id: 'model-based-ad',
+    category: 'Creative Production',
+    badge: 'Delivery: Within 2 Days (48h)',
+    accent: 'orange',
+    title: 'Model-Based Advertisement Video',
+    price: '₹2,500',
+    period: '/video',
+    tagline: 'Complete ad video production featuring a professional model, delivered within 2 days (48 hours).',
+    bestFor: 'Brands wanting high-trust, human-presented video commercials for Meta Ads.',
+    cadence: 'Creative Delivery: Within 2 Days (48 Hours)',
+    platforms: 'Facebook, Instagram & Digital Ads',
+    deliverables: [
+      'Professional model presentation',
+      'Scriptwriting included',
+      'Voice-over included',
+      'Professional video editing',
+      'Delivered within 2 days (48 hours)'
     ],
     workflow: [
-      'Share product/offer details & ad account access',
-      'AI video ad ready in 1 day along with 2 free AI image creatives',
-      'Campaign goes live right after and is handed over to you'
+      'Share business/product details, footage/references, instructions & payment',
+      'We handle scripting, model presentation, voice-over & editing',
+      'Final video delivered within 2 days (48 hours)'
     ],
     notes: [
-      'Management is NOT included in one-time setup plans.',
-      'Ad budget is yours and paid directly to Meta.'
+      'Delivery time starts after receiving all required content, references, payment and instructions.',
+      'Creative delivery timeline is for production; actual ad launch depends on account approval, payment, review and Meta\'s approval process.'
     ],
-    ctaService: 'Setup + AI Video (₹2,299 one-time)'
-  },
-  'meta-setup-model-video': {
-    id: 'meta-setup-model-video',
-    category: 'Meta Ads Setup (One-Time)',
-    badge: 'MOST TRUSTED',
-    accent: 'orange',
-    title: 'Setup + Model Video',
-    price: '₹3,499',
-    period: 'one-time',
-    tagline: 'Everything in Starter Setup + 1 professional model video ad.',
-    bestFor: 'Businesses wanting high-trust human-presented video ads with full campaign setup.',
-    cadence: 'One-Time Setup • Video Ready in 2 Days',
-    platforms: 'Facebook & Instagram Ads Manager',
-    deliverables: [
-      'Everything in Starter Setup (1 campaign, targeting, pixel/WhatsApp tracking, ad copy, 2 FREE AI image creatives, 7 days doubt support)',
-      '1 professional model video ad',
-      'Video ready in 2 days',
-      'Model charges extra only if applicable',
-      'Management NOT included'
-    ],
-    workflow: [
-      'Share product/business details & raw clips if needed',
-      'Model video ad ready in 2 days',
-      'Campaign goes live right after and is handed over to you'
-    ],
-    notes: [
-      'Model charges extra only if applicable.',
-      'Management is NOT included in one-time setup plans.',
-      'Ad budget is yours and paid directly to Meta.'
-    ],
-    ctaService: 'Setup + Model Video (₹3,499 one-time)'
-  },
-  'starter-meta-ads': {
-    id: 'starter-meta-ads',
-    category: 'Meta Ads Monthly',
-    badge: 'Starter Ads',
-    accent: 'blue',
-    title: 'Starter Meta Ads',
-    price: '₹4,999',
-    period: '/month',
-    tagline: 'Focused Facebook & Instagram ad campaign management with 2 custom creatives.',
-    bestFor: 'Businesses starting paid Meta Ads to generate consistent enquiries and leads.',
-    cadence: 'Monthly Management • Report Every 15 Days',
-    platforms: 'Facebook & Instagram Ads Manager',
-    deliverables: [
-      '1 Ad Campaign',
-      'Facebook & Instagram Ads Management',
-      'Audience Research & Targeting',
-      '2 Custom Ad Creatives',
-      'Meta Pixel Setup',
-      'Basic Event & Conversion Tracking',
-      'Website / Landing Page Check',
-      'Ad Copywriting',
-      'Regular Campaign Optimisation',
-      'Performance Report Every 15 Days'
-    ],
-    workflow: ['Audit ad account & landing page → Launch campaign + 2 creatives → Optimise & report every 15 days.'],
-    notes: [
-      'Advertising budget is separate and paid directly to Meta by the client.',
-      'Take Starter Meta Ads within 7 days of Setup and ₹999 is adjusted in your first month.'
-    ],
-    ctaService: 'Starter Meta Ads (₹4,999/mo)'
-  },
-  'advanced-meta-ads': {
-    id: 'advanced-meta-ads',
-    category: 'Meta Ads Monthly',
-    badge: 'MOST POPULAR',
-    accent: 'orange',
-    title: 'Advanced Meta Ads',
-    price: '₹8,999',
-    period: '/month',
-    tagline: 'Multi-campaign Meta Ads scaling with retargeting, creative testing & 6 custom creatives.',
-    bestFor: 'Growing brands running multiple offers, retargeting funnels & aggressive lead/sales campaigns.',
-    cadence: 'Monthly Management • Report Every 15 Days',
-    platforms: 'Facebook & Instagram Ads Manager',
-    deliverables: [
-      '3 Ad Campaigns',
-      'Facebook & Instagram Ads Management',
-      'Advanced Audience Targeting',
-      '6 Custom Ad Creatives (2 per campaign)',
-      'Meta Pixel Setup',
-      'Advanced Event & Conversion Tracking',
-      'Website / Landing Page Check',
-      'Retargeting Campaigns',
-      'Creative Testing',
-      'Ad Copywriting',
-      'Regular Campaign Optimisation',
-      'Performance Report Every 15 Days'
-    ],
-    workflow: ['Account & funnel audit → Launch 3 campaigns + 6 creatives → Retargeting, testing & 15-day reporting.'],
-    notes: [
-      'Advertising budget is separate and paid directly to Meta by the client.',
-      'Take Advanced Meta Ads within 7 days of Setup and ₹999 is adjusted in your first month.'
-    ],
-    ctaService: 'Advanced Meta Ads (₹8,999/mo)'
+    ctaService: 'Model-Based Advertisement Video (₹2,500)'
   },
   'landing-page': {
     id: 'landing-page',
