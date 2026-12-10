@@ -3988,6 +3988,12 @@ body.has-bottom-bar .whatsapp-float {
   }
 }
 
+.quick-jump-track--wrap {
+  justify-content: center;
+  flex-wrap: wrap;
+  overflow-x: visible;
+}
+
 .quick-jump-btn {
   display: inline-flex;
   align-items: center;

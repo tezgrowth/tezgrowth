@@ -902,6 +902,25 @@
     els.forEach((el) => {
       const fullText = (el.dataset.typeText || el.textContent || 'Customers.').trim();
       el.dataset.typeText = fullText;
+
+      // Lock the heading's full-text height so typing/deleting never shifts the page layout
+      const heading = el.closest('h1');
+      const lockHeight = () => {
+        if (!heading) return;
+        const prevText = el.textContent;
+        heading.style.minHeight = '';
+        el.textContent = fullText;
+        const h = Math.ceil(heading.getBoundingClientRect().height);
+        heading.style.minHeight = `${h}px`;
+        el.textContent = prevText;
+      };
+      lockHeight();
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(lockHeight);
+      }
+      window.addEventListener('load', lockHeight, { passive: true });
+      window.addEventListener('resize', lockHeight, { passive: true });
+
       let index = fullText.length;
       let deleting = true;
 
