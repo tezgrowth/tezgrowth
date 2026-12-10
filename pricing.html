@@ -25,9 +25,20 @@
     <div class="header-glass">
       <a href="index.html" class="brand-logo"><img src="assets/tezgrowth-logo.png" alt="TezGrowth Logo" class="brand-logo-img" width="38" height="38" /><span>Tez<span class="brand-wordmark-accent">Growth</span></span></a>
       <nav class="nav-desktop" aria-label="Primary Navigation">
-        <a href="services.html" class="nav-link">Services</a>
-        <a href="pricing.html" class="nav-link is-active">Pricing</a>
-        <a href="portfolio.html" class="nav-link">Portfolio</a>
+        <div class="nav-dropdown">
+          <a href="pricing.html" class="nav-link nav-dropdown-trigger is-active">
+            Pricing
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <div class="nav-dropdown-menu" aria-label="Pricing sections">
+            <a href="pricing.html#meta-setup">Meta Setup</a>
+            <a href="pricing.html#meta-monthly">Meta Monthly</a>
+            <a href="pricing.html#packages">Social + Ads</a>
+            <a href="pricing.html#videos">Videos &amp; Creatives</a>
+            <a href="pricing.html#websites">Websites</a>
+          </div>
+        </div>
+        <a href="faq.html" class="nav-link">FAQ</a>
         <a href="about.html" class="nav-link">About</a>
         <a href="contact.html" class="nav-link">Contact</a>
       </nav>
@@ -51,9 +62,21 @@
       </button>
     </div>
     <a href="index.html" class="nav-link">Home</a>
-    <a href="services.html" class="nav-link">Services &amp; Deliverables</a>
-    <a href="pricing.html" class="nav-link is-active">Pricing (Single &amp; Monthly)</a>
-    <a href="portfolio.html" class="nav-link">Portfolio</a>
+    <details class="mobile-nav-dropdown" open>
+      <summary>
+        <span>Pricing</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+      </summary>
+      <div class="mobile-nav-sublinks">
+        <a href="pricing.html">All Pricing</a>
+        <a href="pricing.html#meta-setup">Meta Setup</a>
+        <a href="pricing.html#meta-monthly">Meta Monthly</a>
+        <a href="pricing.html#packages">Social + Ads</a>
+        <a href="pricing.html#videos">Videos &amp; Creatives</a>
+        <a href="pricing.html#websites">Websites</a>
+      </div>
+    </details>
+    <a href="faq.html" class="nav-link">FAQ</a>
     <a href="about.html" class="nav-link">About TezGrowth</a>
     <a href="contact.html" class="nav-link">Contact</a>
     <div class="mobile-drawer-cta">
@@ -79,227 +102,358 @@
       </div>
     </section>
 
-    <section class="section">
+    <!-- Sticky Quick-Jump Button Bar -->
+    <div class="quick-jump-bar" data-quick-jump-bar role="navigation" aria-label="Pricing quick jump">
       <div class="container">
-        <!-- Interactive Tab Switcher -->
-        <div class="pricing-tabs" role="tablist" aria-label="Pricing categories">
-          <button type="button" class="pricing-tab-btn is-active" role="tab" aria-selected="true" data-pricing-tab="all">All Pricing</button>
-          <button type="button" class="pricing-tab-btn" role="tab" aria-selected="false" data-pricing-tab="monthly">Monthly Packages</button>
-          <button type="button" class="pricing-tab-btn" role="tab" aria-selected="false" data-pricing-tab="single-creative">Single Video &amp; Design</button>
-          <button type="button" class="pricing-tab-btn" role="tab" aria-selected="false" data-pricing-tab="ads-web">Meta Ads &amp; Websites</button>
-          <button type="button" class="pricing-tab-btn" role="tab" aria-selected="false" data-pricing-tab="single-social">Single Social Plans</button>
+        <div class="quick-jump-track">
+          <a href="#meta-setup" class="quick-jump-btn quick-jump-btn--meta is-active">Meta Setup</a>
+          <a href="#meta-monthly" class="quick-jump-btn quick-jump-btn--meta">Meta Monthly</a>
+          <a href="#packages" class="quick-jump-btn">Social + Ads</a>
+          <a href="#videos" class="quick-jump-btn">Videos &amp; Creatives</a>
+          <a href="#websites" class="quick-jump-btn">Websites</a>
+          <a href="#single-social" class="quick-jump-btn">Single Social</a>
+        </div>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container" style="display: grid; gap: 64px;">
+
+        <!-- 1. #meta-setup: Meta Ads Setup (One-Time) -->
+        <div id="meta-setup" class="pricing-section-anchor">
+          <span class="eyebrow" style="margin-bottom: 10px;">One-Time Campaign Launch</span>
+          <h2 class="section-title" style="font-size: 1.75rem; margin-bottom: 8px;">Meta Ads Setup (One-Time)</h2>
+          <p style="color: var(--text-secondary); margin-bottom: 24px; max-width: 780px;">
+            Get your Facebook &amp; Instagram ad campaign set up and launched cleanly—with zero monthly management commitment.
+          </p>
+          <div class="grid grid--3">
+            <article class="card" data-pricing-card="meta-starter-setup">
+              <span class="badge badge--blue" style="align-self: flex-start; margin-bottom: 10px;">Ads Live in 24h</span>
+              <h3 class="card-title">Starter Setup</h3>
+              <div class="card-price">₹999<span> one-time</span></div>
+              <ul class="check-list">
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>1 campaign setup</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Targeting, pixel/WhatsApp tracking, ad copy</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>2 AI image creatives FREE (worth ₹598)</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Ads live within 24 hours</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>7 days doubt support</li>
+                <li class="check-list__exclude"><svg class="exclude-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Management NOT included</li>
+              </ul>
+              <div class="pricing-card-actions">
+                <button type="button" class="pricing-details-btn" data-pricing-trigger="meta-starter-setup">View Full Details &rarr;</button>
+                <a href="contact.html?service=Starter%20Setup%20(%E2%82%B9999%20one-time)" class="btn btn--outline btn--sm btn--block">Choose Starter Setup</a>
+              </div>
+            </article>
+
+            <article class="card" data-pricing-card="meta-setup-ai-video">
+              <span class="badge badge--green" style="align-self: flex-start; margin-bottom: 10px;">Video Ready in 1 Day</span>
+              <h3 class="card-title">Setup + AI Video</h3>
+              <div class="card-price">₹2,299<span> one-time</span></div>
+              <ul class="check-list">
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Everything in Starter Setup + 1 AI video ad</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Video ready in 1 day</li>
+                <li class="check-list__exclude"><svg class="exclude-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Management NOT included</li>
+              </ul>
+              <div class="pricing-card-actions">
+                <button type="button" class="pricing-details-btn" data-pricing-trigger="meta-setup-ai-video">View Full Details &rarr;</button>
+                <a href="contact.html?service=Setup%20%2B%20AI%20Video%20(%E2%82%B92%2C299%20one-time)" class="btn btn--primary btn--sm btn--block">Choose Setup + AI Video</a>
+              </div>
+            </article>
+
+            <article class="card card--featured" data-pricing-card="meta-setup-model-video">
+              <span class="badge badge--popular">MOST TRUSTED</span>
+              <h3 class="card-title" style="margin-top: 8px;">Setup + Model Video</h3>
+              <div class="card-price">₹3,499<span> one-time</span></div>
+              <ul class="check-list">
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Everything in Starter Setup + 1 professional model video ad</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Video ready in 2 days</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Model charges extra only if applicable</li>
+                <li class="check-list__exclude"><svg class="exclude-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Management NOT included</li>
+              </ul>
+              <div class="pricing-card-actions">
+                <button type="button" class="pricing-details-btn" data-pricing-trigger="meta-setup-model-video">View Full Details &rarr;</button>
+                <a href="contact.html?service=Setup%20%2B%20Model%20Video%20(%E2%82%B93%2C499%20one-time)" class="btn btn--gradient btn--sm btn--block">Choose Setup + Model Video</a>
+              </div>
+            </article>
+          </div>
+          <div class="setup-adjust-banner">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Take Starter Meta Ads (₹4,999/mo) or Advanced Meta Ads (₹8,999/mo) within 7 days of setup and ₹999 is adjusted in your first month.</span>
+          </div>
         </div>
 
-        <!-- Panel 1: All Pricing -->
-        <div data-pricing-panel="all" style="display: grid; gap: 64px;">
-          <!-- Monthly Social Media + Ads Management Packages -->
-          <div>
-            <h2 class="section-title" style="font-size: 1.75rem; margin-bottom: 8px;">Monthly Social Media + Ads Management Packages</h2>
-            <p style="color: var(--text-secondary); margin-bottom: 24px;">Facebook &amp; Instagram management with Meta Ads campaigns. No physical shooting visits—clients provide raw business/product footage.</p>
-            <div class="grid grid--3">
-              <article class="card" data-pricing-card="social-starter">
-                <span class="badge badge--blue" style="align-self: flex-start; margin-bottom: 10px;">Starter Growth</span>
-                <h3 class="card-title">SOCIAL STARTER</h3>
-                <div class="card-price">₹9,999<span>/month</span></div>
-                <ul class="check-list">
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Facebook &amp; Instagram Management</li>
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>4 Reels &bull; 8 Graphic Posts &bull; 8 Stories/mo</li>
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>1 Meta Ads Campaign &bull; 2 Free Ad Creatives</li>
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Ad Copywriting &amp; Audience Targeting</li>
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Basic Tracking, Optimisation &amp; Reporting</li>
-                </ul>
-                <div class="pricing-card-actions">
-                  <button type="button" class="pricing-details-btn" data-pricing-trigger="social-starter">View Full Details &rarr;</button>
-                  <a href="contact.html?service=SOCIAL%20STARTER%20(%E2%82%B99%2C999%2Fmo)" class="btn btn--outline btn--block">Start Growing Your Business</a>
-                </div>
-              </article>
-
-              <article class="card card--featured" data-pricing-card="business-growth">
-                <span class="badge badge--popular">MOST POPULAR</span>
-                <h3 class="card-title" style="margin-top: 8px;">BUSINESS GROWTH</h3>
-                <div class="card-price">₹17,999<span>/month</span></div>
-                <ul class="check-list">
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Facebook &amp; Instagram Management</li>
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>8 Reels &bull; 12 Graphic Designs &bull; 12 Stories/mo</li>
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>3 Meta Ads Campaigns &bull; 6 Ad Creatives</li>
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Retargeting, Creative Testing &amp; Optimisation</li>
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>No physical shoots (client provides footage)</li>
-                </ul>
-                <div class="pricing-card-actions">
-                  <button type="button" class="pricing-details-btn" data-pricing-trigger="business-growth">View Full Details &rarr;</button>
-                  <a href="contact.html?service=BUSINESS%20GROWTH%20(%E2%82%B917%2C999%2Fmo)" class="btn btn--gradient btn--block">Get a Free Consultation</a>
-                </div>
-              </article>
-
-              <article class="card" data-pricing-card="complete-growth">
-                <span class="badge badge--green" style="align-self: flex-start; margin-bottom: 10px;">Full Scale</span>
-                <h3 class="card-title">COMPLETE GROWTH</h3>
-                <div class="card-price">₹29,999<span>/month</span></div>
-                <ul class="check-list">
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Facebook &amp; Instagram Management</li>
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>15 Reels &bull; 20 Graphic Designs &bull; 20 Stories/mo</li>
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>5 Meta Ads Campaigns &bull; 10 Ad Creatives</li>
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Basic Business Website (₹9,999 plan) included + 1 yr domain/hosting &amp; 2 mo free care</li>
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>No physical shoots (client provides footage)</li>
-                </ul>
-                <div class="pricing-card-actions">
-                  <button type="button" class="pricing-details-btn" data-pricing-trigger="complete-growth">View Full Details &rarr;</button>
-                  <a href="contact.html?service=COMPLETE%20GROWTH%20(%E2%82%B929%2C999%2Fmo)" class="btn btn--purple btn--block">Start Growing Your Business</a>
-                </div>
-              </article>
-            </div>
-          </div>
-
-          <!-- Single Video & Creative Services -->
-          <div id="single-services">
-            <h2 class="section-title" style="font-size: 1.75rem; margin-bottom: 24px;">Single Video &amp; Creative Services</h2>
-            <div class="grid grid--3">
-              <article class="card" data-pricing-card="ugc-ad-video">
-                <span class="badge badge--blue" style="align-self: flex-start; margin-bottom: 10px;">Delivery: 3 Days</span>
-                <h3 class="card-title">UGC Style Ad Video</h3>
-                <div class="card-price">₹1,000<span>/video</span></div>
-                <ul class="check-list">
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>UGC-style advertising video featuring a model</li>
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Natural, engaging and relatable presentation</li>
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Professional editing, script and voice-over</li>
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Suitable for Facebook and Instagram ads</li>
-                </ul>
-                <div class="pricing-card-actions">
-                  <button type="button" class="pricing-details-btn" data-pricing-trigger="ugc-ad-video">View Full Details &rarr;</button>
-                  <a href="contact.html?service=UGC%20Style%20Ad%20Video%20(%E2%82%B91%2C000%2Fvideo)" class="btn btn--outline btn--sm btn--block">Order UGC Ad</a>
-                </div>
-              </article>
-
-              <article class="card card--featured" data-pricing-card="model-based-ad">
-                <span class="badge badge--orange" style="align-self: flex-start; margin-bottom: 10px;">Delivery: 2 Days</span>
-                <h3 class="card-title">Professional Model-Based Ad</h3>
-                <div class="card-price">₹2,999<span>/video</span></div>
-                <ul class="check-list">
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Professional female actor/model presentation</li>
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Scriptwriting, voice-over &amp; editing included</li>
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Complete ad video production</li>
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Just share business/product footage &amp; info</li>
-                </ul>
-                <div class="pricing-card-actions">
-                  <button type="button" class="pricing-details-btn" data-pricing-trigger="model-based-ad">View Full Details &rarr;</button>
-                  <a href="contact.html?service=Professional%20Model-Based%20Ad%20(%E2%82%B92%2C999%2Fvideo)" class="btn btn--gradient btn--sm btn--block">Order Model Ad</a>
-                </div>
-              </article>
-
-              <article class="card" data-pricing-card="poster-design">
-                <span class="badge badge--green" style="align-self: flex-start; margin-bottom: 10px;">Within 24 Hours</span>
-                <h3 class="card-title">Promotional Poster / Graphic Design</h3>
-                <div class="card-price">₹399<span>/design</span></div>
-                <ul class="check-list">
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Premium promotional poster design</li>
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Designed using the client’s brand colours</li>
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Custom typography and professional layout</li>
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Suitable for Instagram, Facebook &amp; ad campaigns</li>
-                </ul>
-                <div class="pricing-card-actions">
-                  <button type="button" class="pricing-details-btn" data-pricing-trigger="poster-design">View Full Details &rarr;</button>
-                  <a href="contact.html?service=Promotional%20Poster%20%2F%20Graphic%20Design%20(%E2%82%B9399%2Fdesign)" class="btn btn--outline btn--sm btn--block">Order Design</a>
-                </div>
-              </article>
-
-              <article class="card" data-pricing-card="ai-ad-video">
-                <span class="badge badge--green" style="align-self: flex-start; margin-bottom: 10px;">AI Studio</span>
-                <h3 class="card-title">AI Advertisement Video</h3>
-                <div class="card-price">Starting ₹1,499<span>/video</span></div>
-                <p style="color: var(--text-secondary); margin-bottom: 18px; flex: 1;">AI-generated cinematic scenes, scriptwriting, studio AI voiceover &amp; professional ad editing.</p>
-                <div class="pricing-card-actions">
-                  <button type="button" class="pricing-details-btn" data-pricing-trigger="ai-ad-video">View Full Details &rarr;</button>
-                  <a href="contact.html?service=AI%20Advertisement%20Video%20(Starting%20%E2%82%B91%2C499)" class="btn btn--outline btn--sm btn--block">Order AI Video</a>
-                </div>
-              </article>
-            </div>
-          </div>
-
-          <!-- Meta Ads Management -->
-          <div id="meta-ads">
-            <h2 class="section-title" style="font-size: 1.75rem; margin-bottom: 24px;">Meta Ads Management</h2>
-            <div class="grid grid--2">
-              <article class="card card--navy" data-pricing-card="starter-meta-ads">
-                <span class="badge badge--blue" style="align-self: flex-start; margin-bottom: 10px;">Starter Ads</span>
-                <h3 class="card-title">Starter Meta Ads</h3>
-                <div class="card-price">₹4,999<span>/month</span></div>
-                <ul class="check-list">
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>1 Ad Campaign (Facebook &amp; Instagram)</li>
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Audience Research &amp; Targeting</li>
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>2 Custom Ad Creatives &bull; Ad Copywriting</li>
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Meta Pixel Setup &amp; Basic Event Tracking</li>
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Website / Landing Page Check</li>
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Regular Optimisation &amp; Report Every 15 Days</li>
-                </ul>
-                <div class="pricing-card-actions">
-                  <button type="button" class="pricing-details-btn" data-pricing-trigger="starter-meta-ads">View Full Details &rarr;</button>
-                  <a href="contact.html?service=Starter%20Meta%20Ads%20(%E2%82%B94%2C999%2Fmo)" class="btn btn--primary btn--sm btn--block">Choose Starter Meta Ads</a>
-                </div>
-              </article>
-
-              <article class="card card--featured" data-pricing-card="advanced-meta-ads">
-                <span class="badge badge--popular">RECOMMENDED FOR SCALING</span>
-                <h3 class="card-title" style="margin-top: 8px;">Advanced Meta Ads</h3>
-                <div class="card-price">₹8,999<span>/month</span></div>
-                <ul class="check-list">
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>3 Ad Campaigns (Facebook &amp; Instagram)</li>
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Advanced Audience Targeting &amp; Retargeting</li>
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>6 Custom Ad Creatives (2 per campaign)</li>
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Meta Pixel + Advanced Event &amp; Conversion Tracking</li>
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Creative Testing, Ad Copy &amp; Website Check</li>
-                  <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Regular Optimisation &amp; Report Every 15 Days</li>
-                </ul>
-                <div class="pricing-card-actions">
-                  <button type="button" class="pricing-details-btn" data-pricing-trigger="advanced-meta-ads">View Full Details &rarr;</button>
-                  <a href="contact.html?service=Advanced%20Meta%20Ads%20(%E2%82%B98%2C999%2Fmo)" class="btn btn--gradient btn--sm btn--block">Choose Advanced Meta Ads</a>
-                </div>
-              </article>
-            </div>
-
-            <div class="notice-box notice-box--warning" style="margin-top: 20px;">
-              <div class="notice-title">Important Meta Ads Notes</div>
-              <p class="notice-text">
-                &bull; Advertising budget is separate.<br />
-                &bull; Client pays the advertising budget directly to Meta.<br />
-                &bull; Additional technical work such as complex GTM or Conversion API integrations may be quoted separately.
-              </p>
-            </div>
-
-            <!-- Custom Meta Ads Package -->
-            <article class="card custom-meta-ads-box" id="custom-meta-ads" style="margin-top: 24px;">
-              <span class="badge badge--orange" style="align-self: flex-start; margin-bottom: 10px;">Tailored Plan</span>
-              <h3 class="card-title">Custom Meta Ads Package</h3>
-              <p style="color: var(--text-secondary); margin-bottom: 18px;">
-                Need a different number of campaigns or a custom advertising budget? Tell us your requirements and we will create a tailored Meta Ads management plan for your business.
-              </p>
-              <div class="form-grid form-grid--2" style="margin-bottom: 14px;">
-                <div class="form-group" style="margin-bottom: 0;">
-                  <label class="form-label">Number of campaigns required</label>
-                  <input type="text" class="form-control" data-custom-ads-campaigns placeholder="e.g., 5 campaigns" />
-                </div>
-                <div class="form-group" style="margin-bottom: 0;">
-                  <label class="form-label">Monthly advertising budget</label>
-                  <input type="text" class="form-control" data-custom-ads-budget placeholder="e.g., ₹30,000/month" />
-                </div>
-                <div class="form-group" style="margin-bottom: 0;">
-                  <label class="form-label">Number of creatives required</label>
-                  <input type="text" class="form-control" data-custom-ads-creatives placeholder="e.g., 10 creatives" />
-                </div>
-                <div class="form-group" style="margin-bottom: 0;">
-                  <label class="form-label">Additional requirements</label>
-                  <input type="text" class="form-control" data-custom-ads-notes placeholder="e.g., Retargeting, lead forms, e-commerce" />
-                </div>
+        <!-- 2. #meta-monthly: Meta Ads Monthly -->
+        <div id="meta-monthly" class="pricing-section-anchor">
+          <span class="eyebrow" style="margin-bottom: 10px;">Ongoing Campaign Management</span>
+          <h2 class="section-title" style="font-size: 1.75rem; margin-bottom: 24px;">Meta Ads Monthly</h2>
+          <div class="grid grid--2">
+            <article class="card card--navy" data-pricing-card="starter-meta-ads">
+              <span class="badge badge--blue" style="align-self: flex-start; margin-bottom: 10px;">Starter Ads</span>
+              <h3 class="card-title">Starter Meta Ads</h3>
+              <div class="card-price">₹4,999<span>/month</span></div>
+              <ul class="check-list">
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>1 Ad Campaign (Facebook &amp; Instagram)</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Audience Research &amp; Targeting</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>2 Custom Ad Creatives &bull; Ad Copywriting</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Meta Pixel Setup &amp; Basic Event Tracking</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Website / Landing Page Check</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Regular Optimisation &amp; Report Every 15 Days</li>
+              </ul>
+              <div class="pricing-card-actions">
+                <button type="button" class="pricing-details-btn" data-pricing-trigger="starter-meta-ads">View Full Details &rarr;</button>
+                <a href="contact.html?service=Starter%20Meta%20Ads%20(%E2%82%B94%2C999%2Fmo)" class="btn btn--primary btn--sm btn--block">Choose Starter Meta Ads</a>
               </div>
-              <div style="display: flex; flex-wrap: wrap; gap: 12px;">
-                <a href="https://wa.me/918630027341?text=Hi%20TezGrowth%2C%20I%20would%20like%20a%20Custom%20Meta%20Ads%20Package%20quotation." data-custom-ads-wa target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">Discuss on WhatsApp</a>
-                <a href="mailto:hello@tezgrowth.com?subject=Custom%20Meta%20Ads%20Package%20Enquiry" data-custom-ads-email class="btn btn--outline">Discuss via Email</a>
+            </article>
+
+            <article class="card card--featured" data-pricing-card="advanced-meta-ads">
+              <span class="badge badge--popular">MOST POPULAR</span>
+              <h3 class="card-title" style="margin-top: 8px;">Advanced Meta Ads</h3>
+              <div class="card-price">₹8,999<span>/month</span></div>
+              <ul class="check-list">
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>3 Ad Campaigns (Facebook &amp; Instagram)</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Advanced Audience Targeting &amp; Retargeting</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>6 Custom Ad Creatives (2 per campaign)</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Meta Pixel + Advanced Event &amp; Conversion Tracking</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Creative Testing, Ad Copy &amp; Website Check</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Regular Optimisation &amp; Report Every 15 Days</li>
+              </ul>
+              <div class="pricing-card-actions">
+                <button type="button" class="pricing-details-btn" data-pricing-trigger="advanced-meta-ads">View Full Details &rarr;</button>
+                <a href="contact.html?service=Advanced%20Meta%20Ads%20(%E2%82%B98%2C999%2Fmo)" class="btn btn--gradient btn--sm btn--block">Choose Advanced Meta Ads</a>
               </div>
             </article>
           </div>
 
-          <!-- Website Development -->
-          <div id="website-development">
-            <h2 class="section-title" style="font-size: 1.75rem; margin-bottom: 24px;">Website Development</h2>
+          <!-- Custom Meta Ads Package -->
+          <article class="card custom-meta-ads-box" id="custom-meta-ads" style="margin-top: 24px;">
+            <span class="badge badge--orange" style="align-self: flex-start; margin-bottom: 10px;">Tailored Plan</span>
+            <h3 class="card-title">Custom Meta Ads Package</h3>
+            <p style="color: var(--text-secondary); margin-bottom: 18px;">
+              Need a different number of campaigns or a custom advertising budget? Tell us your requirements and we will create a tailored Meta Ads management plan for your business.
+            </p>
+            <div class="form-grid form-grid--2" style="margin-bottom: 14px;">
+              <div class="form-group" style="margin-bottom: 0;">
+                <label class="form-label">Number of campaigns required</label>
+                <input type="text" class="form-control" data-custom-ads-campaigns placeholder="e.g., 5 campaigns" />
+              </div>
+              <div class="form-group" style="margin-bottom: 0;">
+                <label class="form-label">Monthly advertising budget</label>
+                <input type="text" class="form-control" data-custom-ads-budget placeholder="e.g., ₹30,000/month" />
+              </div>
+              <div class="form-group" style="margin-bottom: 0;">
+                <label class="form-label">Number of creatives required</label>
+                <input type="text" class="form-control" data-custom-ads-creatives placeholder="e.g., 10 creatives" />
+              </div>
+              <div class="form-group" style="margin-bottom: 0;">
+                <label class="form-label">Additional requirements</label>
+                <input type="text" class="form-control" data-custom-ads-notes placeholder="e.g., Retargeting, lead forms, e-commerce" />
+              </div>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+              <a href="https://wa.me/918630027341?text=Hi%20TezGrowth%2C%20I%20would%20like%20a%20Custom%20Meta%20Ads%20Package%20quotation." data-custom-ads-wa target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">Discuss on WhatsApp</a>
+              <a href="mailto:hello@tezgrowth.com?subject=Custom%20Meta%20Ads%20Package%20Enquiry" data-custom-ads-email class="btn btn--outline">Discuss via Email</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- 3. #packages: Social + Ads Packages -->
+        <div id="packages" class="pricing-section-anchor">
+          <h2 class="section-title" style="font-size: 1.75rem; margin-bottom: 8px;">Social + Ads Packages</h2>
+          <p style="color: var(--text-secondary); margin-bottom: 24px;">High-quality photo posts, stories, AI image creatives &amp; Meta Ads management. No reels included.</p>
+          <div class="grid grid--3">
+            <article class="card" data-pricing-card="social-starter">
+              <span class="badge badge--blue" style="align-self: flex-start; margin-bottom: 10px;">Starter Growth</span>
+              <h3 class="card-title">SOCIAL STARTER</h3>
+              <div class="card-price">₹9,999<span>/month</span></div>
+              <div class="card-bought-separately">Bought separately: ₹10,596</div>
+              <ul class="check-list">
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>10 high-quality photo posts</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>10 stories</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>1 Meta Ads campaign</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>4 AI image creatives</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Ad copy, targeting, tracking, report</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Ad budget up to ₹30,000/mo</li>
+              </ul>
+              <div class="pricing-card-actions">
+                <button type="button" class="pricing-details-btn" data-pricing-trigger="social-starter">View Full Details &rarr;</button>
+                <a href="contact.html?service=SOCIAL%20STARTER%20(%E2%82%B99%2C999%2Fmo)" class="btn btn--outline btn--block">Start Growing Your Business</a>
+              </div>
+            </article>
+
+            <article class="card card--featured" data-pricing-card="business-growth">
+              <span class="badge badge--popular">MOST POPULAR</span>
+              <h3 class="card-title" style="margin-top: 8px;">BUSINESS GROWTH</h3>
+              <div class="card-price">₹17,999<span>/month</span></div>
+              <div class="card-bought-separately">Bought separately: ₹18,997</div>
+              <ul class="check-list">
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>20 photo posts</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>20 stories</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>3 Meta Ads campaigns</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>6 AI image creatives</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Retargeting, creative testing, report</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Ad budget up to ₹1,00,000/mo</li>
+              </ul>
+              <div class="pricing-card-actions">
+                <button type="button" class="pricing-details-btn" data-pricing-trigger="business-growth">View Full Details &rarr;</button>
+                <a href="contact.html?service=BUSINESS%20GROWTH%20(%E2%82%B917%2C999%2Fmo)" class="btn btn--gradient btn--block">Get a Free Consultation</a>
+              </div>
+            </article>
+
+            <article class="card" data-pricing-card="complete-growth">
+              <span class="badge badge--green" style="align-self: flex-start; margin-bottom: 10px;">Full Scale</span>
+              <h3 class="card-title">COMPLETE GROWTH</h3>
+              <div class="card-price">₹24,999<span>/month</span></div>
+              <div class="card-bought-separately">Bought separately: ₹28,192</div>
+              <ul class="check-list">
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>30 photo posts</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>30 stories</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>5 Meta Ads campaigns</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>10 AI image creatives</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Advanced retargeting and testing, report</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Ad budget up to ₹1,00,000/mo</li>
+              </ul>
+              <div class="pricing-card-actions">
+                <button type="button" class="pricing-details-btn" data-pricing-trigger="complete-growth">View Full Details &rarr;</button>
+                <a href="contact.html?service=COMPLETE%20GROWTH%20(%E2%82%B924%2C999%2Fmo)" class="btn btn--purple btn--block">Start Growing Your Business</a>
+              </div>
+            </article>
+          </div>
+          <div class="notice-box notice-box--warning" style="margin-top: 20px;">
+            <div class="notice-title">Package Notes</div>
+            <p class="notice-text">
+              No reels included. Ad budget is paid directly to Meta. Unused deliverables do not roll over. Above the ad budget limit, 10% of extra ad spend applies.
+            </p>
+          </div>
+        </div>
+
+        <!-- 4. #videos: Videos & Creatives -->
+        <div id="videos" class="pricing-section-anchor">
+          <h2 class="section-title" style="font-size: 1.75rem; margin-bottom: 24px;">Videos &amp; Creatives</h2>
+          <div class="grid grid--3" style="margin-bottom: 28px;">
+            <article class="card" data-pricing-card="ai-image-creative">
+              <span class="badge badge--green" style="align-self: flex-start; margin-bottom: 10px;">4 to 5 Hours</span>
+              <h3 class="card-title">AI Image Creative</h3>
+              <div class="card-price">₹299<span>/creative</span></div>
+              <ul class="check-list">
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>1 custom AI image creative</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Ad-ready headline &amp; offer layout</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Brand colours &amp; logo integration</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Delivered in 4 to 5 hours</li>
+              </ul>
+              <div class="pricing-card-actions">
+                <button type="button" class="pricing-details-btn" data-pricing-trigger="ai-image-creative">View Full Details &rarr;</button>
+                <a href="contact.html?service=AI%20Image%20Creative%20(%E2%82%B9299%2Fcreative)" class="btn btn--outline btn--sm btn--block">Order AI Creative</a>
+              </div>
+            </article>
+
+            <article class="card" data-pricing-card="poster-design">
+              <span class="badge badge--green" style="align-self: flex-start; margin-bottom: 10px;">Within 24 Hours</span>
+              <h3 class="card-title">Promotional Poster / Graphic Design</h3>
+              <div class="card-price">₹399<span>/design</span></div>
+              <ul class="check-list">
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Premium promotional poster design</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Designed using the client’s brand colours</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Custom typography and professional layout</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Suitable for Instagram, Facebook &amp; ad campaigns</li>
+              </ul>
+              <div class="pricing-card-actions">
+                <button type="button" class="pricing-details-btn" data-pricing-trigger="poster-design">View Full Details &rarr;</button>
+                <a href="contact.html?service=Promotional%20Poster%20%2F%20Graphic%20Design%20(%E2%82%B9399%2Fdesign)" class="btn btn--outline btn--sm btn--block">Order Poster</a>
+              </div>
+            </article>
+
+            <article class="card" data-pricing-card="ai-ad-video">
+              <span class="badge badge--green" style="align-self: flex-start; margin-bottom: 10px;">Delivery: 1 Day</span>
+              <h3 class="card-title">AI Advertisement Video</h3>
+              <div class="card-price">₹1,499<span>/video</span></div>
+              <ul class="check-list">
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Concept &amp; ad scriptwriting</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>AI-generated cinematic scenes / product visuals</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Studio-quality AI voiceover &amp; editing</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Delivered in 1 day</li>
+              </ul>
+              <div class="pricing-card-actions">
+                <button type="button" class="pricing-details-btn" data-pricing-trigger="ai-ad-video">View Full Details &rarr;</button>
+                <a href="contact.html?service=AI%20Advertisement%20Video%20(%E2%82%B91%2C499%2Fvideo)" class="btn btn--outline btn--sm btn--block">Order AI Video</a>
+              </div>
+            </article>
+
+            <article class="card" data-pricing-card="ugc-ad-video">
+              <span class="badge badge--blue" style="align-self: flex-start; margin-bottom: 10px;">Delivery: 3 Days</span>
+              <h3 class="card-title">UGC Style Ad Video</h3>
+              <div class="card-price">₹1,999<span>/video</span></div>
+              <ul class="check-list">
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>UGC-style advertising video featuring a model</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Natural, engaging and relatable presentation</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Professional editing, script and voice-over</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Suitable for Facebook and Instagram ads</li>
+              </ul>
+              <div class="pricing-card-actions">
+                <button type="button" class="pricing-details-btn" data-pricing-trigger="ugc-ad-video">View Full Details &rarr;</button>
+                <a href="contact.html?service=UGC%20Style%20Ad%20Video%20(%E2%82%B91%2C999%2Fvideo)" class="btn btn--outline btn--sm btn--block">Order UGC Ad</a>
+              </div>
+            </article>
+
+            <article class="card card--featured" data-pricing-card="model-based-ad">
+              <span class="badge badge--orange" style="align-self: flex-start; margin-bottom: 10px;">Delivery: 2 Days</span>
+              <h3 class="card-title">Professional Model-Based Ad</h3>
+              <div class="card-price">₹2,999<span>/video</span></div>
+              <ul class="check-list">
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Professional female actor/model presentation</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Scriptwriting, voice-over &amp; editing included</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Complete ad video production</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Just share business/product footage &amp; info</li>
+              </ul>
+              <div class="pricing-card-actions">
+                <button type="button" class="pricing-details-btn" data-pricing-trigger="model-based-ad">View Full Details &rarr;</button>
+                <a href="contact.html?service=Professional%20Model-Based%20Ad%20(%E2%82%B92%2C999%2Fvideo)" class="btn btn--gradient btn--sm btn--block">Order Model Ad</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Delivery Box (H) -->
+          <div class="delivery-strip" style="margin-bottom: 24px;">
+            <div class="pricing-subgroup-title" style="margin-bottom: 4px;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <span>Delivery Timeline</span>
+            </div>
+            <div class="delivery-grid">
+              <div class="delivery-item">
+                <span class="delivery-item__label">AI image creatives</span>
+                <span class="delivery-item__time">4–5 hours</span>
+              </div>
+              <div class="delivery-item">
+                <span class="delivery-item__label">AI video</span>
+                <span class="delivery-item__time">1 day</span>
+              </div>
+              <div class="delivery-item">
+                <span class="delivery-item__label">Model video</span>
+                <span class="delivery-item__time">2 days</span>
+              </div>
+            </div>
+            <div class="delivery-live-notes">
+              <span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                Ads live within <strong>24 hours</strong> with image/AI video, <strong>2 days</strong> with model video
+              </span>
+            </div>
+          </div>
+
+          <!-- Bulk Card (I) -->
+          <div class="bulk-discount-card">
+            <div class="bulk-discount-card__body">
+              <span class="badge badge--green">Bulk &amp; Combo Savings</span>
+              <h3 class="bulk-discount-card__title">Need Multiple Videos or Creatives?</h3>
+              <p class="bulk-discount-card__text">Taking 5+ model videos together? Get a special discount. Also taking AI videos or creatives? Ask for a combo.</p>
+            </div>
+            <a href="https://wa.me/918630027341?text=Hi%20TezGrowth%2C%20I%20want%20bulk%20discount%20on%20video%20ads" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">Get Bulk Discount on WhatsApp</a>
+          </div>
+        </div>
+
+        <!-- 5. #websites: Websites and Website Management -->
+        <div id="websites" class="pricing-section-anchor" style="display: grid; gap: 40px;">
+          <div>
+            <h2 class="section-title" style="font-size: 1.75rem; margin-bottom: 24px;">Websites &amp; Website Management</h2>
             <div class="grid grid--3">
               <article class="card" data-pricing-card="landing-page">
                 <span class="badge badge--blue" style="align-self: flex-start; margin-bottom: 10px;">Delivery: 3 Days</span>
@@ -353,9 +507,8 @@
             </div>
           </div>
 
-          <!-- Website Management -->
           <div id="website-management">
-            <h2 class="section-title" style="font-size: 1.75rem; margin-bottom: 8px;">Website Management</h2>
+            <h3 class="section-title" style="font-size: 1.5rem; margin-bottom: 8px;">Website Management</h3>
             <p style="color: var(--text-secondary); margin-bottom: 24px; max-width: 780px;">
               Regular website maintenance is essential to keep your website secure, updated, fast, and working properly without unexpected downtime or technical issues.
             </p>
@@ -392,234 +545,162 @@
               </article>
             </div>
           </div>
+        </div>
 
-          <!-- Single Social Plans -->
+        <!-- 6. #single-social: Single Social Plans -->
+        <div id="single-social" class="pricing-section-anchor">
+          <h2 class="section-title" style="font-size: 1.75rem; margin-bottom: 8px;">Single Social Plans</h2>
+          <p style="color: var(--text-secondary); margin-bottom: 24px;">10 high-quality photo posts + 10 stories, captions &amp; scheduling. No reels included.</p>
+          <div class="grid grid--3">
+            <article class="card" data-pricing-card="instagram-management">
+              <span class="badge badge--blue" style="align-self: flex-start; margin-bottom: 10px;">Single Platform</span>
+              <h3 class="card-title">Instagram Management</h3>
+              <div class="card-price">₹3,499<span>/month</span></div>
+              <ul class="check-list">
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>10 photo posts + 10 stories</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Captions &amp; scheduling</li>
+                <li class="check-list__exclude"><svg class="exclude-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>No reels included</li>
+              </ul>
+              <div class="pricing-card-actions">
+                <button type="button" class="pricing-details-btn" data-pricing-trigger="instagram-management">View Full Details &rarr;</button>
+                <a href="contact.html?service=Instagram%20Management" class="btn btn--primary btn--sm btn--block">Choose Instagram</a>
+              </div>
+            </article>
+
+            <article class="card" data-pricing-card="facebook-management">
+              <span class="badge badge--blue" style="align-self: flex-start; margin-bottom: 10px;">Single Platform</span>
+              <h3 class="card-title">Facebook Management</h3>
+              <div class="card-price">₹2,499<span>/month</span></div>
+              <ul class="check-list">
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>10 photo posts + 10 stories</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Captions &amp; scheduling</li>
+                <li class="check-list__exclude"><svg class="exclude-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>No reels included</li>
+              </ul>
+              <div class="pricing-card-actions">
+                <button type="button" class="pricing-details-btn" data-pricing-trigger="facebook-management">View Full Details &rarr;</button>
+                <a href="contact.html?service=Facebook%20Management" class="btn btn--primary btn--sm btn--block">Choose Facebook</a>
+              </div>
+            </article>
+
+            <article class="card" data-pricing-card="ig-fb-bundle">
+              <span class="badge badge--green" style="align-self: flex-start; margin-bottom: 10px;">2-Platform Bundle</span>
+              <h3 class="card-title">Instagram + Facebook</h3>
+              <div class="card-price">₹4,999<span>/month</span></div>
+              <ul class="check-list">
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>10 photo posts + 10 stories</li>
+                <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Captions &amp; scheduling</li>
+                <li class="check-list__exclude"><svg class="exclude-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>No reels included</li>
+              </ul>
+              <div class="pricing-card-actions">
+                <button type="button" class="pricing-details-btn" data-pricing-trigger="ig-fb-bundle">View Full Details &rarr;</button>
+                <a href="contact.html?service=Instagram%20%2B%20Facebook%20Bundle" class="btn btn--outline btn--sm btn--block">Choose Bundle</a>
+              </div>
+            </article>
+          </div>
+          <div class="notice-box notice-box--warning" style="margin-top: 20px;">
+            <div class="notice-title">Social Plan Notes</div>
+            <p class="notice-text">
+              No reels included. Ad budget is paid directly to Meta. Unused deliverables do not roll over. Above the ad budget limit, 10% of extra ad spend applies.
+            </p>
+          </div>
+        </div>
+
+        <!-- Trust Section (J): Clear Pricing. No Hidden Charges. -->
+        <div class="trust-section-box" id="clear-pricing-trust">
           <div>
-            <h2 class="section-title" style="font-size: 1.75rem; margin-bottom: 24px;">Single Social Media &amp; Bundle Pricing</h2>
-            <div class="grid grid--3">
-              <article class="card" data-pricing-card="instagram-management">
-                <span class="badge badge--blue" style="align-self: flex-start; margin-bottom: 10px;">Single Platform</span>
-                <h3 class="card-title">Instagram Management</h3>
-                <div class="card-price">₹3,499<span>/month</span></div>
-                <p style="color: var(--text-secondary); margin-bottom: 18px; flex: 1;">4 reels (client footage), 8 photo posts/designs, 8 stories, captions, hashtags, scheduling &amp; profile optimization.</p>
-                <div class="pricing-card-actions">
-                  <button type="button" class="pricing-details-btn" data-pricing-trigger="instagram-management">View Full Details &rarr;</button>
-                  <a href="contact.html?service=Instagram%20Management" class="btn btn--primary btn--sm btn--block">Choose Instagram</a>
-                </div>
-              </article>
-              <article class="card" data-pricing-card="facebook-management">
-                <span class="badge badge--blue" style="align-self: flex-start; margin-bottom: 10px;">Single Platform</span>
-                <h3 class="card-title">Facebook Management</h3>
-                <div class="card-price">₹2,499<span>/month</span></div>
-                <p style="color: var(--text-secondary); margin-bottom: 18px; flex: 1;">8 posts, 4 promotional reels (client footage), 8 stories, captions, scheduling &amp; page optimization.</p>
-                <div class="pricing-card-actions">
-                  <button type="button" class="pricing-details-btn" data-pricing-trigger="facebook-management">View Full Details &rarr;</button>
-                  <a href="contact.html?service=Facebook%20Management" class="btn btn--primary btn--sm btn--block">Choose Facebook</a>
-                </div>
-              </article>
-              <article class="card" data-pricing-card="ig-fb-bundle">
-                <span class="badge badge--green" style="align-self: flex-start; margin-bottom: 10px;">2-Platform Bundle</span>
-                <h3 class="card-title">Instagram + Facebook</h3>
-                <div class="card-price">₹4,999<span>/month</span></div>
-                <p style="color: var(--text-secondary); margin-bottom: 18px; flex: 1;">Combined Instagram + Facebook management deliverables synced under one monthly calendar.</p>
-                <div class="pricing-card-actions">
-                  <button type="button" class="pricing-details-btn" data-pricing-trigger="ig-fb-bundle">View Full Details &rarr;</button>
-                  <a href="contact.html?service=Instagram%20%2B%20Facebook%20Bundle" class="btn btn--outline btn--sm btn--block">Choose Bundle</a>
-                </div>
-              </article>
+            <span class="eyebrow eyebrow--green" style="margin-bottom: 10px;">100% Honest &amp; Transparent</span>
+            <h2 class="section-title" style="font-size: 1.5rem; margin-bottom: 14px;">Clear Pricing. No Hidden Charges.</h2>
+            <div class="trust-points-grid">
+              <div class="trust-point">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Ad budget is yours and is paid directly to Meta. We never take your ad money.</span>
+              </div>
+              <div class="trust-point">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Setup plans have no management. You only pay for what you choose.</span>
+              </div>
+              <div class="trust-point">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Fixed deliverables with no rollover. Unused monthly items do not carry forward.</span>
+              </div>
+              <div class="trust-point">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>We guarantee our work and delivery time, but not exact sales results (results depend on your product, offer and market).</span>
+              </div>
             </div>
           </div>
-        </div>
 
-        <!-- Filtered Tab Panels -->
-        <div data-pricing-panel="monthly" hidden>
-          <p style="margin-bottom: 20px; color: var(--text-secondary);">Showing Monthly Social Media + Ads Management Packages (Facebook &amp; Instagram only; no physical shooting visits):</p>
-          <div class="grid grid--3">
-            <article class="card" data-pricing-card="social-starter">
-              <span class="badge badge--blue" style="align-self: flex-start; margin-bottom: 10px;">Starter Growth</span>
-              <h3 class="card-title">SOCIAL STARTER</h3>
-              <div class="card-price">₹9,999<span>/month</span></div>
-              <p style="color: var(--text-secondary); margin-bottom: 18px; flex: 1;">Facebook &amp; Instagram, 4 reels, 8 graphic posts, 8 stories, 1 Meta Ads campaign, 2 free ad creatives, targeting &amp; reporting.</p>
-              <div class="pricing-card-actions">
-                <button type="button" class="pricing-details-btn" data-pricing-trigger="social-starter">View Full Details &rarr;</button>
-                <a href="contact.html?service=SOCIAL%20STARTER%20(%E2%82%B99%2C999%2Fmo)" class="btn btn--outline btn--block">Choose Social Starter</a>
-              </div>
-            </article>
-            <article class="card card--featured" data-pricing-card="business-growth">
-              <span class="badge badge--popular">MOST POPULAR</span>
-              <h3 class="card-title" style="margin-top: 8px;">BUSINESS GROWTH</h3>
-              <div class="card-price">₹17,999<span>/month</span></div>
-              <p style="color: var(--text-secondary); margin-bottom: 18px; flex: 1;">Facebook &amp; Instagram, 8 reels, 12 graphic designs, 12 stories, 3 Meta Ads campaigns, 6 ad creatives, retargeting &amp; testing. Client provides footage.</p>
-              <div class="pricing-card-actions">
-                <button type="button" class="pricing-details-btn" data-pricing-trigger="business-growth">View Full Details &rarr;</button>
-                <a href="contact.html?service=BUSINESS%20GROWTH%20(%E2%82%B917%2C999%2Fmo)" class="btn btn--gradient btn--block">Choose Business Growth</a>
-              </div>
-            </article>
-            <article class="card" data-pricing-card="complete-growth">
-              <span class="badge badge--green" style="align-self: flex-start; margin-bottom: 10px;">Full Scale</span>
-              <h3 class="card-title">COMPLETE GROWTH</h3>
-              <div class="card-price">₹29,999<span>/month</span></div>
-              <p style="color: var(--text-secondary); margin-bottom: 18px; flex: 1;">Facebook &amp; Instagram, 15 reels, 20 graphic designs, 20 stories, 5 Meta Ads campaigns, 10 ad creatives, plus ₹9,999 Basic Business Website included (1 yr domain/hosting, 2 mo free care).</p>
-              <div class="pricing-card-actions">
-                <button type="button" class="pricing-details-btn" data-pricing-trigger="complete-growth">View Full Details &rarr;</button>
-                <a href="contact.html?service=COMPLETE%20GROWTH%20(%E2%82%B929%2C999%2Fmo)" class="btn btn--purple btn--block">Choose Complete Growth</a>
-              </div>
-            </article>
-          </div>
-        </div>
-
-        <div data-pricing-panel="single-creative" hidden>
-          <div class="grid grid--3">
-            <article class="card" data-pricing-card="ugc-ad-video">
-              <span class="badge badge--blue" style="align-self: flex-start; margin-bottom: 10px;">Delivery: 3 Days</span>
-              <h3 class="card-title">UGC Style Ad Video</h3>
-              <div class="card-price">₹1,000<span>/video</span></div>
-              <p style="color: var(--text-secondary); margin-bottom: 18px; flex: 1;">UGC-style advertising video featuring a model, professional editing, script &amp; voice-over for FB/IG ads.</p>
-              <div class="pricing-card-actions">
-                <button type="button" class="pricing-details-btn" data-pricing-trigger="ugc-ad-video">View Full Details &rarr;</button>
-                <a href="contact.html?service=UGC%20Style%20Ad%20Video%20(%E2%82%B91%2C000%2Fvideo)" class="btn btn--outline btn--sm btn--block">Order UGC Ad</a>
-              </div>
-            </article>
-            <article class="card card--featured" data-pricing-card="model-based-ad">
-              <span class="badge badge--orange" style="align-self: flex-start; margin-bottom: 10px;">Delivery: 2 Days</span>
-              <h3 class="card-title">Professional Model-Based Ad</h3>
-              <div class="card-price">₹2,999<span>/video</span></div>
-              <p style="color: var(--text-secondary); margin-bottom: 18px; flex: 1;">Professional female actor/model, scriptwriting, voice-over &amp; complete ad video production.</p>
-              <div class="pricing-card-actions">
-                <button type="button" class="pricing-details-btn" data-pricing-trigger="model-based-ad">View Full Details &rarr;</button>
-                <a href="contact.html?service=Professional%20Model-Based%20Ad%20(%E2%82%B92%2C999%2Fvideo)" class="btn btn--gradient btn--sm btn--block">Order Model Ad</a>
-              </div>
-            </article>
-            <article class="card" data-pricing-card="poster-design">
-              <span class="badge badge--green" style="align-self: flex-start; margin-bottom: 10px;">Within 24 Hours</span>
-              <h3 class="card-title">Promotional Poster / Graphic Design</h3>
-              <div class="card-price">₹399<span>/design</span></div>
-              <p style="color: var(--text-secondary); margin-bottom: 18px; flex: 1;">Premium promotional poster in your brand colours with custom typography for IG, FB &amp; ads.</p>
-              <div class="pricing-card-actions">
-                <button type="button" class="pricing-details-btn" data-pricing-trigger="poster-design">View Full Details &rarr;</button>
-                <a href="contact.html?service=Promotional%20Poster%20%2F%20Graphic%20Design%20(%E2%82%B9399%2Fdesign)" class="btn btn--outline btn--sm btn--block">Order Design</a>
-              </div>
-            </article>
-            <article class="card" data-pricing-card="ai-ad-video">
-              <span class="badge badge--green" style="align-self: flex-start; margin-bottom: 10px;">AI Studio</span>
-              <h3 class="card-title">AI Advertisement Video</h3>
-              <div class="card-price">Starting ₹1,499<span>/video</span></div>
-              <p style="color: var(--text-secondary); margin-bottom: 18px; flex: 1;">AI-generated cinematic scenes, scriptwriting, studio AI voiceover &amp; ad editing.</p>
-              <div class="pricing-card-actions">
-                <button type="button" class="pricing-details-btn" data-pricing-trigger="ai-ad-video">View Full Details &rarr;</button>
-                <a href="contact.html?service=AI%20Advertisement%20Video%20(Starting%20%E2%82%B91%2C499)" class="btn btn--outline btn--sm btn--block">Order AI Video</a>
-              </div>
-            </article>
-          </div>
-        </div>
-
-        <div data-pricing-panel="ads-web" hidden>
-          <div style="display: grid; gap: 36px;">
-            <div class="grid grid--3">
-              <article class="card card--navy" data-pricing-card="starter-meta-ads">
-                <h3 class="card-title">Starter Meta Ads</h3>
-                <div class="card-price">₹4,999<span>/month</span></div>
-                <p style="color: var(--text-secondary); margin-bottom: 18px; flex: 1;">1 campaign, 2 custom creatives, Pixel setup, basic tracking, optimisation &amp; 15-day reports.</p>
-                <div class="pricing-card-actions">
-                  <button type="button" class="pricing-details-btn" data-pricing-trigger="starter-meta-ads">View Full Details &rarr;</button>
-                  <a href="contact.html?service=Starter%20Meta%20Ads%20(%E2%82%B94%2C999%2Fmo)" class="btn btn--primary btn--sm btn--block">Select</a>
+          <!-- Short FAQ Accordion -->
+          <div>
+            <h3 style="font-size: 1.125rem; font-weight: 800; margin-bottom: 12px;">Quick Questions (FAQ)</h3>
+            <div class="faq-list">
+              <details class="notice-box notice-accordion">
+                <summary>
+                  <span class="notice-summary-title">What is included?</span>
+                  <svg class="notice-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                </summary>
+                <div class="notice-body">
+                  <p class="notice-text">Setup plans include 1 campaign setup, targeting, pixel/WhatsApp tracking, ad copy, 2 free AI image creatives, 7 days doubt support, and optional AI or model video. Monthly plans include ongoing campaign management, creatives, and reports. Social plans include photo posts and stories only (no reels).</p>
                 </div>
-              </article>
-              <article class="card card--featured" data-pricing-card="advanced-meta-ads">
-                <h3 class="card-title">Advanced Meta Ads</h3>
-                <div class="card-price">₹8,999<span>/month</span></div>
-                <p style="color: var(--text-secondary); margin-bottom: 18px; flex: 1;">3 campaigns, 6 custom creatives, retargeting, creative testing, advanced tracking &amp; 15-day reports.</p>
-                <div class="pricing-card-actions">
-                  <button type="button" class="pricing-details-btn" data-pricing-trigger="advanced-meta-ads">View Full Details &rarr;</button>
-                  <a href="contact.html?service=Advanced%20Meta%20Ads%20(%E2%82%B98%2C999%2Fmo)" class="btn btn--gradient btn--sm btn--block">Select</a>
+              </details>
+              <details class="notice-box notice-accordion">
+                <summary>
+                  <span class="notice-summary-title">Who pays for ads?</span>
+                  <svg class="notice-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                </summary>
+                <div class="notice-body">
+                  <p class="notice-text">Your ad budget is yours and is paid directly to Meta from your own ad account and payment method. We never take your ad money.</p>
                 </div>
-              </article>
-              <article class="card" data-pricing-card="landing-page">
-                <h3 class="card-title">Landing Page</h3>
-                <div class="card-price">Starting ₹4,999<span> one-time</span></div>
-                <p style="color: var(--text-secondary); margin-bottom: 18px; flex: 1;">3-day delivery, responsive custom design, enquiry form &amp; 1-year domain/hosting term (renewals apply after year 1).</p>
-                <div class="pricing-card-actions">
-                  <button type="button" class="pricing-details-btn" data-pricing-trigger="landing-page">View Full Details &rarr;</button>
-                  <a href="contact.html?service=Landing%20Page%20(Starting%20%E2%82%B94%2C999)" class="btn btn--outline btn--sm btn--block">Select</a>
+              </details>
+              <details class="notice-box notice-accordion">
+                <summary>
+                  <span class="notice-summary-title">How long till ads go live?</span>
+                  <svg class="notice-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                </summary>
+                <div class="notice-body">
+                  <p class="notice-text">Ads live within 24 hours with image/AI video (AI image creatives take 4–5 hours; AI video takes 1 day), and 2 days with a model video.</p>
                 </div>
-              </article>
-              <article class="card" data-pricing-card="basic-website">
-                <h3 class="card-title">Basic Business Website</h3>
-                <div class="card-price">Starting ₹9,999<span> one-time</span></div>
-                <p style="color: var(--text-secondary); margin-bottom: 18px; flex: 1;">7-day delivery, animated custom site, photos/reels admin panel &amp; 1 month free management.</p>
-                <div class="pricing-card-actions">
-                  <button type="button" class="pricing-details-btn" data-pricing-trigger="basic-website">View Full Details &rarr;</button>
-                  <a href="contact.html?service=Basic%20Business%20Website%20(Starting%20%E2%82%B99%2C999)" class="btn btn--primary btn--sm btn--block">Select</a>
+              </details>
+              <details class="notice-box notice-accordion">
+                <summary>
+                  <span class="notice-summary-title">What if I need more creatives?</span>
+                  <svg class="notice-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                </summary>
+                <div class="notice-body">
+                  <p class="notice-text">You can order single creatives anytime: AI Image Creative ₹299, Promotional Poster ₹399, AI Advertisement Video ₹1,499, UGC Style Ad Video ₹1,999, or Professional Model-Based Ad ₹2,999. Bulk and combo discounts are available on WhatsApp.</p>
                 </div>
-              </article>
-              <article class="card" data-pricing-card="advanced-website">
-                <h3 class="card-title">Advanced Business Website</h3>
-                <div class="card-price">Starting ₹30,000<span> one-time</span></div>
-                <p style="color: var(--text-secondary); margin-bottom: 18px; flex: 1;">Custom UI/UX, 3D/animations, Node.js backend, auth, e-commerce, payment gateway &amp; 2 months free care.</p>
-                <div class="pricing-card-actions">
-                  <button type="button" class="pricing-details-btn" data-pricing-trigger="advanced-website">View Full Details &rarr;</button>
-                  <a href="contact.html?service=Advanced%20Business%20Website%20(Starting%20%E2%82%B930%2C000)" class="btn btn--outline btn--sm btn--block">Select</a>
+              </details>
+              <details class="notice-box notice-accordion">
+                <summary>
+                  <span class="notice-summary-title">How do I contact you?</span>
+                  <svg class="notice-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                </summary>
+                <div class="notice-body">
+                  <p class="notice-text">Call or WhatsApp Viplav Kumar at +91 86300 27341, email hello@tezgrowth.com, or submit your requirement on our Contact page.</p>
                 </div>
-              </article>
-              <article class="card" data-pricing-card="website-management">
-                <h3 class="card-title">Website Management</h3>
-                <div class="card-price">From ₹1,999<span>/mo</span></div>
-                <p style="color: var(--text-secondary); margin-bottom: 18px; flex: 1;">Security, backups, updates, uptime &amp; content care. Advanced ₹30,000 site care starts at ₹10,000/mo after 2 free months.</p>
-                <div class="pricing-card-actions">
-                  <button type="button" class="pricing-details-btn" data-pricing-trigger="website-management">View Full Details &rarr;</button>
-                  <a href="contact.html?service=Website%20Management" class="btn btn--outline btn--sm btn--block">Select</a>
-                </div>
-              </article>
+              </details>
             </div>
+          </div>
 
-            <article class="card custom-meta-ads-box">
-              <span class="badge badge--orange" style="align-self: flex-start; margin-bottom: 10px;">Tailored Plan</span>
-              <h3 class="card-title">Custom Meta Ads Package</h3>
-              <p style="color: var(--text-secondary); margin-bottom: 18px;">
-                Need a different number of campaigns or a custom advertising budget? Tell us your requirements and we will create a tailored Meta Ads management plan for your business.
-              </p>
-              <div class="form-grid form-grid--2" style="margin-bottom: 14px;">
-                <div class="form-group" style="margin-bottom: 0;">
-                  <label class="form-label">Number of campaigns required</label>
-                  <input type="text" class="form-control" data-custom-ads-campaigns placeholder="e.g., 5 campaigns" />
-                </div>
-                <div class="form-group" style="margin-bottom: 0;">
-                  <label class="form-label">Monthly advertising budget</label>
-                  <input type="text" class="form-control" data-custom-ads-budget placeholder="e.g., ₹30,000/month" />
-                </div>
-                <div class="form-group" style="margin-bottom: 0;">
-                  <label class="form-label">Number of creatives required</label>
-                  <input type="text" class="form-control" data-custom-ads-creatives placeholder="e.g., 10 creatives" />
-                </div>
-                <div class="form-group" style="margin-bottom: 0;">
-                  <label class="form-label">Additional requirements</label>
-                  <input type="text" class="form-control" data-custom-ads-notes placeholder="e.g., Retargeting, lead forms, e-commerce" />
-                </div>
-              </div>
-              <div style="display: flex; flex-wrap: wrap; gap: 12px;">
-                <a href="https://wa.me/918630027341?text=Hi%20TezGrowth%2C%20I%20would%20like%20a%20Custom%20Meta%20Ads%20Package%20quotation." data-custom-ads-wa target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">Discuss on WhatsApp</a>
-                <a href="mailto:hello@tezgrowth.com?subject=Custom%20Meta%20Ads%20Package%20Enquiry" data-custom-ads-email class="btn btn--outline">Discuss via Email</a>
-              </div>
-            </article>
+          <!-- Founder & Direct Contact Strip -->
+          <div class="trust-contact-strip">
+            <div class="trust-contact-meta">
+              <span><strong>Founder:</strong> Viplav Kumar</span>
+              <span><strong>Phone:</strong> <a href="tel:+918630027341">+91 86300 27341</a></span>
+              <span><strong>Email:</strong> <a href="mailto:hello@tezgrowth.com">hello@tezgrowth.com</a></span>
+            </div>
+            <a href="https://wa.me/918630027341?text=Hi%20TezGrowth%2C%20I%20have%20a%20question%20about%20your%20plans" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--sm">Chat on WhatsApp</a>
           </div>
         </div>
 
-        <div data-pricing-panel="single-social" hidden>
-          <div class="grid grid--3">
-            <article class="card" data-pricing-card="instagram-management"><h3 class="card-title">Instagram Management</h3><div class="card-price">₹3,499<span>/mo</span></div><div class="pricing-card-actions"><button type="button" class="pricing-details-btn" data-pricing-trigger="instagram-management">View Full Details &rarr;</button><a href="contact.html?service=Instagram%20Management" class="btn btn--primary btn--sm btn--block">Select</a></div></article>
-            <article class="card" data-pricing-card="facebook-management"><h3 class="card-title">Facebook Management</h3><div class="card-price">₹2,499<span>/mo</span></div><div class="pricing-card-actions"><button type="button" class="pricing-details-btn" data-pricing-trigger="facebook-management">View Full Details &rarr;</button><a href="contact.html?service=Facebook%20Management" class="btn btn--primary btn--sm btn--block">Select</a></div></article>
-            <article class="card" data-pricing-card="ig-fb-bundle"><h3 class="card-title">Instagram + Facebook</h3><div class="card-price">₹4,999<span>/mo</span></div><div class="pricing-card-actions"><button type="button" class="pricing-details-btn" data-pricing-trigger="ig-fb-bundle">View Full Details &rarr;</button><a href="contact.html?service=Instagram%20%2B%20Facebook%20Bundle" class="btn btn--outline btn--sm btn--block">Select</a></div></article>
-          </div>
-        </div>
-
-        <div class="notice-box" style="margin-top: 40px;">
+        <div class="notice-box">
           <div class="notice-title">Important Pricing Policies</div>
           <p class="notice-text">
-            1. Advertising budget is separate from management fees.<br />
-            2. Clients provide raw business/product footage for video content.<br />
-            3. Monthly post, reel, story and ad creative quantities are fixed.<br />
-            4. One graphic post includes one corresponding story.<br />
-            5. Unused monthly deliverables do not automatically roll over.<br />
+            1. Advertising budget is separate from management fees and paid directly to Meta.<br />
+            2. No reels are included in social media packages or single social plans.<br />
+            3. Monthly post, story and ad creative quantities are fixed.<br />
+            4. Unused monthly deliverables do not automatically roll over.<br />
+            5. Above the package ad budget limit, 10% of extra ad spend applies.<br />
             6. Additional video creatives are charged separately.<br />
             7. Additional website development and custom functionality may require a separate quotation.<br />
             8. Domain and hosting renewals are payable after the included first-year period.<br />

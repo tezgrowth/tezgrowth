@@ -62,9 +62,20 @@
       </a>
 
       <nav class="nav-desktop" aria-label="Primary Navigation">
-        <a href="services.html" class="nav-link">Services</a>
-        <a href="pricing.html" class="nav-link">Pricing</a>
-        <a href="portfolio.html" class="nav-link">Portfolio</a>
+        <div class="nav-dropdown">
+          <a href="pricing.html" class="nav-link nav-dropdown-trigger">
+            Pricing
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <div class="nav-dropdown-menu" aria-label="Pricing sections">
+            <a href="pricing.html#meta-setup">Meta Setup</a>
+            <a href="pricing.html#meta-monthly">Meta Monthly</a>
+            <a href="pricing.html#packages">Social + Ads</a>
+            <a href="pricing.html#videos">Videos &amp; Creatives</a>
+            <a href="pricing.html#websites">Websites</a>
+          </div>
+        </div>
+        <a href="faq.html" class="nav-link">FAQ</a>
         <a href="about.html" class="nav-link">About</a>
         <a href="contact.html" class="nav-link">Contact</a>
       </nav>
@@ -93,9 +104,21 @@
       </button>
     </div>
     <a href="index.html" class="nav-link is-active">Home</a>
-    <a href="services.html" class="nav-link">Services &amp; Deliverables</a>
-    <a href="pricing.html" class="nav-link">Pricing (Single &amp; Monthly)</a>
-    <a href="portfolio.html" class="nav-link">Portfolio</a>
+    <details class="mobile-nav-dropdown">
+      <summary>
+        <span>Pricing</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+      </summary>
+      <div class="mobile-nav-sublinks">
+        <a href="pricing.html">All Pricing</a>
+        <a href="pricing.html#meta-setup">Meta Setup</a>
+        <a href="pricing.html#meta-monthly">Meta Monthly</a>
+        <a href="pricing.html#packages">Social + Ads</a>
+        <a href="pricing.html#videos">Videos &amp; Creatives</a>
+        <a href="pricing.html#websites">Websites</a>
+      </div>
+    </details>
+    <a href="faq.html" class="nav-link">FAQ</a>
     <a href="about.html" class="nav-link">About TezGrowth</a>
     <a href="contact.html" class="nav-link">Contact</a>
     <div class="mobile-drawer-cta">
@@ -118,7 +141,7 @@
           <span class="eyebrow eyebrow--hero">Free Consultation &bull; 24h Onboarding</span>
           <h1 class="hero-title">Reels, Ads &amp; Websites That Bring You <span class="accent">Customers.</span></h1>
           <p class="hero-desc">
-            UGC Ads from ₹1,000. Meta Ads from ₹4,999/month.
+            Meta Ads Setup from Rs 999. AI Creatives from Rs 299.
           </p>
           <div class="hero-cta-group" data-hero-cta>
             <a href="https://wa.me/918630027341?text=Hi%20TezGrowth%2C%20I%20want%20to%20know%20more%20about%20your%20services" data-whatsapp-link target="_blank" rel="noopener noreferrer" class="btn btn--gradient hero-wa-btn">Get Free Consultation on WhatsApp</a>
@@ -244,14 +267,476 @@
       </div>
     </section>
 
+    <!-- Official Partners Animated Strip -->
+    <section class="partners-strip-section" aria-label="Official Partners">
+      <div class="container">
+        <div class="partners-strip-heading">Official Partners</div>
+      </div>
+      <div class="partners-marquee">
+        <div class="partners-track">
+          <div class="partner-pill">
+            <span class="partner-pill__brand">
+              <span class="partner-pill__logo" aria-hidden="true">
+                <svg width="24" height="16" viewBox="0 0 36 24" fill="none"><path d="M10.5 18C6.9 18 4 15.2 4 11.5S6.9 5 10.5 5c2.9 0 5 2 7.5 5.6C20.5 7 22.6 5 25.5 5 29.1 5 32 7.8 32 11.5S29.1 18 25.5 18c-2.6 0-4.6-1.6-7.5-5.8C15.1 16.4 13.1 18 10.5 18Z" stroke="#0866FF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              Meta
+            </span>
+            <span class="partner-pill__divider" aria-hidden="true"></span>
+            <span class="partner-pill__tag">Business Partner</span>
+          </div>
+          <span class="partner-diamond" aria-hidden="true"></span>
+
+          <div class="partner-pill">
+            <span class="partner-pill__brand">
+              <span class="partner-pill__logo" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3.5 19.5 10.2 5.2a2.2 2.2 0 0 1 3.9 0l1.1 2.3-6.7 14.3a2.2 2.2 0 0 1-3.9 0 2.2 2.2 0 0 1-1.1-2.3Z" fill="#FBBC04"/><path d="M13.8 5.2 20.5 19.5a2.2 2.2 0 1 1-3.9 2L9.9 7.2a2.2 2.2 0 0 1 3.9-2Z" fill="#4285F4"/><circle cx="5.4" cy="19.5" r="2.3" fill="#34A853"/></svg>
+              </span>
+              Google Ads
+            </span>
+            <span class="partner-pill__divider" aria-hidden="true"></span>
+            <span class="partner-pill__tag">Ads Partner</span>
+          </div>
+          <span class="partner-diamond" aria-hidden="true"></span>
+
+          <div class="partner-pill">
+            <span class="partner-pill__brand">
+              <span class="partner-pill__logo" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#5F259F"/><text x="12" y="16" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800" font-family="sans-serif">पे</text></svg>
+              </span>
+              PhonePe
+            </span>
+            <span class="partner-pill__divider" aria-hidden="true"></span>
+            <span class="partner-pill__tag">Payment Gateway</span>
+          </div>
+          <span class="partner-diamond" aria-hidden="true"></span>
+
+          <div class="partner-pill">
+            <span class="partner-pill__brand">
+              <span class="partner-pill__logo" aria-hidden="true">
+                <svg width="22" height="20" viewBox="0 0 24 22" fill="none"><path d="M2 4h11l-2.5 3.5H4.5L2 4Zm3.5 5.5H17l-2.5 3.5H8L5.5 9.5Zm3.5 5.5h12l-2.5 3.5H11.5L9 15Z" fill="#10B981"/></svg>
+              </span>
+              Cashfree
+            </span>
+            <span class="partner-pill__divider" aria-hidden="true"></span>
+            <span class="partner-pill__tag">Payment Gateway</span>
+          </div>
+          <span class="partner-diamond" aria-hidden="true"></span>
+
+          <div class="partner-pill">
+            <span class="partner-pill__brand">
+              <span class="partner-pill__logo" aria-hidden="true">
+                <svg width="22" height="20" viewBox="0 0 24 20" fill="none"><rect x="2" y="4" width="14" height="14" rx="3" fill="#A6C307"/><text x="9" y="14.5" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800" font-family="sans-serif">U</text><circle cx="19" cy="4" r="2" fill="#A6C307"/><circle cx="21" cy="8" r="1.5" fill="#A6C307"/></svg>
+              </span>
+              PayU
+            </span>
+            <span class="partner-pill__divider" aria-hidden="true"></span>
+            <span class="partner-pill__tag">Payment Gateway</span>
+          </div>
+          <span class="partner-diamond" aria-hidden="true"></span>
+
+          <div class="partner-pill">
+            <span class="partner-pill__brand">
+              <span class="partner-pill__logo" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M14.5 3 6 14h6l-2.5 7L19 10h-6l1.5-7Z" fill="#072654"/></svg>
+              </span>
+              Razorpay
+            </span>
+            <span class="partner-pill__divider" aria-hidden="true"></span>
+            <span class="partner-pill__tag">Payment Gateway</span>
+          </div>
+          <span class="partner-diamond" aria-hidden="true"></span>
+
+          <div class="partner-pill">
+            <span class="partner-pill__brand">
+              <span class="partner-pill__logo" aria-hidden="true">
+                <svg width="22" height="20" viewBox="0 0 24 22" fill="none"><path d="M4 3v16l14-8L4 3Z" stroke="#6B3FA0" stroke-width="2.2" stroke-linejoin="round"/><path d="M8 7.5 14 11l-6 3.5V7.5Z" fill="#6B3FA0"/></svg>
+              </span>
+              Shiprocket
+            </span>
+            <span class="partner-pill__divider" aria-hidden="true"></span>
+            <span class="partner-pill__tag">Delivery</span>
+          </div>
+          <span class="partner-diamond" aria-hidden="true"></span>
+
+          <div class="partner-pill">
+            <span class="partner-pill__brand">
+              <span class="partner-pill__logo" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#25D366"/><path d="M15.8 13.7c-.2-.1-1.3-.6-1.5-.7-.2-.1-.4-.1-.5.1l-.7.8c-.1.1-.3.2-.5.1-.3-.1-1.1-.4-2-1.2-.7-.7-1.2-1.5-1.3-1.7-.1-.2 0-.4.1-.5l.4-.5c.1-.1.1-.3.2-.4 0-.1 0-.3-.1-.4-.1-.1-.5-1.2-.7-1.6-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.2 1.6 2.5 3.9 3.5.6.2 1 .4 1.3.5.5.2 1 .1 1.4.1.4-.1 1.3-.5 1.5-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.1-.4-.2Z" fill="#FFFFFF"/></svg>
+              </span>
+              WhatsApp
+            </span>
+            <span class="partner-pill__divider" aria-hidden="true"></span>
+            <span class="partner-pill__tag">Business API</span>
+          </div>
+          <span class="partner-diamond" aria-hidden="true"></span>
+
+          <div class="partner-pill">
+            <span class="partner-pill__brand">
+              <span class="partner-pill__logo" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#21759B" stroke-width="2"/><text x="12" y="16" text-anchor="middle" fill="#21759B" font-size="11.5" font-weight="800" font-family="Georgia, serif">W</text></svg>
+              </span>
+              WordPress
+            </span>
+            <span class="partner-pill__divider" aria-hidden="true"></span>
+            <span class="partner-pill__tag">CMS &amp; Websites</span>
+          </div>
+          <span class="partner-diamond" aria-hidden="true"></span>
+
+          <div class="partner-pill">
+            <span class="partner-pill__brand">
+              <span class="partner-pill__logo" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" fill="#673DE6"/><path d="M7.5 6.5v11M16.5 6.5v11M7.5 12h9" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/></svg>
+              </span>
+              Hostinger
+            </span>
+            <span class="partner-pill__divider" aria-hidden="true"></span>
+            <span class="partner-pill__tag">Cloud Hosting</span>
+          </div>
+          <span class="partner-diamond" aria-hidden="true"></span>
+
+          <div class="partner-pill">
+            <span class="partner-pill__brand">
+              <span class="partner-pill__logo" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="6" fill="#0B996E"/><text x="12" y="16.5" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800" font-family="sans-serif">B</text></svg>
+              </span>
+              Brevo
+            </span>
+            <span class="partner-pill__divider" aria-hidden="true"></span>
+            <span class="partner-pill__tag">Email &amp; CRM</span>
+          </div>
+          <span class="partner-diamond" aria-hidden="true"></span>
+
+          <div class="partner-pill">
+            <span class="partner-pill__brand">
+              <span class="partner-pill__logo" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 7 7 4h10l2 3v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V7Z" fill="#95BF47"/><path d="M9 10a3 3 0 0 0 6 0" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/></svg>
+              </span>
+              Shopify
+            </span>
+            <span class="partner-pill__divider" aria-hidden="true"></span>
+            <span class="partner-pill__tag">Ecommerce</span>
+          </div>
+          <span class="partner-diamond" aria-hidden="true"></span>
+
+          <div class="partner-pill">
+            <span class="partner-pill__brand">
+              <span class="partner-pill__logo" aria-hidden="true">
+                <svg width="22" height="16" viewBox="0 0 28 20" fill="none"><path d="M21.5 16H7a4.5 4.5 0 0 1-.4-9A6 6 0 0 1 18.2 6a4.5 4.5 0 0 1 3.3 10Z" fill="#F38020"/></svg>
+              </span>
+              Cloudflare
+            </span>
+            <span class="partner-pill__divider" aria-hidden="true"></span>
+            <span class="partner-pill__tag">CDN &amp; Security</span>
+          </div>
+          <span class="partner-diamond" aria-hidden="true"></span>
+
+          <div class="partner-pill">
+            <span class="partner-pill__brand">
+              <span class="partner-pill__logo" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2.5" stroke="#EA4335" stroke-width="2.2"/><path d="m4 7 8 6 8-6" stroke="#EA4335" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              Google Workspace
+            </span>
+            <span class="partner-pill__divider" aria-hidden="true"></span>
+            <span class="partner-pill__tag">Business Mail</span>
+          </div>
+          <span class="partner-diamond" aria-hidden="true"></span>
+
+          <!-- Duplicate set for seamless infinite loop -->
+          <div class="partner-pill" aria-hidden="true">
+            <span class="partner-pill__brand">
+              <span class="partner-pill__logo">
+                <svg width="24" height="16" viewBox="0 0 36 24" fill="none"><path d="M10.5 18C6.9 18 4 15.2 4 11.5S6.9 5 10.5 5c2.9 0 5 2 7.5 5.6C20.5 7 22.6 5 25.5 5 29.1 5 32 7.8 32 11.5S29.1 18 25.5 18c-2.6 0-4.6-1.6-7.5-5.8C15.1 16.4 13.1 18 10.5 18Z" stroke="#0866FF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              Meta
+            </span>
+            <span class="partner-pill__divider"></span>
+            <span class="partner-pill__tag">Business Partner</span>
+          </div>
+          <span class="partner-diamond" aria-hidden="true"></span>
+
+          <div class="partner-pill" aria-hidden="true">
+            <span class="partner-pill__brand">
+              <span class="partner-pill__logo">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3.5 19.5 10.2 5.2a2.2 2.2 0 0 1 3.9 0l1.1 2.3-6.7 14.3a2.2 2.2 0 0 1-3.9 0 2.2 2.2 0 0 1-1.1-2.3Z" fill="#FBBC04"/><path d="M13.8 5.2 20.5 19.5a2.2 2.2 0 1 1-3.9 2L9.9 7.2a2.2 2.2 0 0 1 3.9-2Z" fill="#4285F4"/><circle cx="5.4" cy="19.5" r="2.3" fill="#34A853"/></svg>
+              </span>
+              Google Ads
+            </span>
+            <span class="partner-pill__divider"></span>
+            <span class="partner-pill__tag">Ads Partner</span>
+          </div>
+          <span class="partner-diamond" aria-hidden="true"></span>
+
+          <div class="partner-pill" aria-hidden="true">
+            <span class="partner-pill__brand">
+              <span class="partner-pill__logo">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#5F259F"/><text x="12" y="16" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800" font-family="sans-serif">पे</text></svg>
+              </span>
+              PhonePe
+            </span>
+            <span class="partner-pill__divider"></span>
+            <span class="partner-pill__tag">Payment Gateway</span>
+          </div>
+          <span class="partner-diamond" aria-hidden="true"></span>
+
+          <div class="partner-pill" aria-hidden="true">
+            <span class="partner-pill__brand">
+              <span class="partner-pill__logo">
+                <svg width="22" height="20" viewBox="0 0 24 22" fill="none"><path d="M2 4h11l-2.5 3.5H4.5L2 4Zm3.5 5.5H17l-2.5 3.5H8L5.5 9.5Zm3.5 5.5h12l-2.5 3.5H11.5L9 15Z" fill="#10B981"/></svg>
+              </span>
+              Cashfree
+            </span>
+            <span class="partner-pill__divider"></span>
+            <span class="partner-pill__tag">Payment Gateway</span>
+          </div>
+          <span class="partner-diamond" aria-hidden="true"></span>
+
+          <div class="partner-pill" aria-hidden="true">
+            <span class="partner-pill__brand">
+              <span class="partner-pill__logo">
+                <svg width="22" height="20" viewBox="0 0 24 20" fill="none"><rect x="2" y="4" width="14" height="14" rx="3" fill="#A6C307"/><text x="9" y="14.5" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800" font-family="sans-serif">U</text><circle cx="19" cy="4" r="2" fill="#A6C307"/><circle cx="21" cy="8" r="1.5" fill="#A6C307"/></svg>
+              </span>
+              PayU
+            </span>
+            <span class="partner-pill__divider"></span>
+            <span class="partner-pill__tag">Payment Gateway</span>
+          </div>
+          <span class="partner-diamond" aria-hidden="true"></span>
+
+          <div class="partner-pill" aria-hidden="true">
+            <span class="partner-pill__brand">
+              <span class="partner-pill__logo">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M14.5 3 6 14h6l-2.5 7L19 10h-6l1.5-7Z" fill="#072654"/></svg>
+              </span>
+              Razorpay
+            </span>
+            <span class="partner-pill__divider"></span>
+            <span class="partner-pill__tag">Payment Gateway</span>
+          </div>
+          <span class="partner-diamond" aria-hidden="true"></span>
+
+          <div class="partner-pill" aria-hidden="true">
+            <span class="partner-pill__brand">
+              <span class="partner-pill__logo">
+                <svg width="22" height="20" viewBox="0 0 24 22" fill="none"><path d="M4 3v16l14-8L4 3Z" stroke="#6B3FA0" stroke-width="2.2" stroke-linejoin="round"/><path d="M8 7.5 14 11l-6 3.5V7.5Z" fill="#6B3FA0"/></svg>
+              </span>
+              Shiprocket
+            </span>
+            <span class="partner-pill__divider"></span>
+            <span class="partner-pill__tag">Delivery</span>
+          </div>
+          <span class="partner-diamond" aria-hidden="true"></span>
+
+          <div class="partner-pill" aria-hidden="true">
+            <span class="partner-pill__brand">
+              <span class="partner-pill__logo">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#25D366"/><path d="M15.8 13.7c-.2-.1-1.3-.6-1.5-.7-.2-.1-.4-.1-.5.1l-.7.8c-.1.1-.3.2-.5.1-.3-.1-1.1-.4-2-1.2-.7-.7-1.2-1.5-1.3-1.7-.1-.2 0-.4.1-.5l.4-.5c.1-.1.1-.3.2-.4 0-.1 0-.3-.1-.4-.1-.1-.5-1.2-.7-1.6-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.2 1.6 2.5 3.9 3.5.6.2 1 .4 1.3.5.5.2 1 .1 1.4.1.4-.1 1.3-.5 1.5-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.1-.4-.2Z" fill="#FFFFFF"/></svg>
+              </span>
+              WhatsApp
+            </span>
+            <span class="partner-pill__divider"></span>
+            <span class="partner-pill__tag">Business API</span>
+          </div>
+          <span class="partner-diamond" aria-hidden="true"></span>
+
+          <div class="partner-pill" aria-hidden="true">
+            <span class="partner-pill__brand">
+              <span class="partner-pill__logo">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#21759B" stroke-width="2"/><text x="12" y="16" text-anchor="middle" fill="#21759B" font-size="11.5" font-weight="800" font-family="Georgia, serif">W</text></svg>
+              </span>
+              WordPress
+            </span>
+            <span class="partner-pill__divider"></span>
+            <span class="partner-pill__tag">CMS &amp; Websites</span>
+          </div>
+          <span class="partner-diamond" aria-hidden="true"></span>
+
+          <div class="partner-pill" aria-hidden="true">
+            <span class="partner-pill__brand">
+              <span class="partner-pill__logo">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" fill="#673DE6"/><path d="M7.5 6.5v11M16.5 6.5v11M7.5 12h9" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/></svg>
+              </span>
+              Hostinger
+            </span>
+            <span class="partner-pill__divider"></span>
+            <span class="partner-pill__tag">Cloud Hosting</span>
+          </div>
+          <span class="partner-diamond" aria-hidden="true"></span>
+
+          <div class="partner-pill" aria-hidden="true">
+            <span class="partner-pill__brand">
+              <span class="partner-pill__logo">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="6" fill="#0B996E"/><text x="12" y="16.5" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800" font-family="sans-serif">B</text></svg>
+              </span>
+              Brevo
+            </span>
+            <span class="partner-pill__divider"></span>
+            <span class="partner-pill__tag">Email &amp; CRM</span>
+          </div>
+          <span class="partner-diamond" aria-hidden="true"></span>
+
+          <div class="partner-pill" aria-hidden="true">
+            <span class="partner-pill__brand">
+              <span class="partner-pill__logo">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 7 7 4h10l2 3v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V7Z" fill="#95BF47"/><path d="M9 10a3 3 0 0 0 6 0" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/></svg>
+              </span>
+              Shopify
+            </span>
+            <span class="partner-pill__divider"></span>
+            <span class="partner-pill__tag">Ecommerce</span>
+          </div>
+          <span class="partner-diamond" aria-hidden="true"></span>
+
+          <div class="partner-pill" aria-hidden="true">
+            <span class="partner-pill__brand">
+              <span class="partner-pill__logo">
+                <svg width="22" height="16" viewBox="0 0 28 20" fill="none"><path d="M21.5 16H7a4.5 4.5 0 0 1-.4-9A6 6 0 0 1 18.2 6a4.5 4.5 0 0 1 3.3 10Z" fill="#F38020"/></svg>
+              </span>
+              Cloudflare
+            </span>
+            <span class="partner-pill__divider"></span>
+            <span class="partner-pill__tag">CDN &amp; Security</span>
+          </div>
+          <span class="partner-diamond" aria-hidden="true"></span>
+
+          <div class="partner-pill" aria-hidden="true">
+            <span class="partner-pill__brand">
+              <span class="partner-pill__logo">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2.5" stroke="#EA4335" stroke-width="2.2"/><path d="m4 7 8 6 8-6" stroke="#EA4335" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              Google Workspace
+            </span>
+            <span class="partner-pill__divider"></span>
+            <span class="partner-pill__tag">Business Mail</span>
+          </div>
+          <span class="partner-diamond" aria-hidden="true"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Quick Links & Meta Ads Plans -->
+    <section id="meta-ads-plans" class="section section--subtle">
+      <div class="container">
+        <div class="section-header section-header--center" style="margin-bottom: 24px;">
+          <span class="eyebrow">Pricing Quick Links</span>
+          <h2 class="section-title">Meta Ads Plans</h2>
+          <p class="section-subtitle">
+            Jump directly to any pricing section, or pick a Meta Ads Setup (one-time) or Monthly plan below.
+          </p>
+        </div>
+
+        <div class="quick-jump-track" style="justify-content: center; margin-bottom: 36px;">
+          <a href="pricing.html#meta-setup" class="quick-jump-btn quick-jump-btn--meta">Meta Setup</a>
+          <a href="pricing.html#meta-monthly" class="quick-jump-btn quick-jump-btn--meta">Meta Monthly</a>
+          <a href="pricing.html#packages" class="quick-jump-btn">Social + Ads</a>
+          <a href="pricing.html#videos" class="quick-jump-btn">Videos &amp; Creatives</a>
+          <a href="pricing.html#websites" class="quick-jump-btn">Websites</a>
+          <a href="pricing.html#single-social" class="quick-jump-btn">Single Social</a>
+        </div>
+
+        <div class="pricing-subgroup-title">
+          <span>Meta Ads Setup (One-Time)</span>
+          <span class="pricing-subgroup-note">&bull; Management NOT included</span>
+        </div>
+        <div class="grid grid--3 reveal" style="margin-bottom: 28px;">
+          <article class="card" data-pricing-card="meta-starter-setup">
+            <span class="badge badge--blue" style="align-self: flex-start; margin-bottom: 10px;">Ads Live in 24h</span>
+            <h3 class="card-title">Starter Setup</h3>
+            <div class="card-price">₹999<span> one-time</span></div>
+            <ul class="check-list">
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>1 campaign setup, targeting, pixel/WhatsApp tracking, ad copy</li>
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>2 AI image creatives FREE (worth ₹598)</li>
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>7 days doubt support &bull; Ads live within 24 hours</li>
+              <li class="check-list__exclude"><svg class="exclude-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Management NOT included</li>
+            </ul>
+            <div class="pricing-card-actions">
+              <button type="button" class="pricing-details-btn" data-pricing-trigger="meta-starter-setup">View Full Details &rarr;</button>
+              <a href="contact.html?service=Starter%20Setup%20(%E2%82%B9999%20one-time)" class="btn btn--outline btn--block">Choose Starter Setup</a>
+            </div>
+          </article>
+
+          <article class="card" data-pricing-card="meta-setup-ai-video">
+            <span class="badge badge--green" style="align-self: flex-start; margin-bottom: 10px;">Video Ready in 1 Day</span>
+            <h3 class="card-title">Setup + AI Video</h3>
+            <div class="card-price">₹2,299<span> one-time</span></div>
+            <ul class="check-list">
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Everything in Starter Setup + 1 AI video ad</li>
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Video ready in 1 day</li>
+              <li class="check-list__exclude"><svg class="exclude-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Management NOT included</li>
+            </ul>
+            <div class="pricing-card-actions">
+              <button type="button" class="pricing-details-btn" data-pricing-trigger="meta-setup-ai-video">View Full Details &rarr;</button>
+              <a href="contact.html?service=Setup%20%2B%20AI%20Video%20(%E2%82%B92%2C299%20one-time)" class="btn btn--primary btn--block">Choose Setup + AI Video</a>
+            </div>
+          </article>
+
+          <article class="card card--featured" data-pricing-card="meta-setup-model-video">
+            <span class="badge badge--popular">MOST TRUSTED</span>
+            <h3 class="card-title" style="margin-top: 8px;">Setup + Model Video</h3>
+            <div class="card-price">₹3,499<span> one-time</span></div>
+            <ul class="check-list">
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Everything in Starter Setup + 1 professional model video ad</li>
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Video ready in 2 days</li>
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Model charges extra only if applicable</li>
+              <li class="check-list__exclude"><svg class="exclude-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Management NOT included</li>
+            </ul>
+            <div class="pricing-card-actions">
+              <button type="button" class="pricing-details-btn" data-pricing-trigger="meta-setup-model-video">View Full Details &rarr;</button>
+              <a href="contact.html?service=Setup%20%2B%20Model%20Video%20(%E2%82%B93%2C499%20one-time)" class="btn btn--gradient btn--block">Choose Setup + Model Video</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="pricing-subgroup-title">
+          <span>Meta Ads Monthly</span>
+          <span class="pricing-subgroup-note">&bull; Ongoing management &amp; 15-day reports</span>
+        </div>
+        <div class="grid grid--2 reveal">
+          <article class="card card--navy" data-pricing-card="starter-meta-ads">
+            <span class="badge badge--blue" style="align-self: flex-start; margin-bottom: 10px;">Starter Ads</span>
+            <h3 class="card-title">Starter Meta Ads</h3>
+            <div class="card-price">₹4,999<span>/month</span></div>
+            <ul class="check-list">
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>1 Ad Campaign &bull; 2 Custom Ad Creatives</li>
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Audience research, Pixel setup &amp; tracking</li>
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Regular optimisation &amp; report every 15 days</li>
+            </ul>
+            <div class="pricing-card-actions">
+              <button type="button" class="pricing-details-btn" data-pricing-trigger="starter-meta-ads">View Full Details &rarr;</button>
+              <a href="contact.html?service=Starter%20Meta%20Ads%20(%E2%82%B94%2C999%2Fmo)" class="btn btn--primary btn--block">Choose Starter Meta Ads</a>
+            </div>
+          </article>
+
+          <article class="card card--featured" data-pricing-card="advanced-meta-ads">
+            <span class="badge badge--popular">MOST POPULAR</span>
+            <h3 class="card-title" style="margin-top: 8px;">Advanced Meta Ads</h3>
+            <div class="card-price">₹8,999<span>/month</span></div>
+            <ul class="check-list">
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>3 Ad Campaigns &bull; 6 Custom Ad Creatives</li>
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Retargeting, creative testing &amp; advanced tracking</li>
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Regular optimisation &amp; report every 15 days</li>
+            </ul>
+            <div class="pricing-card-actions">
+              <button type="button" class="pricing-details-btn" data-pricing-trigger="advanced-meta-ads">View Full Details &rarr;</button>
+              <a href="contact.html?service=Advanced%20Meta%20Ads%20(%E2%82%B98%2C999%2Fmo)" class="btn btn--gradient btn--block">Choose Advanced Meta Ads</a>
+            </div>
+          </article>
+        </div>
+
+        <div style="text-align: center; margin-top: 28px;">
+          <a href="pricing.html" class="btn btn--gradient">View all pricing &rarr;</a>
+        </div>
+      </div>
+    </section>
+
     <!-- Monthly Marketing Packages -->
     <section id="packages" class="section">
       <div class="container">
         <div class="section-header section-header--center">
-          <span class="eyebrow">Monthly Marketing Packages</span>
+          <span class="eyebrow">Social + Ads Packages</span>
           <h2 class="section-title">All-In-One Growth Retainers</h2>
           <p class="section-subtitle">
-            Structured monthly packages combining social media management, creative production, Meta Ads, and website management. Need a single service instead? <a href="pricing.html#single-services" style="color: var(--accent-blue); font-weight: 700;">See Single Service Pricing &rarr;</a>
+            High-quality photo posts, stories, AI image creatives &amp; Meta Ads management (no reels included). Need a single service instead? <a href="pricing.html#videos" style="color: var(--accent-blue); font-weight: 700;">See Single Service Pricing &rarr;</a>
           </p>
         </div>
 
@@ -261,12 +746,14 @@
             <span class="badge badge--blue" style="align-self: flex-start; margin-bottom: 10px;">Starter Growth</span>
             <h3 class="card-title">SOCIAL STARTER</h3>
             <div class="card-price">₹9,999<span>/month</span></div>
+            <div class="card-bought-separately">Bought separately: ₹10,596</div>
             <ul class="check-list">
-              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Facebook &amp; Instagram management</li>
-              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>4 reels &bull; 8 graphic posts &bull; 8 stories</li>
-              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>1 Meta Ads campaign &bull; 2 free ad creatives</li>
-              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Ad copywriting, targeting &amp; tracking</li>
-              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Performance reporting</li>
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>10 high-quality photo posts</li>
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>10 stories</li>
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>1 Meta Ads campaign</li>
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>4 AI image creatives</li>
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Ad copy, targeting, tracking, report</li>
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Ad budget up to ₹30,000/mo</li>
             </ul>
             <div class="pricing-card-actions">
               <button type="button" class="pricing-details-btn" data-pricing-trigger="social-starter">View Full Details &amp; Scope &rarr;</button>
@@ -279,11 +766,14 @@
             <span class="badge badge--popular">MOST POPULAR</span>
             <h3 class="card-title" style="margin-top: 8px;">BUSINESS GROWTH</h3>
             <div class="card-price">₹17,999<span>/month</span></div>
+            <div class="card-bought-separately">Bought separately: ₹18,997</div>
             <ul class="check-list">
-              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Facebook &amp; Instagram management</li>
-              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>8 reels &bull; 12 graphics &bull; 12 stories</li>
-              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>3 Meta Ads campaigns &bull; 6 ad creatives</li>
-              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Retargeting, testing &amp; reporting (client provides footage)</li>
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>20 photo posts</li>
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>20 stories</li>
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>3 Meta Ads campaigns</li>
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>6 AI image creatives</li>
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Retargeting, creative testing, report</li>
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Ad budget up to ₹1,00,000/mo</li>
             </ul>
             <div class="pricing-card-actions">
               <button type="button" class="pricing-details-btn" data-pricing-trigger="business-growth">View Full Details &amp; Scope &rarr;</button>
@@ -295,16 +785,19 @@
           <article class="card" data-pricing-card="complete-growth">
             <span class="badge badge--green" style="align-self: flex-start; margin-bottom: 10px;">Full Scale</span>
             <h3 class="card-title">COMPLETE GROWTH</h3>
-            <div class="card-price">₹29,999<span>/month</span></div>
+            <div class="card-price">₹24,999<span>/month</span></div>
+            <div class="card-bought-separately">Bought separately: ₹28,192</div>
             <ul class="check-list">
-              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Facebook &amp; Instagram management</li>
-              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>15 reels &bull; 20 graphics &bull; 20 stories</li>
-              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>5 Meta Ads campaigns &bull; 10 ad creatives</li>
-              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Basic Business Website (₹9,999 plan) included + 1 yr domain/hosting &amp; 2 mo free care</li>
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>30 photo posts</li>
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>30 stories</li>
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>5 Meta Ads campaigns</li>
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>10 AI image creatives</li>
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Advanced retargeting and testing, report</li>
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Ad budget up to ₹1,00,000/mo</li>
             </ul>
             <div class="pricing-card-actions">
               <button type="button" class="pricing-details-btn" data-pricing-trigger="complete-growth">View Full Details &amp; Scope &rarr;</button>
-              <a href="contact.html?service=COMPLETE%20GROWTH%20(%E2%82%B929%2C999%2Fmo)" class="btn btn--purple btn--block">Start Growing Your Business</a>
+              <a href="contact.html?service=COMPLETE%20GROWTH%20(%E2%82%B924%2C999%2Fmo)" class="btn btn--purple btn--block">Start Growing Your Business</a>
             </div>
           </article>
         </div>
@@ -313,11 +806,14 @@
         <div class="starting-prices-wrap">
           <div class="starting-prices-label">Starting prices</div>
           <div class="starting-prices-chips">
-            <a href="pricing.html#single-services" class="starting-chip">Posters ₹399</a>
-            <a href="pricing.html#single-services" class="starting-chip">UGC Ads ₹1,000</a>
-            <a href="pricing.html#single-services" class="starting-chip">Model Ads ₹2,999</a>
-            <a href="pricing.html#meta-ads" class="starting-chip">Meta Ads from ₹4,999/mo</a>
-            <a href="pricing.html#website-development" class="starting-chip">Websites from ₹4,999</a>
+            <a href="pricing.html#videos" class="starting-chip">AI Image ₹299</a>
+            <a href="pricing.html#videos" class="starting-chip">Posters ₹399</a>
+            <a href="pricing.html#videos" class="starting-chip">AI Video ₹1,499</a>
+            <a href="pricing.html#videos" class="starting-chip">UGC Ads ₹1,999</a>
+            <a href="pricing.html#videos" class="starting-chip">Model Ads ₹2,999</a>
+            <a href="pricing.html#meta-setup" class="starting-chip">Meta Setup ₹999</a>
+            <a href="pricing.html#meta-monthly" class="starting-chip">Meta Ads ₹4,999/mo</a>
+            <a href="pricing.html#websites" class="starting-chip">Websites ₹4,999</a>
           </div>
           <a href="pricing.html" class="btn btn--outline btn--sm starting-prices-cta">View Full Pricing &rarr;</a>
         </div>
@@ -329,11 +825,10 @@
           </summary>
           <div class="notice-body">
             <p class="notice-text">
-              &bull; Ad budget is separate and paid directly to Meta.<br />
-              &bull; Clients provide raw business/product footage for video content; no physical shooting visits.<br />
-              &bull; One graphic post includes one corresponding story.<br />
-              &bull; <strong>Monthly deliverables are fixed and unused deliverables do not automatically roll over to the next month.</strong><br />
-              &bull; Complete Growth includes the ₹9,999 Basic Business Website (not the ₹30,000 Advanced Business Website).<br />
+              &bull; No reels included.<br />
+              &bull; Ad budget is paid directly to Meta.<br />
+              &bull; Unused deliverables do not roll over.<br />
+              &bull; Above the ad budget limit, 10% of extra ad spend applies.<br />
               &bull; All prices are in INR.
             </p>
           </div>

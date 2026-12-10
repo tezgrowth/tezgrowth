@@ -25,9 +25,20 @@
     <div class="header-glass">
       <a href="index.html" class="brand-logo"><img src="assets/tezgrowth-logo.png" alt="TezGrowth Logo" class="brand-logo-img" width="38" height="38" /><span>Tez<span class="brand-wordmark-accent">Growth</span></span></a>
       <nav class="nav-desktop" aria-label="Primary Navigation">
-        <a href="services.html" class="nav-link is-active">Services</a>
-        <a href="pricing.html" class="nav-link">Pricing</a>
-        <a href="portfolio.html" class="nav-link">Portfolio</a>
+        <div class="nav-dropdown">
+          <a href="pricing.html" class="nav-link nav-dropdown-trigger">
+            Pricing
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <div class="nav-dropdown-menu" aria-label="Pricing sections">
+            <a href="pricing.html#meta-setup">Meta Setup</a>
+            <a href="pricing.html#meta-monthly">Meta Monthly</a>
+            <a href="pricing.html#packages">Social + Ads</a>
+            <a href="pricing.html#videos">Videos &amp; Creatives</a>
+            <a href="pricing.html#websites">Websites</a>
+          </div>
+        </div>
+        <a href="faq.html" class="nav-link">FAQ</a>
         <a href="about.html" class="nav-link">About</a>
         <a href="contact.html" class="nav-link">Contact</a>
       </nav>
@@ -51,9 +62,21 @@
       </button>
     </div>
     <a href="index.html" class="nav-link">Home</a>
-    <a href="services.html" class="nav-link is-active">Services &amp; Deliverables</a>
-    <a href="pricing.html" class="nav-link">Pricing (Single &amp; Monthly)</a>
-    <a href="portfolio.html" class="nav-link">Portfolio</a>
+    <details class="mobile-nav-dropdown">
+      <summary>
+        <span>Pricing</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+      </summary>
+      <div class="mobile-nav-sublinks">
+        <a href="pricing.html">All Pricing</a>
+        <a href="pricing.html#meta-setup">Meta Setup</a>
+        <a href="pricing.html#meta-monthly">Meta Monthly</a>
+        <a href="pricing.html#packages">Social + Ads</a>
+        <a href="pricing.html#videos">Videos &amp; Creatives</a>
+        <a href="pricing.html#websites">Websites</a>
+      </div>
+    </details>
+    <a href="faq.html" class="nav-link">FAQ</a>
     <a href="about.html" class="nav-link">About TezGrowth</a>
     <a href="contact.html" class="nav-link">Contact</a>
     <div class="mobile-drawer-cta">
@@ -87,13 +110,12 @@
             <h3 class="card-title">Instagram Management</h3>
             <div class="card-price">₹3,499<span>/month</span></div>
             <ul class="check-list">
-              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>4 edited reels per month using client-provided footage</li>
-              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>8 professional photo posts/designs</li>
-              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>12 Instagram stories</li>
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>10 high-quality photo posts per month</li>
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>10 Instagram stories</li>
               <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Captions and hashtags</li>
               <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Content scheduling and publishing</li>
               <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Instagram profile optimization</li>
-              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Basic account management</li>
+              <li class="check-list__exclude"><svg class="exclude-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>No reels included</li>
             </ul>
             <a href="contact.html?service=Instagram%20Management" class="btn btn--primary btn--block">Choose Instagram Plan</a>
           </article>
@@ -102,12 +124,11 @@
             <h3 class="card-title">Facebook Management</h3>
             <div class="card-price">₹2,499<span>/month</span></div>
             <ul class="check-list">
-              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>8 posts per month</li>
-              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>4 edited promotional reels using client-provided footage</li>
-              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>12 stories</li>
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>10 high-quality photo posts per month</li>
+              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>10 Facebook stories</li>
               <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Captions and scheduling</li>
               <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Facebook page optimization</li>
-              <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Basic page management</li>
+              <li class="check-list__exclude"><svg class="exclude-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>No reels included</li>
             </ul>
             <a href="contact.html?service=Facebook%20Management" class="btn btn--primary btn--block">Choose Facebook Plan</a>
           </article>
@@ -118,7 +139,7 @@
             <span class="badge badge--blue" style="align-self: flex-start; margin-bottom: 10px;">Instagram + Facebook</span>
             <h3 class="card-title">Combined Dual-Platform Plan</h3>
             <div class="card-price">₹4,999<span>/month</span></div>
-            <p style="color: var(--text-secondary); margin-bottom: 18px;">Complete Instagram Management + Facebook Management deliverables coordinated under one content calendar.</p>
+            <p style="color: var(--text-secondary); margin-bottom: 18px;">10 high-quality photo posts + 10 stories, captions &amp; scheduling across Instagram and Facebook. No reels included.</p>
             <a href="contact.html?service=Instagram%20%2B%20Facebook%20Bundle" class="btn btn--primary btn--sm" style="align-self: flex-start;">Get Started</a>
           </article>
         </div>
@@ -129,25 +150,25 @@
       <div class="container split-grid">
         <div>
           <span class="eyebrow">Performance Marketing</span>
-          <h2 class="section-title">Meta Ads Management — Starting ₹4,999/month</h2>
+          <h2 class="section-title">Meta Ads Setup from ₹999 &bull; Management from ₹4,999/month</h2>
           <p class="section-subtitle" style="margin-bottom: 18px;">
-            Starter Meta Ads (₹4,999/month for 1 campaign &amp; 2 creatives) and Advanced Meta Ads (₹8,999/month for 3 campaigns, 6 creatives, retargeting &amp; creative testing) — plus Custom Meta Ads packages tailored to your budget.
+            One-time setup plans (Starter Setup ₹999, Setup + AI Video ₹2,299, Setup + Model Video ₹3,499 — no management included) or monthly management (Starter Meta Ads ₹4,999/month, Advanced Meta Ads ₹8,999/month), plus Custom Meta Ads packages.
           </p>
           <div class="notice-box notice-box--warning">
-            <div class="notice-title">Separate Ad Spend &amp; Technical Work</div>
-            <p class="notice-text">Advertising budget is paid separately by the client directly to Meta. Additional technical work such as complex GTM or Conversion API integrations may be quoted separately.</p>
+            <div class="notice-title">Separate Ad Spend &amp; Clear Scope</div>
+            <p class="notice-text">Ad budget is always yours and is paid directly to Meta. We never take your ad money. Setup plans do not include management; monthly plans include daily monitoring and weekly reports.</p>
           </div>
         </div>
         <div class="card">
           <h3 class="card-title">Included Deliverables</h3>
           <ul class="check-list">
-            <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Facebook and Instagram Ads Management</li>
-            <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Audience research, targeting &amp; retargeting</li>
-            <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>2 to 6+ Custom Ad Creatives &amp; ad copywriting</li>
-            <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Meta Pixel setup, event tracking &amp; landing page check</li>
-            <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Regular campaign optimisation &amp; 15-day performance reports</li>
+            <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Facebook and Instagram Ads Setup &amp; Management</li>
+            <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Targeting, Meta Pixel / WhatsApp tracking &amp; ad copy</li>
+            <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>AI image creatives, AI video ads &amp; model-based video ads</li>
+            <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Retargeting, A/B testing &amp; daily monitoring (monthly plans)</li>
+            <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Weekly performance reports &amp; monthly strategy call (Pro)</li>
           </ul>
-          <a href="pricing.html#custom-meta-ads" class="btn btn--primary btn--block">View Meta Ads Plans &amp; Custom Quote</a>
+          <a href="pricing.html#meta-setup" class="btn btn--primary btn--block">View Meta Ads Plans &amp; Custom Quote</a>
         </div>
       </div>
     </section>
@@ -164,7 +185,7 @@
               <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><strong>Basic Business Website</strong> — Starting ₹9,999 (7 Days Delivery)</li>
               <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><strong>Advanced Business Website</strong> — Starting ₹30,000 (Scope-based)</li>
             </ul>
-            <a href="pricing.html#website-development" class="btn btn--primary">View Website Packages</a>
+            <a href="pricing.html#websites" class="btn btn--primary">View Website Packages</a>
           </div>
           <div class="card">
             <h3 class="card-title">Website Management</h3>

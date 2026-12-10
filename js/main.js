@@ -1039,6 +1039,79 @@
     });
   }
 
+  /* 15. Pricing Quick-Jump Sticky Bar & Nav Dropdown */
+  function initQuickJumpBar() {
+    const bar = document.querySelector('[data-quick-jump-bar]');
+    if (!bar) return;
+
+    const links = Array.from(bar.querySelectorAll('.quick-jump-btn[href^="#"]'));
+    if (!links.length) return;
+
+    const sections = links
+      .map((link) => {
+        const id = link.getAttribute('href').slice(1);
+        const el = document.getElementById(id);
+        return el ? { id, el, link } : null;
+      })
+      .filter(Boolean);
+
+    const track = bar.querySelector('.quick-jump-track');
+    let clickLockTimer = null;
+
+    function setActive(activeId) {
+      links.forEach((l) => {
+        const match = l.getAttribute('href') === `#${activeId}`;
+        l.classList.toggle('is-active', match);
+        if (match && track && track.scrollWidth > track.clientWidth) {
+          const targetLeft = l.offsetLeft - track.clientWidth / 2 + l.offsetWidth / 2;
+          track.scrollTo({ left: Math.max(0, targetLeft), behavior: 'smooth' });
+        }
+      });
+    }
+
+    links.forEach((link) => {
+      link.addEventListener('click', (e) => {
+        const id = link.getAttribute('href').slice(1);
+        const target = document.getElementById(id);
+        if (!target) return;
+        e.preventDefault();
+        clearTimeout(clickLockTimer);
+        clickLockTimer = setTimeout(() => { clickLockTimer = null; }, 1000);
+        setActive(id);
+        const targetTop = target.getBoundingClientRect().top + window.scrollY - 148;
+        window.scrollTo({ top: Math.max(0, targetTop), behavior: 'smooth' });
+        if (window.history && window.history.replaceState) {
+          window.history.replaceState(null, '', `#${id}`);
+        }
+      });
+    });
+
+    function updateOnScroll() {
+      if (clickLockTimer) return;
+      const threshold = 220;
+      let current = sections[0];
+      for (const s of sections) {
+        if (s.el.getBoundingClientRect().top <= threshold) {
+          current = s;
+        }
+      }
+      if (current) setActive(current.id);
+    }
+
+    let rafId = null;
+    window.addEventListener(
+      'scroll',
+      () => {
+        if (rafId) return;
+        rafId = window.requestAnimationFrame(() => {
+          rafId = null;
+          updateOnScroll();
+        });
+      },
+      { passive: true }
+    );
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     initMaintenanceLock();
     initBgVideos();
@@ -1052,6 +1125,7 @@
     initHomeServiceTabs();
     initPricingModal();
     initCustomMetaAdsEnquiry();
+    initQuickJumpBar();
     initReveal();
     initHeroTypewriter();
     initStatCounters();

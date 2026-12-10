@@ -25,9 +25,20 @@
     <div class="header-glass">
       <a href="index.html" class="brand-logo"><img src="assets/tezgrowth-logo.png" alt="TezGrowth Logo" class="brand-logo-img" width="38" height="38" /><span>Tez<span class="brand-wordmark-accent">Growth</span></span></a>
       <nav class="nav-desktop" aria-label="Primary Navigation">
-        <a href="services.html" class="nav-link">Services</a>
-        <a href="pricing.html" class="nav-link">Pricing</a>
-        <a href="portfolio.html" class="nav-link is-active">Portfolio</a>
+        <div class="nav-dropdown">
+          <a href="pricing.html" class="nav-link nav-dropdown-trigger">
+            Pricing
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <div class="nav-dropdown-menu" aria-label="Pricing sections">
+            <a href="pricing.html#meta-setup">Meta Setup</a>
+            <a href="pricing.html#meta-monthly">Meta Monthly</a>
+            <a href="pricing.html#packages">Social + Ads</a>
+            <a href="pricing.html#videos">Videos &amp; Creatives</a>
+            <a href="pricing.html#websites">Websites</a>
+          </div>
+        </div>
+        <a href="faq.html" class="nav-link">FAQ</a>
         <a href="about.html" class="nav-link">About</a>
         <a href="contact.html" class="nav-link">Contact</a>
       </nav>
@@ -51,9 +62,21 @@
       </button>
     </div>
     <a href="index.html" class="nav-link">Home</a>
-    <a href="services.html" class="nav-link">Services &amp; Deliverables</a>
-    <a href="pricing.html" class="nav-link">Pricing (Single &amp; Monthly)</a>
-    <a href="portfolio.html" class="nav-link is-active">Portfolio</a>
+    <details class="mobile-nav-dropdown">
+      <summary>
+        <span>Pricing</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+      </summary>
+      <div class="mobile-nav-sublinks">
+        <a href="pricing.html">All Pricing</a>
+        <a href="pricing.html#meta-setup">Meta Setup</a>
+        <a href="pricing.html#meta-monthly">Meta Monthly</a>
+        <a href="pricing.html#packages">Social + Ads</a>
+        <a href="pricing.html#videos">Videos &amp; Creatives</a>
+        <a href="pricing.html#websites">Websites</a>
+      </div>
+    </details>
+    <a href="faq.html" class="nav-link">FAQ</a>
     <a href="about.html" class="nav-link">About TezGrowth</a>
     <a href="contact.html" class="nav-link">Contact</a>
     <div class="mobile-drawer-cta">

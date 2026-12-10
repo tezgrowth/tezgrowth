@@ -25,9 +25,20 @@
     <div class="header-glass">
       <a href="index.html" class="brand-logo"><img src="assets/tezgrowth-logo.png" alt="TezGrowth Logo" class="brand-logo-img" width="38" height="38" /><span>Tez<span class="brand-wordmark-accent">Growth</span></span></a>
       <nav class="nav-desktop" aria-label="Primary Navigation">
-        <a href="services.html" class="nav-link">Services</a>
-        <a href="pricing.html" class="nav-link">Pricing</a>
-        <a href="portfolio.html" class="nav-link">Portfolio</a>
+        <div class="nav-dropdown">
+          <a href="pricing.html" class="nav-link nav-dropdown-trigger">
+            Pricing
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <div class="nav-dropdown-menu" aria-label="Pricing sections">
+            <a href="pricing.html#meta-setup">Meta Setup</a>
+            <a href="pricing.html#meta-monthly">Meta Monthly</a>
+            <a href="pricing.html#packages">Social + Ads</a>
+            <a href="pricing.html#videos">Videos &amp; Creatives</a>
+            <a href="pricing.html#websites">Websites</a>
+          </div>
+        </div>
+        <a href="faq.html" class="nav-link">FAQ</a>
         <a href="about.html" class="nav-link">About</a>
         <a href="contact.html" class="nav-link is-active">Contact</a>
       </nav>
@@ -51,9 +62,21 @@
       </button>
     </div>
     <a href="index.html" class="nav-link">Home</a>
-    <a href="services.html" class="nav-link">Services &amp; Deliverables</a>
-    <a href="pricing.html" class="nav-link">Pricing (Single &amp; Monthly)</a>
-    <a href="portfolio.html" class="nav-link">Portfolio</a>
+    <details class="mobile-nav-dropdown">
+      <summary>
+        <span>Pricing</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+      </summary>
+      <div class="mobile-nav-sublinks">
+        <a href="pricing.html">All Pricing</a>
+        <a href="pricing.html#meta-setup">Meta Setup</a>
+        <a href="pricing.html#meta-monthly">Meta Monthly</a>
+        <a href="pricing.html#packages">Social + Ads</a>
+        <a href="pricing.html#videos">Videos &amp; Creatives</a>
+        <a href="pricing.html#websites">Websites</a>
+      </div>
+    </details>
+    <a href="faq.html" class="nav-link">FAQ</a>
     <a href="about.html" class="nav-link">About TezGrowth</a>
     <a href="contact.html" class="nav-link is-active">Contact</a>
     <div class="mobile-drawer-cta">
@@ -137,23 +160,37 @@
                   <label class="form-label" for="service">Required Service *</label>
                   <select class="form-control" id="service" name="service" required>
                     <option value="">Select a service or package</option>
-                    <option value="SOCIAL STARTER (₹9,999/mo)">SOCIAL STARTER Package (₹9,999/mo)</option>
-                    <option value="BUSINESS GROWTH (₹17,999/mo)">BUSINESS GROWTH Package (₹17,999/mo)</option>
-                    <option value="COMPLETE GROWTH (₹29,999/mo)">COMPLETE GROWTH Package (₹29,999/mo)</option>
-                    <option value="UGC Style Ad Video (₹1,000/video)">UGC Style Ad Video (₹1,000/video)</option>
-                    <option value="Professional Model-Based Ad (₹2,999/video)">Professional Model-Based Ad (₹2,999/video)</option>
-                    <option value="Promotional Poster / Graphic Design (₹399/design)">Promotional Poster / Graphic Design (₹399/design)</option>
-                    <option value="AI Advertisement Video (Starting ₹1,499)">AI Advertisement Video (Starting ₹1,499/video)</option>
-                    <option value="Starter Meta Ads (₹4,999/mo)">Starter Meta Ads (₹4,999/mo)</option>
-                    <option value="Advanced Meta Ads (₹8,999/mo)">Advanced Meta Ads (₹8,999/mo)</option>
-                    <option value="Custom Meta Ads Package">Custom Meta Ads Package (Custom Quote)</option>
-                    <option value="Landing Page (Starting ₹4,999)">Landing Page (Starting ₹4,999)</option>
-                    <option value="Basic Business Website (Starting ₹9,999)">Basic Business Website (Starting ₹9,999)</option>
-                    <option value="Advanced Business Website (Starting ₹30,000)">Advanced Business Website (Starting ₹30,000)</option>
-                    <option value="Website Management">Website Management</option>
-                    <option value="Instagram Management">Instagram Management (₹3,499/mo)</option>
-                    <option value="Facebook Management">Facebook Management (₹2,499/mo)</option>
-                    <option value="Instagram + Facebook Bundle">Instagram + Facebook (₹4,999/mo)</option>
+                    <optgroup label="Meta Ads Setup (One-Time)">
+                      <option value="Starter Setup (₹999 one-time)">Starter Setup (₹999 one-time)</option>
+                      <option value="Setup + AI Video (₹2,299 one-time)">Setup + AI Video (₹2,299 one-time)</option>
+                      <option value="Setup + Model Video (₹3,499 one-time)">Setup + Model Video (₹3,499 one-time)</option>
+                    </optgroup>
+                    <optgroup label="Meta Ads Monthly">
+                      <option value="Starter Meta Ads (₹4,999/mo)">Starter Meta Ads (₹4,999/mo)</option>
+                      <option value="Advanced Meta Ads (₹8,999/mo)">Advanced Meta Ads (₹8,999/mo)</option>
+                      <option value="Custom Meta Ads Package">Custom Meta Ads Package (Custom Quote)</option>
+                    </optgroup>
+                    <optgroup label="Social + Ads Packages (No Reels)">
+                      <option value="SOCIAL STARTER (₹9,999/mo)">SOCIAL STARTER Package (₹9,999/mo)</option>
+                      <option value="BUSINESS GROWTH (₹17,999/mo)">BUSINESS GROWTH Package (₹17,999/mo)</option>
+                      <option value="COMPLETE GROWTH (₹24,999/mo)">COMPLETE GROWTH Package (₹24,999/mo)</option>
+                    </optgroup>
+                    <optgroup label="Videos &amp; Creatives">
+                      <option value="AI Image Creative (₹299/creative)">AI Image Creative (₹299/creative)</option>
+                      <option value="Promotional Poster / Graphic Design (₹399/design)">Promotional Poster / Graphic Design (₹399/design)</option>
+                      <option value="AI Advertisement Video (₹1,499/video)">AI Advertisement Video (₹1,499/video)</option>
+                      <option value="UGC Style Ad Video (₹1,999/video)">UGC Style Ad Video (₹1,999/video)</option>
+                      <option value="Professional Model-Based Ad (₹2,999/video)">Professional Model-Based Ad (₹2,999/video)</option>
+                    </optgroup>
+                    <optgroup label="Websites &amp; Single Social Plans">
+                      <option value="Landing Page (Starting ₹4,999)">Landing Page (Starting ₹4,999)</option>
+                      <option value="Basic Business Website (Starting ₹9,999)">Basic Business Website (Starting ₹9,999)</option>
+                      <option value="Advanced Business Website (Starting ₹30,000)">Advanced Business Website (Starting ₹30,000)</option>
+                      <option value="Website Management">Website Management</option>
+                      <option value="Instagram Management">Instagram Management (₹3,499/mo)</option>
+                      <option value="Facebook Management">Facebook Management (₹2,499/mo)</option>
+                      <option value="Instagram + Facebook Bundle">Instagram + Facebook (₹4,999/mo)</option>
+                    </optgroup>
                   </select>
                   <span class="form-error" data-error-for="service"></span>
                 </div>
