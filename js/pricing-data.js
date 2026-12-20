@@ -28,40 +28,81 @@ window.TEZGROWTH_PRICING = {
     notes: [
       'This is a one-time setup service.',
       'Daily campaign monitoring and ongoing optimisation are NOT included.',
-      'Optional Campaign Management is separate: 1–2 campaigns ₹1,500/mo, 3–4 campaigns ₹3,000/mo, 5–6 campaigns ₹4,500/mo (₹1,500/mo per additional 2 campaigns).',
+      'Optional Campaign Management is separate: Standard Ads ₹4,999/mo/campaign (₹55,000/yr, up to ₹1L spend) or Advanced Ads ₹7,999/mo/campaign (₹85,000/yr, up to ₹2L spend).',
+      'Spend above ₹1L (Standard) or ₹2L (Advanced) is charged at 10% per campaign.',
       'Ad budget is separate and paid directly to Meta.',
       'Actual tracking implementation depends on website and platform compatibility.'
     ],
     ctaService: 'Meta Ads Setup (₹999 one-time)'
   },
-  'meta-campaign-management': {
-    id: 'meta-campaign-management',
-    category: 'Meta Ads – Optional Campaign Management',
-    badge: 'Optional Monthly Care',
-    accent: 'orange',
-    title: 'Optional Campaign Management',
-    price: 'From ₹1,500',
-    period: '/month',
-    tagline: 'Ongoing campaign monitoring and optimisation, separate from the ₹999 one-time setup.',
-    bestFor: 'Businesses that want ongoing Meta Ads campaign management after setup.',
-    cadence: 'Monthly Management • Separate from ₹999 Setup',
+  'meta-ads-standard': {
+    id: 'meta-ads-standard',
+    category: 'Meta Ads – WhatsApp & Lead Gen',
+    badge: 'Up to ₹1L Spend',
+    accent: 'blue',
+    title: 'Standard Ads',
+    price: '₹4,999',
+    period: '/mo / campaign',
+    tagline: 'WhatsApp & Lead Form campaign management built for local and service lead inquiries.',
+    bestFor: 'Local businesses & service brands generating WhatsApp and Lead Form inquiries.',
+    cadence: 'Monthly (₹4,999/mo) • Yearly: ₹55,000/yr (Save ₹4,988)',
     platforms: 'Facebook & Instagram Ads Manager',
     deliverables: [
-      '1–2 campaigns: ₹1,500/month',
-      '3–4 campaigns: ₹3,000/month',
-      '5–6 campaigns: ₹4,500/month',
-      'Every additional two campaigns cost ₹1,500/month',
-      'Ongoing campaign monitoring and optimisation'
+      'WhatsApp & Lead Form campaigns',
+      'Targeted audience & ad copy setup',
+      'Daily budget pacing & CPL monitoring',
+      'Covers up to ₹1 Lakh/mo ad spend',
+      'Above ₹1L spend: 10% of ad spend',
+      '2nd / extra campaign: ₹4,999/mo each',
+      'Yearly option: ₹55,000/yr (Save ₹4,988)'
     ],
     workflow: [
-      'Choose the number of active campaigns you want managed',
-      'Ongoing monitoring, optimisation & performance tracking'
+      'Share business offer, target area & Meta Business access',
+      'Campaign setup, audience targeting, ad copy & launch',
+      'Daily budget pacing, CPL monitoring & ongoing optimisation'
     ],
     notes: [
-      'Campaign management is optional and separate from the ₹999 one-time setup.',
+      'Campaign management is separate from the ₹999 one-time setup.',
+      'Every 2nd/additional campaign is billed at ₹4,999/mo each.',
+      'Ad spend above ₹1L/month is charged at 10% per campaign.',
       'Ad budget is separate and paid directly to Meta.'
     ],
-    ctaService: 'Optional Campaign Management (1–2 campaigns: ₹1,500/mo)'
+    ctaService: 'Standard Ads (₹4,999/mo per campaign)'
+  },
+  'meta-ads-advanced': {
+    id: 'meta-ads-advanced',
+    category: 'Meta Ads – Sales, Pixel & Retargeting',
+    badge: 'BEST VALUE',
+    accent: 'green',
+    title: 'Advanced Ads',
+    price: '₹7,999',
+    period: '/mo / campaign',
+    tagline: 'Full-funnel Website Sales, Pixel + CAPI, retargeting & ROAS scaling for serious ROI.',
+    bestFor: 'E-commerce brands & high-intent lead businesses scaling sales and ROAS.',
+    cadence: 'Monthly (₹7,999/mo) • Yearly: ₹85,000/yr (Save ₹10,988)',
+    platforms: 'Facebook, Instagram & Website Conversion Funnels',
+    deliverables: [
+      'Website Sales & High-Intent Lead funnels',
+      'Full Pixel + CAPI & conversion event tracking',
+      'Custom & Lookalike audience building',
+      'Multi-Stage Retargeting (ATC, visitors, warm)',
+      'A/B Split Testing, ROAS & CPA scaling',
+      'Weekly check-ins + detailed ROAS reports',
+      'Up to ₹2L/mo spend (10% above ₹2L)',
+      'Yearly option: ₹85,000/yr (Save ₹10,988)'
+    ],
+    workflow: [
+      'Audit website, Pixel + CAPI & conversion events',
+      'Build cold, custom, lookalike & multi-stage retargeting funnels',
+      'Weekly check-ins, A/B testing, ROAS scaling & detailed reports'
+    ],
+    notes: [
+      'Campaign management is separate from the ₹999 one-time setup.',
+      'Every 2nd/additional campaign is billed at ₹7,999/mo each.',
+      'Ad spend above ₹2L/month is charged at 10% per campaign.',
+      'Ad budget is separate and paid directly to Meta.'
+    ],
+    ctaService: 'Advanced Ads (₹7,999/mo per campaign)'
   },
   'social-starter': {
     id: 'social-starter',
@@ -164,19 +205,16 @@ window.TEZGROWTH_PRICING = {
     title: 'Growth Starter',
     price: '₹9,999',
     period: '/month',
-    tagline: 'Social media management + Meta Ads management + 2 FREE ad creatives (1 AI video + 1 AI image).',
-    bestFor: 'Startups and local businesses combining consistent social media with managed Meta Ads.',
-    cadence: 'Monthly Package • Monthly Performance Reporting',
+    tagline: 'Social media management + Standard Meta Ads + 2 FREE creatives/mo (worth ₹1,899). Yearly: ₹1,00,000/yr (Save ₹19,988).',
+    bestFor: 'Brands starting consistent growth with social content and WhatsApp/Lead Meta Ads.',
+    cadence: 'Monthly (₹9,999/mo) • Yearly: ₹1,00,000/yr (Save ₹19,988)',
     platforms: 'Instagram & Facebook + Meta Ads',
     deliverables: [
-      '10 Instagram posts',
-      '10 Facebook posts (same shared designs)',
-      '10 Instagram stories',
-      '10 Facebook stories',
-      '1 Meta Ads campaign',
-      '2 ad creatives FREE: 1 AI advertisement video FREE + 1 AI image advertisement creative FREE',
-      'Social media management (content planning, captions & scheduling)',
-      'Meta Ads management (monitoring, optimisation & monthly report)'
+      '10 IG + 10 FB Posts (shared designs) & 10+10 Stories',
+      '1 Standard Meta Ads Campaign (₹4,999 WhatsApp/Lead tier, up to ₹1L spend)',
+      'Free: 1 AI Video (worth ₹1,500) + 1 Image Creative (worth ₹399)/mo',
+      'Social + Ads management & monthly report',
+      'Yearly Plan: ₹1,00,000/yr (Save ₹19,988)'
     ],
     workflow: [
       'Share business details, photos, offer & ad account access',
@@ -184,9 +222,9 @@ window.TEZGROWTH_PRICING = {
       'Monthly social publishing, Meta Ads management & monthly performance report'
     ],
     notes: [
-      'Ad budget is separate and paid directly to Meta.',
-      'Additional campaigns cost ₹1,500 per 2 campaigns per month.',
-      '2 FREE ad creatives (1 AI video + 1 AI image creative) are included in this package.'
+      'Ad spend is paid directly to Meta. Covers up to ₹1L/mo ad spend (10% fee above ₹1L).',
+      'A 2nd / extra campaign is billed at the full per-campaign rate: ₹4,999/mo (WhatsApp/Lead) or ₹7,999/mo (Advanced Sales/Pixel).',
+      '2 FREE ad creatives/mo (1 AI video worth ₹1,500 + 1 image creative worth ₹399) are included.'
     ],
     ctaService: 'Growth Starter (₹9,999/mo)'
   },
@@ -198,19 +236,17 @@ window.TEZGROWTH_PRICING = {
     title: 'Growth Business',
     price: '₹13,999',
     period: '/month',
-    tagline: '20 shared posts & stories + Meta Ads management + 2 FREE ad creatives (1 AI video + 1 AI image).',
-    bestFor: 'Growing businesses scaling brand visibility and lead generation on Instagram and Facebook.',
-    cadence: 'Monthly Package • Monthly Performance Reporting',
+    tagline: '20 shared posts & stories + Advanced Meta Ads + Dedicated Manager + 2 FREE creatives/mo. Yearly: ₹1,60,000/yr (Save ₹7,988).',
+    bestFor: 'Scaling brands & active sales/lead gen on Instagram, Facebook and Meta Ads.',
+    cadence: 'Monthly (₹13,999/mo) • Yearly: ₹1,60,000/yr (Save ₹7,988)',
     platforms: 'Instagram & Facebook + Meta Ads',
     deliverables: [
-      '20 Instagram posts',
-      '20 Facebook posts (same shared designs)',
-      '20 Instagram stories',
-      '20 Facebook stories',
-      '1 Meta Ads campaign',
-      '2 ad creatives FREE: 1 AI advertisement video FREE + 1 AI image advertisement creative FREE',
-      'Social media management (content planning, captions & scheduling)',
-      'Meta Ads management (monitoring, optimisation & monthly report)'
+      '20 IG + 20 FB Posts (shared designs) & 20+20 Stories',
+      '1 Advanced Meta Ads Campaign (₹7,999 Sales, Pixel & Retargeting tier, up to ₹2L spend)',
+      'Free: 1 AI Video (worth ₹1,500) + 1 Image Creative (worth ₹399)/mo',
+      'Dedicated Manager + Call Anytime Support',
+      'Social + Ads management & monthly report',
+      'Yearly Plan: ₹1,60,000/yr (Save ₹7,988)'
     ],
     workflow: [
       'Share business details, photos, offer & ad account access',
@@ -218,9 +254,9 @@ window.TEZGROWTH_PRICING = {
       '20 posts & stories published monthly + Meta Ads monitoring, optimisation & monthly report'
     ],
     notes: [
-      'Ad budget is separate and paid directly to Meta.',
-      'Additional campaigns cost ₹1,500 per 2 campaigns per month.',
-      '2 FREE ad creatives (1 AI video + 1 AI image creative) are included in this package.'
+      'Ad spend is paid directly to Meta. Covers up to ₹2L/mo ad spend (10% fee above ₹2L).',
+      'A 2nd / extra campaign is billed at the full per-campaign rate: ₹4,999/mo (WhatsApp/Lead) or ₹7,999/mo (Advanced Sales/Pixel).',
+      '2 FREE ad creatives/mo (1 AI video worth ₹1,500 + 1 image creative worth ₹399) are included.'
     ],
     ctaService: 'Growth Business (₹13,999/mo)'
   },
@@ -232,19 +268,17 @@ window.TEZGROWTH_PRICING = {
     title: 'Growth Premium',
     price: '₹17,999',
     period: '/month',
-    tagline: '30 shared posts & stories + Meta Ads management + 2 FREE ad creatives (1 AI video + 1 AI image).',
-    bestFor: 'Established businesses wanting daily social presence plus managed Meta Ads and monthly reporting.',
-    cadence: 'Monthly Package • Monthly Performance Reporting',
+    tagline: '30 shared posts & stories + Advanced Meta Ads + Dedicated Manager + 2 FREE creatives/mo. Yearly: ₹2,00,000/yr (Save ₹15,988).',
+    bestFor: 'Daily posting & high-volume brands scaling sales with managed Meta Ads.',
+    cadence: 'Monthly (₹17,999/mo) • Yearly: ₹2,00,000/yr (Save ₹15,988)',
     platforms: 'Instagram & Facebook + Meta Ads',
     deliverables: [
-      '30 Instagram posts',
-      '30 Facebook posts (same shared designs)',
-      '30 Instagram stories',
-      '30 Facebook stories',
-      '1 Meta Ads campaign',
-      '2 ad creatives FREE: 1 AI advertisement video FREE + 1 AI image advertisement creative FREE',
-      'Social media management (content planning, captions & scheduling)',
-      'Meta Ads management (monitoring, optimisation & monthly report)'
+      '30 IG + 30 FB Posts (shared designs) & 30+30 Stories',
+      '1 Advanced Meta Ads Campaign (₹7,999 Sales, Pixel & Retargeting tier, up to ₹2L spend)',
+      'Free: 1 AI Video (worth ₹1,500) + 1 Image Creative (worth ₹399)/mo',
+      'Dedicated Manager + Call Anytime Support',
+      'Social + Ads management & monthly report',
+      'Yearly Plan: ₹2,00,000/yr (Save ₹15,988)'
     ],
     workflow: [
       'Share business details, photos, offer & ad account access',
@@ -252,9 +286,9 @@ window.TEZGROWTH_PRICING = {
       '30 posts & stories published monthly + Meta Ads monitoring, optimisation & monthly report'
     ],
     notes: [
-      'Ad budget is separate and paid directly to Meta.',
-      'Additional campaigns cost ₹1,500 per 2 campaigns per month.',
-      '2 FREE ad creatives (1 AI video + 1 AI image creative) are included in this package.'
+      'Ad spend is paid directly to Meta. Covers up to ₹2L/mo ad spend (10% fee above ₹2L).',
+      'A 2nd / extra campaign is billed at the full per-campaign rate: ₹4,999/mo (WhatsApp/Lead) or ₹7,999/mo (Advanced Sales/Pixel).',
+      '2 FREE ad creatives/mo (1 AI video worth ₹1,500 + 1 image creative worth ₹399) are included.'
     ],
     ctaService: 'Growth Premium (₹17,999/mo)'
   },
@@ -278,6 +312,7 @@ window.TEZGROWTH_PRICING = {
     ],
     workflow: ['Share offer text, logo, references & payment → Poster delivered within 24 hours.'],
     notes: [
+      'Bulk offer: Order more than 5 model-based videos and ask for a special bulk discount (standard pricing remains ₹2,500/video).',
       'Delivery time starts after receiving all required content, references, payment and instructions.',
       'Creative delivery timeline does not mean an ad will automatically go live within 24 hours; ad launch depends on account approval, payment, review and Meta\'s approval process.'
     ],
@@ -304,6 +339,7 @@ window.TEZGROWTH_PRICING = {
     ],
     workflow: ['Share product details, references & payment → AI video delivered within 24 hours.'],
     notes: [
+      'Bulk offer: Order more than 5 model-based videos and ask for a special bulk discount (standard pricing remains ₹2,500/video).',
       'Delivery time starts after receiving all required content, references, payment and instructions.',
       'Creative delivery timeline does not mean an ad will automatically go live within 24 hours; ad launch depends on account approval, payment, review and Meta\'s approval process.'
     ],
@@ -334,6 +370,7 @@ window.TEZGROWTH_PRICING = {
       'Final video delivered within 2 days (48 hours)'
     ],
     notes: [
+      'Bulk offer: Order more than 5 model-based videos and ask for a special bulk discount (standard pricing remains ₹2,500/video).',
       'Delivery time starts after receiving all required content, references, payment and instructions.',
       'Creative delivery timeline is for production; actual ad launch depends on account approval, payment, review and Meta\'s approval process.'
     ],
