@@ -13,7 +13,7 @@ window.TEZGROWTH_CONFIG = {
 
   // Analytics & Tracking Placeholders (replace with real IDs when ready)
   googleAnalyticsId: 'G-XXXXXXXXXX',
-  metaPixelId: 'YOUR_META_PIXEL_ID',
+  metaPixelId: '1568809255090276',
 
   // Optional Supabase Integration (for saving contact form leads directly to Supabase)
   // Leave empty during static demo; fill in when connecting Supabase.
